@@ -1,6 +1,6 @@
 ### 6 x clock generator.
 
-... a fairly simple breakout board for teensy 3.x, focused on **clock sequencing**. the name has no deeper significance but was stolen from **Louis Lapicque** (see: idem, 1907: Sur l'excitation par décharge de condensateurs; détermination directe de la durée et de la quantité utiles. Comptes Rendus Soc. Biol. (Paris) 62, 701-704).
+... a fairly simple breakout board for teensy 3.x, focused on **clock sequencing**. the name has no deeper significance. it was stolen from **Louis Lapicque** (see: idem, 1907: Sur l'excitation par décharge de condensateurs; détermination directe de la durée et de la quantité utiles. Comptes Rendus Soc. Biol. (Paris) 62, 701-704).
 
 
 
