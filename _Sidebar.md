@@ -3,3 +3,5 @@
 [hardware basics](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics)
 
 [build it](https://github.com/mxmxmx/temps_utile-/wiki/build-it)
+
+[firmware](https://github.com/mxmxmx/temps_utile-/wiki/firmware)
