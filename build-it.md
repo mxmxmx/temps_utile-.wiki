@@ -17,7 +17,7 @@ this is how it should look with the three TL074s installed (note the two 33k res
 
 ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
-- oled: use a low profile socket; you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
+- oled: use the upper header (the lower one is for the adafruit one, which i've never tested) and use a low profile socket; you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
 
 ![](https://farm8.staticflickr.com/7508/16027321145_e3c8ff81c2_b.jpg)
 
