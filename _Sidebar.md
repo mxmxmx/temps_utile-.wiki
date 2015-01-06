@@ -5,3 +5,5 @@
 [build it](https://github.com/mxmxmx/temps_utile-/wiki/build-it)
 
 [firmware](https://github.com/mxmxmx/temps_utile-/wiki/firmware)
+
+[testing & troubleshooting](https://github.com/mxmxmx/temps_utile-/wiki/testing-&-trouble-shooting)
