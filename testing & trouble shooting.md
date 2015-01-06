@@ -4,7 +4,7 @@
  
 - now test the two tact switches are working: push the topmost button: the main menu page should show. push it again: this should take you to the next channel (2, 3, 4, etc). pushing the lower button should select the previous channel. now long press / hold the top encoder: you should enter the CV menu; long pressing the lower button will take you to the clock display/'screen saver'. when external clock mode is selected, a line saying "xxx (ms)" will light up for a few seconds, displaying the interval in between successive clocks (in milliseconds).
 
-- next, the encoders: enter the main menu by pushing any button. turn the right encoder: the value of parameter one ("p_w") should change. push the right encoder: you should advance to the next menu item (clock division). now turn the left encoder, the channel mode that's displayed (top left of the display) should change; push the encoder to select a mode: a little dot should appear indicating the mode is active.
+- next, the encoders: enter the main menu by pushing any button. turn the right encoder: the value of parameter one ("p_w") should change. push the right encoder: you should advance to the next menu item (clock division). pushing again will select the next main item (inv.[erted]), etc. now turn the left encoder, the channel mode that's displayed (top left of the display) should change; push the encoder to select a mode: a little dot should appear indicating the mode is active.
 
 - last: the ADCs and the reset clock input.
 
