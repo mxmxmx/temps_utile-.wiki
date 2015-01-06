@@ -6,6 +6,6 @@
 
 - next, the encoders: enter the main menu by pushing any button. turn the right encoder: the value of parameter one ("p_w") should change. push the right encoder: you should advance to the next menu item (clock division). pushing again will select the next main item (inv.[erted]), etc. now turn the left encoder, the channel mode that's displayed (top left of the display) should change; push the encoder to select a mode: a little dot should appear indicating the mode is active.
 
-- last: the ADCs and the reset clock input.
+- last: test/adjust the CV inputs and the reset clock input.
 
 ![](https://raw.githubusercontent.com/mxmxmx/temps_utile-/master/panel/temps_utile_panel_layout.png)
