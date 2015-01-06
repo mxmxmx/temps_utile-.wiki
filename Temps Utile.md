@@ -4,7 +4,7 @@
 
 
 
-![](https://raw.githubusercontent.com/mxmxmx/temps_utile-/master/panel/temps_utile_panel_layout.png)
+![](https://farm8.staticflickr.com/7507/15596042193_41b4ac302b_b.jpg)
 
 **- 2 clock inputs (ext. clock; reset)**
 
