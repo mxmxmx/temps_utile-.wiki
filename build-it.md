@@ -39,6 +39,6 @@ and a close up:
 
 ![](https://farm8.staticflickr.com/7462/16213654775_9d6beed5d4_b.jpg)
 
-- a fully populated board:
+- a fully populated board (note the orientation of the teensy: the usb is facing outwards):
 
 ![](https://farm8.staticflickr.com/7491/15593813353_7c59ec946c_b.jpg)
