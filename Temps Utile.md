@@ -1,5 +1,9 @@
 6 x clock generator. based around teensy 3.1:
 
+
+
+![](https://raw.githubusercontent.com/mxmxmx/temps_utile-/master/panel/temps_utile_panel_layout.png)
+
 **- 2 clock inputs (ext. clock; reset)**
 
 **- 4 CV inputs (bipolar, assignable to any parameter)**
@@ -21,5 +25,3 @@
 - DAC (channel #4 only): random, binary (+/- 5 volts))
 
 25 mm Depth
-
-![](https://raw.githubusercontent.com/mxmxmx/temps_utile-/master/panel/temps_utile_panel_layout.png)
