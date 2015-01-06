@@ -25,7 +25,7 @@ this is how it should look with the three TL074s installed (note the two 33k res
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
-- fitting the teensy: in addition to the 2x14 sockets/pin headers we need to connect 3 further signals to the pads labelled "dac", "28" and "29" respectively. since it's just 3, i'd use three little pieces of wire. (the teensy will come off easily for other uses by just snipping them off or desoldering them):
+- fitting the teensy: in addition to the 2x14 sockets/pin headers we need to connect 3 further signals to the pads labelled "dac", "28" and "29" respectively. since it's just 3, i'd use three little pieces of wire; solder it to the SMD pads first, then to the board (the teensy will come off easily for other uses by just snipping them off or desoldering them):
 
     (1) the "dac" pad connects to teensy pin A14
 
