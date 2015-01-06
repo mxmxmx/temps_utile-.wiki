@@ -18,7 +18,7 @@
 
 `cv4 --> xxx`
 
-where 'xxx' is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. with the trimmer on the back, adjust the value until it says (roughly) 512. if one or several values is/are off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). 
+where 'xxx' is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. **with the trimmer on the back, adjust the value until xxx says 512 (roughly).** if one or several values is/are seriously off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). 
 
 - if done, push the right encoder; you'll see `CLK2 --> OFF` on the display. patch a clock signal into the second clock input ('reset'). the display should now toggle between `CLK2 --> OFF` and `CLK2 --> CLK`. if not, check your soldering around the npn transistors.
 
