@@ -2,7 +2,7 @@
 
 - first, if you don’t have it already, you need to install arduino/teensyduino (https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the latest version.
 - you then need to install three [libraries](https://github.com/mxmxmx/temps_utile-/tree/master/soft/libraries): one for the encoders (**rotaryplus**); **spi4teensy3_14** and **u8g_teensy_14** to drive the display. put them in your libraries folder and restart the arduino IDE.
-- once the libraries are there, you should be able to compile the temps_utile firmware; upload it to your board (in "Tools" select: "Board > Teensy3.1", "CPU Speed > 96 MHz (overclock),* and your usb port). the display should come to life now (**):
+- once the libraries are there, you should be able to compile the temps_utile firmware; upload it to your board (in "Tools" select: "Board > Teensy3.1", "CPU Speed > 96 MHz (overclock),* and your usb port). the display should come to life now: **
 
 ![](https://farm4.staticflickr.com/3845/14895548967_a5a993f94c_b.jpg)
 
