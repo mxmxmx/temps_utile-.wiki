@@ -6,6 +6,8 @@
 
 - next, the encoders: enter the main menu by pushing any button. turn the right encoder: the value of parameter one ("p_w") should change. push the right encoder: you should advance to the next menu item (clock division). pushing again will select the next main item (inv.[erted]), etc. now turn the left encoder, the channel mode that's displayed (top left of the display) should change; push the encoder to select a mode: a little dot should appear indicating the mode is active.
 
+- testing the DAC: in the menu, select channel #4 and with the left encoder select the mode that says "DAC". in parameters: select "RND" and set "mult" to 31 ( "mult." is a scaling factor). patch the DAC output (see below) into a suitable module or use a voltmeter: you should see the voltage change on every incoming trigger (roughly 0-6V).
+
 - last: test/adjust the CV inputs and the reset clock input.
 
 ![](https://raw.githubusercontent.com/mxmxmx/temps_utile-/master/panel/temps_utile_panel_layout.png)
