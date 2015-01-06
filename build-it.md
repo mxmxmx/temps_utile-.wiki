@@ -33,4 +33,12 @@ this is how it should look with the three TL074s installed (note the two 33k res
 
     (3) pad "29" connects to teensy pin 29 (ditto) 
 
-ie see: ![](https://www.pjrc.com/teensy/card5b_rev5.png)
+here's the teensy pinout: ![](https://www.pjrc.com/teensy/card5b_rev5.png)
+
+and a close up: 
+
+![](https://farm8.staticflickr.com/7462/16213654775_9d6beed5d4_b.jpg)
+
+- a fully populated board:
+
+![](https://farm8.staticflickr.com/7491/15593813353_7c59ec946c_b.jpg)
