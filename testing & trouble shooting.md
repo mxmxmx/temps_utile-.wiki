@@ -8,7 +8,7 @@
 
 - testing the DAC: in the menu, select channel #4 and with the left encoder select the mode that says "DAC". in parameters: select "RND" and set "mult" to 31 ( "mult." is a scaling factor). patch the DAC output (see below) into a suitable module or use a voltmeter: you should see the voltage change on every incoming trigger (roughly 0-6V).
 
-- last: test/adjust the CV inputs and the reset clock input: power up the module while keeping the left encoder pushed down. on the display, you should see something like: 
+- last: test/adjust the CV inputs and the reset clock input: power up the module while keeping the left encoder pushed down (keep pushing during the 'splash' screen). on the display, you should see something like: 
 
 `cv1 --> xxx`
 
@@ -18,6 +18,10 @@
 
 `cv4 --> xxx`
 
-where 'xxx' is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. with the trimmer on the back, adjust the value until it says (roughly) 512. if one or several values is/are off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). push the right encoder to return to the main menu.
+where 'xxx' is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. with the trimmer on the back, adjust the value until it says (roughly) 512. if one or several values is/are off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). 
+
+- if done, push the right encoder; you'll see `CLK2 --> OFF` on the display. patch a clock signal into the second clock input ('reset'). the display should now toggle between `CLK2 --> OFF` and `CLK2 --> CLK`. if not, check your soldering around the npn transistors.
+
+- push the right encoder to return to the main menu.
 
 ![](https://farm8.staticflickr.com/7507/15596042193_41b4ac302b_b.jpg)
