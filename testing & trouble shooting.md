@@ -20,4 +20,4 @@
 
 where 'xxx' is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. with the trimmer on the back, adjust the value until it says (roughly) 512. if one or several values is/are off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). push the right encoder to return to the main menu.
 
-![](https://raw.githubusercontent.com/mxmxmx/temps_utile-/master/panel/temps_utile_panel_layout.png)
+![](https://farm8.staticflickr.com/7507/15596042193_41b4ac302b_b.jpg)
