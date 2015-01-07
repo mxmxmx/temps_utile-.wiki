@@ -17,6 +17,6 @@ the four CV inputs can be assigned to modulate any parameter.
 
 - digital outputs: GPIO pins 2, 9, 10, 28, 29 --> non-inverting op amps, 1k output resistor; gain ~ 3x. 
 
-- DAC output: onboard 12 bit DAC (A14) into multiple feedback low pass, ~ 18kHz; 1k output resistor.
+- DAC output: onboard 12 bit DAC (A14) into 2x multiple feedback low pass, ~ 18kHz; 1k output resistor.
 
 - encoders: the encoders use GPIO pins 13, 15, 16 resp. 21, 22, 23; the two tact switches use pins 4 and 5.
