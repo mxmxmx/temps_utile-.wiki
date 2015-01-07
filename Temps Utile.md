@@ -24,6 +24,6 @@
 
 - logic (pulse-width, mode (AND, OR, XOR, NAND, NOR), op1, op2)
 
-- DAC (channel #4 only): random, binary (+/- 5 volts))
+- DAC (channel #4 only): random, binary seq.
 
 25 mm Depth
