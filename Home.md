@@ -3,8 +3,7 @@
 ... a fairly simple breakout board for teensy 3.x, focused on **clock sequencing** (the name may suggest as much -- it was stolen from M. **Louis Lapicque** (see: idem, 1907: Sur l'excitation par décharge de condensateurs; détermination directe de la durée et de la quantité utiles. Comptes Rendus Soc. Biol. (Paris) 62, 701-704).
 
 
-
-![](https://raw.githubusercontent.com/mxmxmx/temps_utile-/master/panel/temps_utile_panel_layout.png)
+![](https://farm8.staticflickr.com/7507/15596042193_41b4ac302b_b.jpg)
 
 **- 2 clock inputs (ext. clock; reset)**
 
