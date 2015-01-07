@@ -33,7 +33,7 @@ this is how it should look with the three TL074s installed (note the two 33k res
 
     (3) pad "29" connects to teensy pin 29 (ditto) 
 
-here's the teensy pinout: ![](https://www.pjrc.com/teensy/card5b_rev5.png)
+for reference, here's the teensy pinout: ![](https://farm8.staticflickr.com/7580/16195612296_5fd11cb067_c.jpg)
 
 and a close up: 
 
