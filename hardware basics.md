@@ -1,6 +1,6 @@
 #hardware basics
 
-the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) board (ie plus clocks, minus the DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action but for dialling in complex clock sequences. 
+the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) board (ie plus clock outputs, minus the quad DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action but for dialling in complex clock sequences. 
 
 either way, **the board features 5 digital outputs (10V), plus one 12 bit DAC output with an active output filter (~ -6/6V, suitable for audio, too). in addition, there's four bipolar CV inputs (12 bit, 10V range) as well as two digital inputs.** 
 
