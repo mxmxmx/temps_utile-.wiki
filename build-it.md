@@ -21,9 +21,14 @@ this is how it should look with the three TL074s installed (note the two 33k res
 
 ![](https://farm8.staticflickr.com/7508/16027321145_e3c8ff81c2_b.jpg)
 
-- finally. prepare the teensy: **you have to cut one trace**:
+- finally. prepare the teensy: **you have to cut one trace** AND **remove the onboard SMD LED**, otherwise the button that's attached to pin 13 won't work. (don't worry, your teensy will be ok). the LED is really largely superfluous.
+
+this is the trace: 
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
+
+you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron.
+
 
 - fitting the teensy: in addition to the 2x14 sockets/pin headers **we need to connect 3 further signals to the pads labelled "dac", "28" and "29" respectively**. since it's just 3 signals, i'd just use three little pieces of wire; solder it to the SMD pads first, then to the board (the teensy will come off easily for other uses by just snipping them off or desoldering them):
 
