@@ -15,6 +15,8 @@ type: ___________ XOR
 op1: ____________ 1
 op2: ____________ 3
 ```
+- channel 4 has an additional mode: `DAC`
+
 ### assigning CV inputs and clock source (internal/external):
 
 - long press the top bottom, that'll take you to the CV page:
