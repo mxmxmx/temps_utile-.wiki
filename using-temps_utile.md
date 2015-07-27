@@ -50,7 +50,7 @@ cv#4 -- >  -  -
 clk source:   EXT
 ```
 
-- clear assignments by changing the selected channel (ie using the left encoder). each CV input can be assigned to only one channel/parameter; that could be changed in the firmware but the menu will need to become more complex, too. 
+- assignments are cleared either by selecting destination `-`, by changing the destination channel (ie using the left encoder), or by changing the channel mode (in the main menu). each CV input can be assigned to only one channel/parameter; that could be changed in the firmware but the menu will need to become more complex, too. 
 
 - the last entry is for choosing the clock source (use the right encoder). default is EXT.
 
