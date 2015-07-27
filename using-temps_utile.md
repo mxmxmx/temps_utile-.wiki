@@ -38,7 +38,7 @@ cv#4 -- >  -  -
 clk source:   EXT
 ```
 
-- the parameters are assigned with the right encoder; what destinations are available will depend on the channel mode, assuming clock channel 3 is in LFSR mode, we can assign CV input #2 to modulate tap2:
+- the parameters are assigned with the right encoder; what destinations are available will depend on the channel mode, assuming clock channel 3 is in LFSR mode, we can assign CV input #2 to modulate, say, tap2:
 
 ```
 cv#1 -- >  -  - 
