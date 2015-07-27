@@ -48,6 +48,6 @@ clk source:   EXT
 - long press the upper button (next to the display). go to `clk source:  EXT`, and turn the right encoder to choose  
 `clk source:  INT`
 - the tempo is changed by long pressing the lower button. the display will now say something like:
-`1/4      120 (BPM) `; use the right encoder to adjust the BPM value, the left encoder to adjust the division (1/4, 1/8, 1/16). max values are 320 BPM (1/4, 1/8) resp 200 BPM (1/16) 
+`1/4 ___________ 120 (BPM) `; use the right encoder to adjust the BPM value, the left encoder to adjust the division (1/4, 1/8, 1/16). max values are 320 BPM (1/4, 1/8) resp 200 BPM (1/16) 
 
 - if clock source = EXT, nothing particular will happen when long pressing the button; the clock interval will be displayed `220 (ms)` for a few seconds.
