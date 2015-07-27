@@ -5,7 +5,16 @@
 - select the channel (1-6) you want to edit by pressing the tact switches to the right of the display (+/-). 
 - mode parameters are edited with the right encoder; you can move the cursor bar by pressing the encoder and change the parameter values by turning it.
 - the clock mode is selected with the left encoder, ie push the encoder to select a mode. the active mode is indicated with a little dot to its right, eg `LFSR•`. 
+- the modes/parameters should be fairly self-explanatory. here's an example: clock channel 5 in logic mode; here channel 1 and channel 3 are XOR'ed:
+ 
+```
+LOGIC•  _________  ch # 5
 
+pulse_w _________ 12
+type: ___________ XOR
+op1: ____________ 1
+op2: ____________ 3
+```
 ### assigning CV inputs and clock source (internal/external):
 
 - long press the top bottom, that'll take you to the CV page:
