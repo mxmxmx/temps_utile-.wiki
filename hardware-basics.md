@@ -15,7 +15,7 @@ the four CV inputs can be assigned to modulate resp. toggle any parameter.
 
 - digital inputs: GPIO pins 0 and 1; wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. (pcb rev 0 says diode to ground (unlabelled) – ignore this.
 
-- digital outputs: GPIO pins 2, 9, 10, 28, 29 --> non-inverting op amps, 1k output resistor; gain ~ 3x. 
+- digital outputs: GPIO pins 2, 9, 10, 28, 29 --> non-inverting op amps, 1k output resistor; gain ~ 3x. (rev 1 boards use pins 2, 5, 6, 7, 8, A14, to simplify wiring)
 
 - DAC output: onboard 12 bit DAC (A14) into 2x multiple feedback low pass, ~ 18kHz; 1k output resistor.
 
