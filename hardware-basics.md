@@ -9,7 +9,7 @@ the four CV inputs can be assigned to modulate resp. toggle any parameter.
  
 **i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff; here's the basics, anyway.
 
-- CV inputs: A3, A4, A5, A6. inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V). (note the inputs have to be inverted in the software):
+- CV inputs: A3, A4, A5, A6. inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V). (note the inputs have to be inverted in the software) (also NB - rev1 boards use a MCP6004 instead of TL074 + bat54s):
 
 ![](https://farm8.staticflickr.com/7564/15926519627_4b49ebe6d0_c.jpg)
 
