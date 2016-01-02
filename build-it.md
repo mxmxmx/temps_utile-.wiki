@@ -1,6 +1,8 @@
-generally speaking, it's a very easy + quick build. you can follow the values printed on the boards; no particular precautions required.
+### build it
 
-this is how it should look with the all the parts installed: 
+- generally speaking, it's a very easy + quick build. you can follow the values printed on the boards; no particular precautions required. (###though see below re OLED and teensy pin 13###)
+
+- this is how it should look with the all the parts installed: 
 
 ![](https://c2.staticflickr.com/6/5674/24024281022_1b89eb20aa_k.jpg)
 
@@ -25,22 +27,10 @@ this is how it should look with the all the parts installed:
 - you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron.
 
 
-- fitting the teensy: in addition to the 2x14 sockets/pin headers **we need to connect 3 further signals to the pads labelled "dac", "28" and "29" respectively**. since it's just 3 signals, i'd just use three little pieces of wire; solder it to the SMD pads first, then to the board (the teensy will come off easily for other uses by just snipping them off or desoldering them):
+- fitting the teensy: in addition to the 2x14 sockets/pin headers **we need to connect one further signal", ie the "dac"; 
 
     (1) the "dac" pad connects to teensy pin A14
-
-    (2) pad "28" connects to teensy pin 28 (smd pad on the bottomside of the teensy)
-
-    (3) pad "29" connects to teensy pin 29 (ditto) 
 
 for reference, here's the teensy pinout:
 
  ![](https://farm8.staticflickr.com/7580/16195612296_5fd11cb067_c.jpg)
-
-and a close up: 
-
-![](https://farm8.staticflickr.com/7462/16213654775_9d6beed5d4_b.jpg)
-
-- finally, here's the fully populated board (note the orientation of the teensy: the usb is facing outwards):
-
-![](https://farm8.staticflickr.com/7491/15593813353_7c59ec946c_b.jpg)
