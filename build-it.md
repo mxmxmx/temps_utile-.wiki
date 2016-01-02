@@ -4,6 +4,8 @@
 
 - simply ignore the pads labelled `29`, `AREF`, and `lm4040-3`; none of this is required.
 
+- `lm4040-5` **is** required; you can install either a sot-23 or TO-92 one, but not both! (of course)
+
 
 - this is how it should look with the all the parts installed -- note the socket for the teensy (with extra hole for the DAC pin):
 
