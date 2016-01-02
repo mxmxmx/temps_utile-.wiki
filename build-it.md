@@ -4,7 +4,6 @@
 
 - this is how it should look with the all the parts installed: 
 
-![](https://c2.staticflickr.com/6/5674/24024281022_1b89eb20aa_k.jpg)
 
 - pin header labelled "clk/DAC": connect the two pins where it says "DAC", ie the middle and top-most hole (cf picture above) (unless you have a teensy **3.0**, in which case there is no DAC: the jumper serves the purpose of switching output #4 between the DAC and a digital output pin). 
 
@@ -16,7 +15,7 @@
 
 ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
-- oled: use the upper header (the lower one is for the adafruit one, which i've never tested) and use a low profile socket; you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
+- oled: use a low profile socket; you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
 
 ![](https://farm8.staticflickr.com/7508/16027321145_e3c8ff81c2_b.jpg)
 
@@ -26,11 +25,3 @@
 
 - you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron.
 
-
-- fitting the teensy: in addition to the 2x14 sockets/pin headers **we need to connect one further signal", ie the "dac"; 
-
-    (1) the "dac" pad connects to teensy pin A14
-
-for reference, here's the teensy pinout:
-
- ![](https://farm8.staticflickr.com/7580/16195612296_5fd11cb067_c.jpg)
