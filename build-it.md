@@ -8,7 +8,7 @@
 
 - pin header labelled `clk/DAC`: connect the two pins where it says `DAC`, ie the middle and top-most hole (cf picture above) (unless you have a teensy **3.0**, in which case there is no DAC: the jumper serves the purpose of switching output #4 between the DAC and a digital output pin). 
 
-- ignore the pads labelled `29`, `AREF`, and `lm4040-3`; none of this required.
+- ignore the pads labelled `29`, `AREF`, and `lm4040-3`; none of this is required.
 
 - jacks: the jacks share the ground pad, facing each other:
 
