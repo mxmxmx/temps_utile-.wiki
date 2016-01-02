@@ -2,7 +2,7 @@
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the boards; no particular precautions required. (**though see note below re OLED and teensy pin 13/LED**)
 
-- this is how it should look with the all the parts installed: 
+- this is how it should look with the all the parts installed -- note the socket (2x14 + 1x1 for the DAC):
 
 
 - pin header labelled "clk/DAC": connect the two pins where it says "DAC", ie the middle and top-most hole (cf picture above) (unless you have a teensy **3.0**, in which case there is no DAC: the jumper serves the purpose of switching output #4 between the DAC and a digital output pin). 
