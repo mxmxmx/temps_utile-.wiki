@@ -1,6 +1,6 @@
 ### build it
 
-- generally speaking, it's a very easy + quick build. you can follow the values printed on the boards; no particular precautions required. (###though see below re OLED and teensy pin 13###)
+- generally speaking, it's a very easy + quick build. you can follow the values printed on the boards; no particular precautions required. (**though see below re OLED and teensy pin 13**)
 
 - this is how it should look with the all the parts installed: 
 
