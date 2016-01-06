@@ -11,13 +11,13 @@ the four CV inputs can be assigned to modulate resp. toggle any parameter.
 
 ### CV inputs:
 
-- A3, A4, A5, A6. inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V). (note the inputs have to be inverted in the software) (also NB - rev1 boards use a MCP6004 instead of TL074 + bat54s):
+- A3, A4, A5, A6. inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V). (note the inputs have to be inverted in the software) (also NB - **rev1 boards (the blue ones) use a MCP6004** instead of TL074 + bat54s):
 
 ![](https://farm8.staticflickr.com/7564/15926519627_4b49ebe6d0_c.jpg)
 
 ### digital inputs: 
 
-- GPIO pins 0 and 1; wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. (pcb rev 0 says diode to ground (unlabelled) – ignore this.
+- GPIO pins 0 and 1; wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. 
 
 ### digital outputs: 
 
