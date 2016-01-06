@@ -1,6 +1,6 @@
 ### build it
 
-- generally speaking, it's a very easy + quick build. you can follow the values printed on the board (simply use 470n for the one cap labelled 330n); other than that, no particular precautions are required **though see the notes below re (1) OLED pins/aluminium panels and (2) teensy pin 13/LED**. the teensy SMD LED **needs** to be removed for things to work properly.
+- generally speaking, it's a very easy + quick build. you can follow the values printed on the board (simply use 470n for the one cap labelled 330n); other than that, no particular precautions are required -- **though see the notes below re (1) OLED pins/aluminium panels and (2) teensy pin 13/LED**. the teensy SMD LED **needs** to be removed for things to work properly.
 
 - simply ignore the pads labelled `29`, `AREF`, `lm4040-3` and `79L05`; none of this is required.
 
