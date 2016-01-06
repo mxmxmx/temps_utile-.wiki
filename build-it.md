@@ -1,6 +1,6 @@
 ### build it
 
-- generally speaking, it's a very easy + quick build. you can follow the values printed on the board (simply use 470n for the one cap labelled 330n); other than that, no particular precautions are required. **though see the notes below re**
+- generally speaking, it's a very easy + quick build. you can follow the values printed on the board (simply use 470n for the one cap labelled 330n); other than that, no particular precautions are required. **though see the notes below re:**
  
   - OLED pins/aluminium panels (these shouldn't **touch**).
   - teensy pin 13/LED**: the teensy SMD LED **needs** to be removed for things to work properly.
