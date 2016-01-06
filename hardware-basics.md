@@ -9,14 +9,24 @@ the four CV inputs can be assigned to modulate resp. toggle any parameter.
  
 **i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff; here's the basics, anyway.
 
-- CV inputs: A3, A4, A5, A6. inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V). (note the inputs have to be inverted in the software) (also NB - rev1 boards use a MCP6004 instead of TL074 + bat54s):
+### CV inputs:
+
+- A3, A4, A5, A6. inverting op amp with negative offset (via trimpot). typically, the offset will be set to half the ADC range, so the inputs will be 'bipolar' (+/- 5V). (note the inputs have to be inverted in the software) (also NB - rev1 boards use a MCP6004 instead of TL074 + bat54s):
 
 ![](https://farm8.staticflickr.com/7564/15926519627_4b49ebe6d0_c.jpg)
 
-- digital inputs: GPIO pins 0 and 1; wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. (pcb rev 0 says diode to ground (unlabelled) – ignore this.
+### digital inputs: 
 
-- digital outputs: GPIO pins 2, 9, 10, 28, 29 --> non-inverting op amps, 1k output resistor; gain ~ 3x. (rev 1 boards use pins 2, 5, 6, 7, 8, A14, to simplify wiring)
+- GPIO pins 0 and 1; wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. (pcb rev 0 says diode to ground (unlabelled) – ignore this.
 
-- DAC output: onboard 12 bit DAC (A14) into 2x multiple feedback low pass, ~ 18kHz; 1k output resistor.
+### digital outputs: 
 
-- encoders: the encoders use GPIO pins 13, 15, 16 resp. 21, 22, 23; the two tact switches use pins 4 and 5.
+- GPIO pins 2, 9, 10, 28, 29 --> non-inverting op amps, 1k output resistor; gain ~ 3x. (rev 1 boards use pins 2, 5, 6, 7, 8, A14, to simplify wiring)
+
+### DAC output: 
+
+- onboard 12 bit DAC (A14) into 2x multiple feedback low pass, ~ 18kHz; 1k output resistor.
+
+### encoders: 
+
+- the encoders use GPIO pins 13, 15, 16 resp. 21, 22, 23; the two tact switches use pins 4 and 5.
