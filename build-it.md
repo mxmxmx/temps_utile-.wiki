@@ -3,7 +3,7 @@
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board (simply use 470n for the one cap labelled 330n); other than that, no particular precautions are required. **though make sure to look at the notes below re:**
  
   - OLED pins/aluminium panels (these shouldn't **touch**).
-  - teensy pin 13/LED**: the teensy SMD LED **needs** to be removed for things to work properly.
+  - teensy pin 13/LED: the onboard teensy SMD LED **needs** to be removed for things to work properly.
 
 - you can ignore the pads labelled `29`, `AREF`, `lm4040-3` and `79L05`; none of this is required.
 
