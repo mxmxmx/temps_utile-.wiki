@@ -2,9 +2,9 @@
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the boards; no particular precautions required. (**though see note below re OLED and teensy pin 13/LED**)
 
-- simply ignore the pads labelled `29`, `AREF`, and `lm4040-3`; none of this is required.
+- simply ignore the pads labelled `29`, `AREF`, `78L05` `lm4040-3`; none of this is required.
 
-- `lm4040-5` **is** required; you can install either a sot-23 or TO-92 one, but not both! (of course)
+- `lm4040-5` **is** required (you _could_ alternatively install a TO-92 78L05 (pcb top), but not both! (of course))
 
 
 - this is how it should look with the all the parts installed -- note the socket for the teensy (with extra hole for the DAC pin):
