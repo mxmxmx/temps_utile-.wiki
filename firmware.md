@@ -4,7 +4,7 @@
 - you then need to install three [libraries](https://github.com/mxmxmx/temps_utile-/tree/master/soft/libraries): one for the encoders (**rotaryplus**); **spi4teensy3_14** and **u8g_teensy_14** to drive the display. put them in your libraries folder and restart the arduino IDE.
 - when using the blue (= rev1) boards, make sure to uncomment 
 
-`#define _TEMPS_UTILE_REV` [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/temps_utile/temps_utile.ino#L21) and [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/libraries/u8g_teensy_14/u8g_teensy_14.cpp#L5)
+`#define _TEMPS_UTILE_REV` [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/temps_utile/temps_utile.ino#L20) and [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/libraries/u8g_teensy_14/u8g_teensy_14.cpp#L5)
 - you should now be able to compile the temps_utile firmware. now upload it to your board (in "Tools" select: "Board > Teensy3.1", "CPU Speed > 96 MHz (overclock),* and your usb port). the display should come to life now: **
 
 ![](https://farm4.staticflickr.com/3845/14895548967_a5a993f94c_b.jpg)
