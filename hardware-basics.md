@@ -1,13 +1,18 @@
 #hardware basics
 
-the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) board (ie plus clock outputs, minus the quad DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action but for dialling in complex clock sequences. 
+- the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) board (ie plus clock outputs, minus the quad DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action but for dialling in complex clock sequences. 
 
-either way, **the board features 5 digital outputs (10V), plus one 12 bit DAC output with an active output filter (~ -6/6V, suitable for audio, too). in addition, there's four bipolar CV inputs (12 bit, 10V range) as well as two digital inputs.** 
+- either way, **the board features 5 digital outputs (10V), plus one 12 bit DAC output with an active output filter (~ -6/6V, suitable for audio, too). in addition, there's four bipolar CV inputs (12 bit, 10V range) as well as two digital inputs.** 
 
-the example firmware is a **6x clock sequencer** with six independent (or interacting) channels; each channel features the following five modes:  LFSR, RANDOM, CLOCK DIVISION, EUCLIDIAN, and LOGIC. channel #4 has additional DAC modes: presently that's 'random' and 'binary', a 6 bit binary sequencer (clock output state 1: MSB, ... clock output state 6: LSB).
-the four CV inputs can be assigned to modulate resp. toggle any parameter.
+- the example firmware is a **6x clock sequencer** with six independent (or interacting) channels; each channel features the following five modes:  LFSR, RANDOM, CLOCK DIVISION, EUCLIDIAN, and LOGIC. 
+
+- channel #4 has additional DAC modes: presently that's 'random' and 'binary', a 6 bit binary sequencer (clock output state 1: MSB, ... clock output state 6: LSB).
+
+- the four CV inputs can be assigned to modulate resp. toggle any parameter.
  
-**i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff; here's the basics, anyway.
+===================
+
+- **i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff; here's the basics, anyway.
 
 ### CV inputs:
 
