@@ -9,6 +9,9 @@
 
 - the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), but not both! (of course))
 
+- here's the silkscreen (bottom) for orientation:
+
+ ![](https://c2.staticflickr.com/2/1577/26061693643_bf04a1bc85_k.jpg)
 
 - this is how it should look with the all the parts installed -- note the socket for the teensy (with extra hole for the DAC pin):
 
