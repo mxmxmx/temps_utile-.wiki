@@ -10,7 +10,7 @@
 
 #calibrate inputs:
 
-- finalyl: test/adjust the CV inputs and the reset clock input: **power up the module while keeping the left encoder pushed down (keep pushing for about 3 seconds).** on the display, you should see something like: 
+- finally: test/adjust the CV inputs and the reset clock input: **power up the module while keeping the left encoder pushed down (keep pushing for about 3 seconds).** on the display, you should see something like: 
 
 `cv1 --> xxx`
 
