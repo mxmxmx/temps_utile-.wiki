@@ -16,7 +16,7 @@
 
 ### CV inputs:
 
-- A3, A4, A5, A6. inverting op amp with negative offset (via trimpot / LM4040-5). typically, the offset will be set to half the ADC range, so the inputs will be bipolar (+/- 5V):
+- A3, A4, A5, A6. inverting op amp with negative offset (via trimpot / LM4040-5). typically, the offset will be set to half the ADC range, so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing-&-trouble-shooting#calibrate-inputs)).
 
     <img src="https://c2.staticflickr.com/2/1575/26123853883_01eb0469b1_b.jpg" width="90%">.
 
