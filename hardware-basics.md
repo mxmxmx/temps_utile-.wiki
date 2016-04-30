@@ -1,6 +1,6 @@
 #hardware basics
 
-- the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) board (ie plus clock outputs, minus the quad DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action but for dialling in complex clock sequences. 
+- the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) module (ie plus clock outputs, minus the quad DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action but for dialling in complex clock sequences. 
 
 - either way, **the board features 5 digital outputs (10V), plus one 12 bit DAC output with an active output filter (~ -6/6V, suitable for audio, too). in addition, there's four bipolar CV inputs (12 bit, 10V range) as well as two digital inputs.** 
 
@@ -18,7 +18,7 @@
 
 - A3, A4, A5, A6. inverting op amp with negative offset (via trimpot / LM4040-5). typically, the offset will be set to half the ADC range, so the inputs will be bipolar (+/- 5V):
 
-    <img src="https://c2.staticflickr.com/2/1483/25836385373_b4f687dbb7_b.jpg" width="90%">.
+    <img src="https://c2.staticflickr.com/2/1575/26123853883_01eb0469b1_b.jpg" width="90%">.
 
 - (note the inputs have to be inverted in the software) (also NB - **rev1 boards (the blue ones) use a MCP6004** instead of TL074 + bat54s).
 
@@ -26,6 +26,8 @@
 ### digital inputs: 
 
 - GPIO pins 0 and 1; wired as transistor switches, directly to the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. 
+
+    <img src="https://camo.githubusercontent.com/09a767050a158e35f9f62643195df4fe22547d04/68747470733a2f2f63322e737461746963666c69636b722e636f6d2f362f353739342f32323733393732373534335f613566376234666332385f632e6a7067" width="90%">.
 
 ### digital outputs: 
 
