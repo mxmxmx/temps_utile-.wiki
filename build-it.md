@@ -19,19 +19,21 @@
 
 - pin header labelled `clk/DAC`: connect the two pins where it says `DAC`, ie the middle and top-most hole (cf picture above) (unless you have a teensy **3.0**, in which case there is no DAC: the jumper serves the purpose of switching output #4 between the DAC and a digital output pin). 
 
-###jacks: the jacks share the ground pad, facing each other:
+###jacks: 
+
+- the jacks share the ground pad, facing each other:
 
 ![](https://farm8.staticflickr.com/7523/15841583607_9831411ac0_b.jpg)
 
 ###encoders: 
 
-- if using the bourns ones, they're not tall enough. you have to solder them onto the top side of the board, so that they line up with the jacks:
+- if using the Bourns ones, they're **not tall enough**. you have to solder them onto the top side of the board, so that they line up with the jacks:
 
 ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
 ###oled: 
 
-- use a low profile socket; you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
+- use a **low profile socket**. you'll have to trim the pins somewhat (or replace the header) so as to make things fit / line up with the other components (ie jacks, encoders):
 
 ![](https://c2.staticflickr.com/2/1656/26451997170_da7bf6df1c_c.jpg)
 
