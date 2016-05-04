@@ -23,17 +23,23 @@
 
 ![](https://farm8.staticflickr.com/7523/15841583607_9831411ac0_b.jpg)
 
-###encoders: if using the bourns ones, they're not tall enough. you have to solder them onto the top side of the board, so that they line up with the jacks:
+###encoders: 
+
+- if using the bourns ones, they're not tall enough. you have to solder them onto the top side of the board, so that they line up with the jacks:
 
 ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
-###oled: use a low profile socket; you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
+###oled: 
+
+- use a low profile socket; you'll have to trim the pins somewhat so as to make things fit / line up with the other components (ie jacks, encoders):
 
 ![](https://c2.staticflickr.com/2/1656/26451997170_da7bf6df1c_c.jpg)
 
 - if using an aluminium panel, **make sure the OLED pins don't touch the panel!** (ie cut them flush with the pcb)!
 
-###finally. prepare the teensy: **you have to cut one trace** AND **remove the onboard SMD LED**, otherwise the button that's attached to pin 13 won't work. (don't worry, your teensy will be ok). the LED is really largely superfluous. this is the trace: 
+###finally. prepare the teensy: 
+
+- **you have to cut one trace** AND **remove the onboard SMD LED**, otherwise the button that's attached to pin 13 won't work. (don't worry, your teensy will be ok). the LED is really largely superfluous. this is the trace: 
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
