@@ -1,6 +1,10 @@
 #testing:
 
-- check the **basic functions** first: power up the module and **patch a clock signal into the main clock input** (see picture below); the display should track the incoming clock and you should see the incoming clock passed on to each of the six clock outputs. (the outputs should be ~10V, except for output #4, which should be ~6V). if you can't see the module responding at all, chances are something is wrong with the clock input. check your soldering around the NPN transistors. if individual outputs fail, check around the lower two TL074s.
+- check the **basic functions** first: power up the module and **patch a clock signal into the main clock input**: 
+
+  - the display should **track** the incoming clock and you should see the incoming clock passed on to each of the six clock outputs.
+  - the 5 digital outputs should be ~10V, output #4 (= DAC) should be ~6V. 
+  - if you can't see the module responding at all, chances are something is wrong with the clock input. check your soldering around the NPN transistors. if individual outputs fail, check around the lower two TL074s.
  
 - now test the **two tact switches** next to the display: push the top button: the main menu page should show. push it again: this should take you to the next channel (2, 3, 4, etc). pushing the lower button should select the previous channel. now long press / hold the top encoder: you should enter the CV menu; long pressing the lower button will take you to the clock display/screen saver. when external clock mode is selected, a line saying `xxx (ms)` will light up for a few seconds, displaying the interval in between successive clocks (in milliseconds).
 
@@ -10,7 +14,7 @@
 
 #calibrate inputs:
 
-- finally: test/adjust the CV inputs and the reset clock input: **power up the module while keeping the left encoder pushed down (keep pushing for about 3 seconds).** on the display, you should see something like: 
+- now, test/adjust the CV inputs and the reset clock input: to do so, **power up the module while keeping the left encoder pushed down (keep pushing for about 3 seconds).** on the display, you should see something like: 
 
 `cv1 --> xxx`
 
@@ -20,10 +24,12 @@
 
 `cv4 --> xxx`
 
-where `xxx` is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. **with the trimmer on the back, adjust the value until xxx says 512 (roughly).** if one or several values is/are seriously off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). 
+- where `xxx` is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. **with the trimmer on the back, adjust the value until xxx says 512 (roughly).** if one or several values is/are seriously off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). 
 
-- if done, push the right encoder; you'll see `CLK2 --> OFF` on the display. patch a clock signal into the second clock input ('reset'). the display should now toggle between `CLK2 --> OFF` and `CLK2 --> CLK`. if not, check your soldering around the npn transistors.
+- if done, push the right encoder. you'll see another page saying `DAC --> 0.0v` ; this is to adjust the DAC offset, or the clock/logic low level. trim the value to 0v or some value slightly less than 0v.
 
-- push the right encoder to return to the main menu.
+- when done, push the right encoder again: you'll see `CLK2 --> OFF` on the display. patch a clock signal into the second clock input ('reset'). the display should now toggle between `CLK2 --> OFF` and `CLK2 --> CLK`. if not, check your soldering around the npn transistors.
+
+- push the right encoder once more to return to the main menu.
 
 ![](https://farm8.staticflickr.com/7507/15596042193_41b4ac302b_b.jpg)
