@@ -3,7 +3,7 @@
 - check the **basic functions** first: power up the module and **patch a clock signal into the main clock input**: 
 
   - the display should **track** the incoming clock and you should see the incoming clock passed on to each of the six clock outputs.
-  - the 5 digital outputs should be ~10V, output #4 (= DAC) should be ~6V. 
+  - the 5 digital outputs should be outputting **~10V** pulses, the one from output #4 (= DAC) should be **~6V**. 
   - if you can't see the module responding at all, chances are something is wrong with the clock input. check your soldering around the NPN transistors. if individual outputs fail, check around the lower two TL074s.
  
 - now test the **two tact switches** next to the display: push the top button: the main menu page should show. push it again: this should take you to the next channel (2, 3, 4, etc). pushing the lower button should select the previous channel. now long press / hold the top encoder: you should enter the CV menu; long pressing the lower button will take you to the clock display/screen saver. when external clock mode is selected, a line saying `xxx (ms)` will light up for a few seconds, displaying the interval in between successive clocks (in milliseconds).
