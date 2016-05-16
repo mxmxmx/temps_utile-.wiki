@@ -6,6 +6,6 @@
 
 [firmware](https://github.com/mxmxmx/temps_utile-/wiki/firmware)
 
-[testing / calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing-&-trouble-shooting)
+[testing / calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)
 
 [usage](https://github.com/mxmxmx/temps_utile-/wiki/using-temps_utile)
