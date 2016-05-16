@@ -18,14 +18,12 @@
 
 - to do so, **power up the module while keeping the left encoder pushed down** (keep pushing for about 3 seconds). on the display, you should see something like: 
 
-`cv1 --> xxx`
-
-`cv2 --> xxx`
-
-`cv3 --> xxx`
-
-`cv4 --> xxx`
-
+  ```
+  cv1 --> xxx
+  cv2 --> xxx
+  cv3 --> xxx
+  cv4 --> xxx
+  ```
 - where `xxx` is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. **with the trim-pot on the back, adjust the value until xxx says 512 (roughly).** if one or several values is/are seriously off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). 
 
 - if done, push the right encoder. you'll see another page saying `DAC --> 0.0v` ; this is to adjust the DAC offset = the clock/logic low level. trim the value to **0v or some value slightly less than 0v**.
