@@ -6,12 +6,12 @@
 
 - lastly, when **not** using the blue (= rev1) boards, make sure to comment out:
 
-`#define _TEMPS_UTILE_REV` [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/temps_utile/temps_utile.ino#L20) and [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/libraries/u8g_teensy_14/u8g_teensy_14.cpp#L5)
+  `#define _TEMPS_UTILE_REV` [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/temps_utile/temps_utile.ino#L20) and [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/libraries/u8g_teensy_14/u8g_teensy_14.cpp#L5)
 
-- you should now be able to compile the temps_utile firmware. now upload it to your board (in "Tools" select: "Board > Teensy3.1", "CPU Speed > 96 MHz (overclock),* and your usb port). the display should come to life now: **
+- you should now be able to **compile** the temps_utile firmware. now download it to your board (in `Tools` select: `Board > Teensy3.1` and `CPU Speed > 96 MHz (overclock)`). the display should come to life now: 
 
 ![](https://farm4.staticflickr.com/3845/14895548967_a5a993f94c_b.jpg)
 
-- ( * ) in practice, **better to run the whole thing at 120 MHz**. to do so, you need to first edit the file teensy boards.txt file (on osx, the path would be: /Applications/Arduino.app/Contents/Resources/Java/hardware/teensy/boards.txt ): find the line that says "teensy31.menu.speed.120.name=120 MHz (overclock)", and remove the hash character. save and restart the arduino IDE; in the "Tools > CPU Speed" menu, select "120 MHz (overclock)". re-upload the sketch.
+- ( * ) in practice, **better to run the whole thing at 120 MHz**. to do so, you need to first edit the file teensy boards.txt file (on osx, the path would be: `/Applications/Arduino.app/Contents/Resources/Java/hardware/teensy/boards.txt` ): find the line that says `teensy31.menu.speed.120.name=120 MHz (overclock)`, and remove the hash character. save and restart the arduino IDE; in the `Tools > CPU Speed` menu, select `120 MHz (overclock)`. re-upload the sketch.
 
-- ( ** ) the default setting is "clock: external" and "mode: clock division", so you should see 6 empty boxes, doing nothing. plug in a clock signal into the main clock input and (if all went well) the boxes should start blinking.
+- ( ** ) the default setting is `clock: external` and `mode: clock division`, so you should see 6 empty boxes, doing nothing. plug in a clock signal into the main clock input and (if all went well) the boxes should start blinking.
