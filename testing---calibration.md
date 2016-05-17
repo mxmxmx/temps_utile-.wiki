@@ -14,9 +14,9 @@
 
 #calibration:
 
-- now, test/adjust the **CV inputs**, **DAC** offset, and the reset clock input. 
+- now, test/adjust the **CV inputs**, **DAC** offset, and the reset clock input. you'll need: a DMM.
 
-- to do so, **power up the module while keeping the left encoder pushed down** (keep pushing for about 3 seconds). on the display, you should see something like: 
+- first, power up the module while **keeping the left encoder pushed down** (keep pushing for about 3 seconds). on the display, you should see something like: 
 
   ```
   cv1 --> xxx
@@ -24,12 +24,23 @@
   cv3 --> xxx
   cv4 --> xxx
   ```
-- where `xxx` is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. **with the trim-pot on the back, adjust the value until xxx says 512 (roughly).** if one or several values is/are seriously off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). 
+- where `xxx` is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. 
 
-- if done, push the right encoder. you'll see another page saying `DAC --> 0.0v` ; this is to adjust the DAC offset = the clock/logic low level. trim the value to **0v or some value slightly less than 0v**.
+- **with the trim-pot on the back, adjust the value until xxx says 512 (roughly).** if one or several values is/are seriously off, check your soldering around the topmost TL074 (the one in the vicinity of the teensy). 
 
-- when done, push the right encoder again: you'll see `CLK2 --> OFF` on the display. patch a clock signal into the second clock input ('reset'). the display should now toggle between `CLK2 --> OFF` and `CLK2 --> CLK`. if not, check your soldering around the npn transistors.
+- if done, push the right encoder. you'll see another page saying:
 
-- push the right encoder once more to return to the main menu.
+   ```
+   DAC --> 0.0v
+   adjust code:  1650
+
+   ... use R encoder
+   ```
+
+- this is to adjust the **DAC offset** = the clock/logic low level. using the encoder (R), trim the DAC code (default = `1650`) until you can see **0v** at output 4 (= DAC channel) or some value **slightly less than 0v** (using the digital multimeter.)
+
+- when done, push the right encoder again: you'll see `CLK2 --> OFF` on the display. this is just to test the 'reset' input is working: patch a clock signal into the second/lower clock input. the display should now toggle between `CLK2 --> OFF` and `CLK2 --> CLK`. if not, check your soldering around the NPN transistors.
+
+- push the right encoder once more to save the settings and return to the main menu.
 
 ![](https://farm8.staticflickr.com/7507/15596042193_41b4ac302b_b.jpg)
