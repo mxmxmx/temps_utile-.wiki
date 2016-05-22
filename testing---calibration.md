@@ -32,7 +32,7 @@
   cv3 --> xxx
   cv4 --> xxx
   ```
-- where `xxx` is some value 0 < xxx < 1023; they might flip every now and then, but shouldn't fluctuate wildly. 
+- where `xxx` is some value `0 < xxx < 1023`; they might flip every now and then, but shouldn't fluctuate wildly. 
 
 - **with the trim-pot on the back, adjust the value until xxx says `512` (roughly).** if one or several values is/are seriously off, check your soldering around the topmost op amp (the MCP6004 one in vicinity of the teensy). 
 
