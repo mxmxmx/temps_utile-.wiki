@@ -7,7 +7,7 @@
 
 - you can ignore the pads labelled `29`, `AREF`, `lm4040-3` and `79L05`; none of this is required.
 
-- the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course))
+- the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF* using a 78L05 regulator, you also have to leave off the 1k resistor marked with a `*`)
 
 - here's the silkscreen (bottom) for orientation:
 
