@@ -1,15 +1,15 @@
 ### build it
 
-- generally speaking, it's a very easy + quick build. you can follow the values printed on the board (simply use 470n for the one cap labelled 330n); other than that, no particular precautions are required. **though make sure to look at the notes below re:**
+- generally speaking, it's a very easy + quick build. you can follow the values printed on the board (simply use 470n for the one cap labelled 330n (fixed in rev 1.**b**)); other than that, no particular precautions are required. **though make sure to look at the notes below re:**
  
   - OLED pins/aluminium panels (these shouldn't **touch**).
-  - teensy pin 13/LED: the onboard teensy SMD LED **needs** to be removed for things to work properly.
+  - teensy pin 13/LED: the onboard teensy SMD LED **needs** to be removed for things to work properly (fixed in rev 1.**b**).
 
 - you can ignore the pads labelled `29`, `AREF`, `lm4040-3` and `79L05`; none of this is required.
 
-- the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF* using a 78L05 regulator, you also have to leave off the 1k resistor marked with a `*`)
+- the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF* using a 78L05 regulator, you also have to leave off the 1k resistor marked with a `*` (!))
 
-- here's the silkscreen (bottom) for orientation:
+- here's the silkscreen (bottom) for orientation (rev 1):
 
  ![](https://c2.staticflickr.com/2/1577/26061693643_bf04a1bc85_k.jpg)
 
@@ -41,7 +41,7 @@
 
 ###finally. prepare the teensy: 
 
-- **you have to cut one trace** AND **remove the onboard SMD LED**, otherwise the button that's attached to pin 13 won't work. (don't worry, your teensy will be ok). the LED is really largely superfluous. this is the trace: 
+- **you have to cut one trace** AND -- pre revision 1.b -- **remove the onboard SMD LED**, otherwise the button that's attached to pin 13 won't work. (don't worry, your teensy will be ok). the LED is entirely superfluous. this is the trace: 
 
 ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
