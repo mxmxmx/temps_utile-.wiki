@@ -1,19 +1,25 @@
-### build it
+# build it
 
   ![rev1b](https://c2.staticflickr.com/8/7298/27267559846_d7a3503ed5_b.jpg)
 
+###notes:
+
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board (simply use 470n for the one cap labelled 330n (silkscreen fixed in rev 1.**b**)); other than that, no particular precautions are required. **though make sure to look at the notes below re:**
  
-  - OLED pins/aluminium panels (these shouldn't **touch**).
+  - OLED pins/aluminium panels (these shouldn't **touch** !).
   - teensy **pin 13/LED**: the onboard teensy SMD LED **needs** to be removed for things (the respective button) to work properly (fixed in rev 1.**b**).
 
 - you can ignore the pads labelled `29`, `AREF`, `lm4040-3` and `79L05`; none of this is required.
 
-- the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF* using a 78L05 regulator, you also have to leave off the 1k resistor marked with a `*` (!))
+- the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF** using a 78L05 regulator, you also have to leave off the 1k resistor marked with a `*` (!))
+
+###silkscreeen:
 
 - here's the silkscreen (bottom) for orientation (rev 1):
 
  ![](https://c2.staticflickr.com/2/1577/26061693643_bf04a1bc85_k.jpg)
+
+###populate:
 
 - this is how it should look with the all the parts installed -- note the socket for the teensy (with extra hole for the DAC pin):
 
