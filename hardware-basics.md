@@ -16,11 +16,12 @@
 
 ### CV inputs:
 
-- A3, A4, A5, A6. inverting op amp with negative offset (via trimpot / LM4040-5). typically, the offset will be set to half the ADC range, so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing-&-trouble-shooting#calibrate-inputs)).
+- A3, A4, A5, A6. inverting op amp with negative offset (via LM4040-5). the offset is set to half the ADC range, so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing-&-trouble-shooting#calibrate-inputs)).
 
-    <img src="https://c2.staticflickr.com/2/1575/26123853883_01eb0469b1_b.jpg" width="90%">.
+    <img src="https://c2.staticflickr.com/8/7615/27241281983_ef11708823_o.png" width="90%">.
 
-- (note the inputs have to be inverted in the software) (also NB - **rev1 boards (the blue ones) use a MCP6004** instead of TL074 + bat54s).
+- note the silkscreen (wrongly) says `49k9` (whereas you should use `100k`).
+- (also note the inputs have to be inverted in the software) (also NB - **rev1 boards (the blue ones) use a MCP6004** instead of TL074 + bat54s).
 
 
 ### digital inputs: 
