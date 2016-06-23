@@ -57,5 +57,5 @@
 
   ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
-- you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron.
+- you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron. **NB: if you have a pcb labelled `rev 1.b`, this is no longer required** (as noted).
 
