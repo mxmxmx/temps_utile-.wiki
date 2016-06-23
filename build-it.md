@@ -9,13 +9,13 @@
   - OLED pins/aluminium panels (these shouldn't **touch** !).
   - teensy **pin 13/LED**: the onboard teensy SMD LED **needs** to be removed so that the right encoder switch can work properly (fixed in rev 1.**b**).
 
-- you can ignore the pads labelled `29`, `AREF`, `lm4040-3` and `79L05`; none of this is required.
+- you can ignore the pads labelled `CV trim`, `29`, `AREF`, `lm4040-3` and `79L05`; none of this is required.
 
 - the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF** using a 78L05 regulator, you also have to leave off the 1k resistor marked with a `*` (!)). 
 
 ###silkscreeen:
 
-- here's the [silkscreen](https://c2.staticflickr.com/2/1577/26061693643_5ea36db7e7_o.png) (bottom) for orientation (rev 1). (rev 1b is basically identical) 
+- here is the [silkscreen](https://c2.staticflickr.com/2/1577/26061693643_5ea36db7e7_o.png) (bottom) for orientation (rev 1). (rev 1b is basically identical) 
 
 ###populate:
 
