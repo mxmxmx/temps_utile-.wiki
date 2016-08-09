@@ -6,6 +6,8 @@
 
   - pin usage is different: pins `28` and `29` are used as clock outputs = you **have to** solder the pads that say `28` and `29 `to the eponymous **SMD pads on the bottom of the teensy** (which is a bit of a nuisance, which is why i've changed that in the revised version). 
 
+  - you **have to** use a 79L05 for the -5V offset (there's no LM4040-5V); that's the part right next to the 3 pin header labelled `CV trim`.
+
 - the four sot-23 parts in vicinity of the teensy are **bat54s** (mouser # 78-BAT54S-G3-08), these **protect** the ADC from overvoltage; hence you want them there.
 
 - **ignore** the parts labelled `LM1432`, `AREF`, and `lm4040-3`; they're not needed. 
