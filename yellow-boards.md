@@ -1,6 +1,6 @@
 notes for rev.0 PCBs:
 
-- just **leave off** the `LM1432` part and jumper the `3v3` pad right above it, they're not needed. 
+- just **ignore** the parts labelled `LM1432`, `AREF`, and `lm4040-3`; they're not needed. also ignore the jumper labelled `3v3` pad right above the `LM1432` footprint.
 
 - for the four diodes at the bottom of the board, use **33k** or if you have any, use a Schottky diode ('minimelf'), either will protect the transistors from too much V_ebo. 
 
