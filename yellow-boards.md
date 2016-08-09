@@ -1,8 +1,9 @@
-notes for rev.0 PCBs (= yellow PCBs):
+#notes for rev.0 PCBs (= yellow PCBs):
 
-- the main difference vs. rev.1 are:
+- **the main difference vs. rev.1 are**:
 
   - the quad op amp is a **TL074**.
+
   - pin usage is different: pins `28` and `29` are used as clock outputs = you **have* to connect the pads that say `28` and `29 `to the eponymous **SMD pads on the bottom of the teensy** (which is a bit of a nuisance, which is why i've changed that in the revised version). 
 
 - the four sot-23 parts in vicinity of the teensy are **bat54s** (mouser # 78-BAT54S-G3-08), these **protect** the ADC from overvoltage; hence you want them there.
