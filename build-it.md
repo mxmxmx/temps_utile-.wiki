@@ -7,11 +7,12 @@
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except omit the trimpot and use 100k where it says 49k9** (around the MCP6004); other than that, no particular precautions are required. **though make sure to look at the notes below re:**
  
   - OLED pins/aluminium panels (these shouldn't **touch** !).
+  - jumpers.
   - teensy **pin 13/LED**: the onboard teensy SMD LED **needs** to be removed so that the right encoder switch can work properly (fixed in rev 1.**b**).
 
-- you can ignore the pads labelled `CV trim`, `29`, `AREF`, `lm4040-3` and `79L05`; none of this is required.
+- simply ignore the pads labelled `29` and `79L05`; none of this is required.
 
-- the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF** using a 78L05 regulator, you also have to leave off the 1k resistor marked with a `*` (!)). 
+- the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) (you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF** using a 79L05 regulator, you also have to leave off the 1k resistor marked with a `*` (!)). 
 
 - if you happen to still have an older PCB revision (yellow) see [here](https://github.com/mxmxmx/temps_utile-/wiki/yellow-boards).
 
@@ -25,7 +26,7 @@
 
   ![](https://c2.staticflickr.com/6/5674/24024281022_752e4cc123_o.png)
 
-- pin header labelled `clk/DAC`: connect the two pins where it says `DAC`, ie the middle and top-most hole (cf picture above) (unless you have a teensy **3.0**, in which case there is no DAC: the jumper serves the purpose of switching output #4 between the DAC and a digital output pin). 
+- pin header labelled `clk/DAC`: connect the two pins where it says `DAC`, ie the middle and top-most hole (cf picture above) (unless you have a teensy **3.0**, in which case there is no DAC: the **jumper** serves the purpose of switching output #4 between the DAC and a digital output pin). 
 
 - the trimpot jumper (simply use wire) goes between the square pin and the middle pin:
 
