@@ -3,26 +3,26 @@
 ... a fairly simple breakout board for teensy 3.x, focused on **clock sequencing** (the name may suggest as much -- it was stolen from M. **Louis Lapicque** (see: idem, 1907: Sur l'excitation par décharge de condensateurs; détermination directe de la durée et de la quantité utiles. Comptes Rendus Soc. Biol. (Paris) 62, 701-704).
 
 
-![](https://farm8.staticflickr.com/7507/15596042193_41b4ac302b_b.jpg)
-
-**- 2 clock inputs (ext. clock; reset)**
+**- 2 clock inputs**
 
 **- 4 CV inputs (bipolar, assignable to any parameter)**
 
 **- 6 clock outputs (5 digital, 1 DAC (12 bit))**
 
-**- 5 modes, selectable per channel (params / channel):** 
+**- 6 modes, selectable per channel (params / channel):** 
 
-- clock division (pulse-width, divisor, inverted)
+- trigger sequencer/sequence editor
 
-- LFSR (pulse-width, length, tap1, tap2)
+- clock division/multiplication
 
-- random (pulse-width, N, inverted)
+- LFSR
 
-- euclidian (pulse-width, N (length), K (fill), offset)
+- random w/ treshold
 
-- logic (pulse-width, mode (AND, OR, XOR, NAND, NOR), op1, op2)
+- euclidian
 
-- DAC (channel #4 only): random, binary (+/- 5 volts))
+- logic (AND, OR, XOR, XNOR, NAND, NOR)
+
+- DAC (channel #4 only): random, binary, "Turing", logistic (+/- 5 volts))
 
 25 mm Depth
