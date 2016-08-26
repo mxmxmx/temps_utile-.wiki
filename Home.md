@@ -23,6 +23,6 @@
 
 - logic (AND, OR, XOR, XNOR, NAND, NOR)
 
-- DAC (channel #4 only): random, binary, "Turing", logistic (+/- 5 volts))
+- DAC (channel #4 only): random, binary, "Turing", logistic (+/- 6 volts))
 
 25 mm Depth
