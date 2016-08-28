@@ -9,7 +9,7 @@
 
 **- 4 CV inputs** (100k input impedance, range: -/+ 5V, assignable to any parameter)
 
-**- 6 clock outputs)) (5 digital, 1 DAC (12 bit): 10V (GPIO), -6V/6V (DAC))
+**- 6 clock outputs** (5 digital, 1 DAC (12 bit): 10V (GPIO), -6V/6V (DAC))
 
 **- 6 modes, selectable per channel:** 
 
