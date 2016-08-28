@@ -2,7 +2,7 @@
 
 ### step 1): get the arduino IDE + teensy add-on
 
-- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions. (at the time of writing, that's arduino 1.6.8/1.6.9 and teensyduino 1.28/1.29, respectively). 
+- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions. (at the time of writing, that's arduino 1.6.8/1.6.9 and teensyduino 1.29, respectively). 
 
 - with an eye to **step #2** below, when prompted during teensyduino installation procedure, choose to install the optional teensy **library** called **ADC**.
 
@@ -42,7 +42,7 @@
 ### step 5): compile
 
 - once the libraries and the source code are in place, you should be able to **compile** the temps_utile firmware. Open the file called **t_u_REV.ino**. 
-- NB: when compiling the firmware for the older/yellow PCB version (the one with a TL074), you have to comment out the line that says `#define _TEMPS_UTILE_REV` in TU_gpio.h.
+- **NB:** when compiling the firmware for the older/yellow PCB version (the one with a TL074), you have to comment out the line that says `#define _TEMPS_UTILE_REV` in **TU_gpio.h**.
 
 - now make sure you:
 
