@@ -8,7 +8,7 @@
  
   - OLED pins/aluminium panels (these shouldn't **touch** !).
   - jumpers.
-  - teensy **pin 13/LED**: the onboard teensy SMD LED **needs** to be removed so that the right encoder switch can work properly (fixed in rev 1.**b**).
+  - teensy **pin 13/LED**: the onboard teensy SMD LED **needs** to be removed so that the right encoder switch can work properly (fixed in rev 1.**b**, which comes with external pull-up (10k)).
 
 - simply ignore the pads labelled `29` and `79L05`; none of this is required.
 
