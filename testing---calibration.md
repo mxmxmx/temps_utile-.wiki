@@ -1,3 +1,41 @@
+# Calibration
+
+- Calibration mode lets you fine-tune the **CV inputs** and zero the **DAC output** as well as adjust some basic settings (display offset, encoder direction).
+
+- The calibration menu is entered by keeping the **left encoder** pushed down during start up / power-on.
+
+- you'll need a **multimeter**; precision isn't too important; we want to tune the output #4 to ~ `0V`.
+
+- Note that at each step, you click the **right encoder** to proceed, or click the left encoder to go back one step. Rotating the **left encoder** clockwise also advances through the calibration steps, and anticlockwise steps back through the calibration steps.
+
+### 0. setting encoder directions
+
+- Depending on brand of encoder you've used, the encoders might turn in the wrong/reverse direction. If your encoders - left, right, or both encoders - happen to turn in the **reverse direction**, this can be easily fixed by pressing the **lower tact switch** once (or twice, or thrice) while in calibration mode. The effect is immediate and will cycle through the following options:
+
+    `"normal", "R reversed", "L reversed", "LR reversed"`
+
+- Keep pressing the lower button until you find the right setting for your hardware (there are only four possible permutations, as listed above).
+
+- Be sure to store your calibration settings on the last calibration screen (see below) so that the encoder direction setting is **persistent** - you should never need to set it again unless you revert to the default calibration settings at some stage.
+
+### 1. use default values?
+- The first screen asks whether to use **default values** or not. If this is the **first time** you calibrate the module, or if you wish to re-calibrate from scratch, leave the selection at `Yes` and click (press) the right encoder to proceed. Otherwise, if you just want to adjust or fine-tune your **existing calibration settings**, twist the right encoder anti-clockwise so that `No` appears and then click the right encoder.
+
+### 2. correct display offset?
+- The next screen allows you to adjust the **display position**: some OLED screens are offset by two pixels, some are not (SH1106 vs SSD1306, typically). You should see a **complete rectangle** around the perimeter of the screen. If not, twist the right encoder until you do, then click the right encoder to proceed.
+
+### 3. DAC/channel 4
+
+- connect your multimeter to the channel 4 output (typically using alligator clip connectors on a patch cable inserted in the channel A jack, or some other equivalent arrangement), and twist the right encoder until you see ~ 0.0 volts on the DAC output. 
+
+### 4. calibrate CV inputs:
+
+- The next step adjusts the **CV input offsets for each channel**. With no inputs connected, twist the right encoder so that the value shown is as close to 0 as possible. There may be some jitter and it might jump around between -1 and 0, or between 0 and 1 - that's fine - just get it as close to zero as possible. **Repeat this for all four CV inputs.**
+
+- Finally, **save** the results (by clicking the right encoder). 
+
+- Power-cycle, and you're set.
+
 #testing:
 
 ###basic functions:
@@ -8,47 +46,3 @@
     - the 5 digital outputs should be outputting **~10V** pulses, output #4 (= DAC channel) should be outputting **~6V** pulses. 
     - if you can't see the module responding at all, chances are something is wrong with the clock input. check your soldering around the NPN transistors. if individual outputs fail, check your soldering around the two TL074s.
  
-###tact switches:
-
-- now test the **two tact switches** next to the display: push the top button: the main menu page should show. push it again: this should take you to the next channel (2, 3, 4, etc). pushing the lower button should select the previous channel. now long press / hold the top encoder: you should enter the CV menu; long pressing the lower button will take you to the clock display/screen saver. when external clock mode is selected, a line saying `xxx (ms)` will light up for a few seconds, displaying the interval in between successive clocks (in milliseconds).
-
-###encoders:
-
-- next, test **the encoders**: enter the main menu by pushing any button. turn the right encoder: the value of the first parameter `p_w` should change. push the right encoder: things should advance to the next menu item (`clock division`). pushing again will select the next main item (`inv.` [ = inverted]), etc. now turn the left encoder, the channel mode that's displayed (top left of the display) should change; push the encoder to select a mode: a little dot should appear indicating the mode is active. if the right encoder switch doesn't respond, make sure you've removed the SMD LED on the teensy!
-
-###DAC:
-
-- testing the DAC: in the menu, select channel #4 and with the left encoder select the mode that says `DAC`. in parameters: select `RND` and set `mult` to 31 ( `mult.` is a scaling factor). patch the DAC output (see below) into a suitable module or use a voltmeter: you should see the voltage change on every incoming trigger (roughly 0-6V).
-
-#calibration:
-
-- now, test/adjust the **CV inputs**, **DAC** offset, and the reset clock input. you'll need: a DMM.
-
-- first, power up the module while **keeping the left encoder pushed down** (keep pushing for about 3 seconds). on the display, you should see something like: 
-
-  ```
-  cv1 --> xxx
-  cv2 --> xxx
-  cv3 --> xxx
-  cv4 --> xxx
-  ```
-- where `xxx` is some value `0 < xxx < 1023`; they might flip every now and then, but shouldn't fluctuate wildly. 
-
-- **with the trim-pot on the back, adjust the value until xxx says `512` (roughly).** if one or several values is/are seriously off, check your soldering around the topmost op amp (the MCP6004 one in vicinity of the teensy). 
-
-- if done, push the right encoder. you'll see another page saying:
-
-   ```
-   DAC --> 0.0v
-   adjust code:  1650
-
-   ... use R encoder
-   ```
-
-- this is to adjust the **DAC offset** = the clock/logic low level. using the encoder (R), trim the DAC code (default = `1650`) until you can see **0v** at output 4 (= DAC channel) or some value **slightly less than 0v** (using the digital multimeter.)
-
-- when done, push the right encoder again: you'll see `CLK2 --> OFF` on the display. this is just to test the 'reset' input is working: patch a clock signal into the second/lower clock input. the display should now toggle between `CLK2 --> OFF` and `CLK2 --> CLK`. if not, check your soldering around the NPN transistors.
-
-- push the right encoder once more to save the settings and return to the main menu.
-
-![](https://farm8.staticflickr.com/7507/15596042193_41b4ac302b_b.jpg)
