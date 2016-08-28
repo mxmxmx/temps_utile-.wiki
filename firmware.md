@@ -1,17 +1,51 @@
-# firmware
+# compiling the firmware:
 
-- first, if you don’t have it already, you need to install arduino/teensyduino (https://www.pjrc.com/teensy/teensyduino.html). Make sure you install the latest version.
+### step 1): get the arduino IDE + teensy add-on
 
-- you then need to install three [libraries](https://github.com/mxmxmx/temps_utile-/tree/master/soft/libraries): one for the encoders (**rotaryplus**); **spi4teensy3_14** and **u8g_teensy_14** to drive the display. put them in your libraries folder and restart the arduino IDE.
+- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions. (at the time of writing, that's arduino 1.6.8/1.6.9 and teensyduino 1.28/1.29, respectively). 
 
-- lastly, when **not** using the blue (= rev1) boards, make sure to comment out:
+- with an eye to **step #2** below, when prompted during teensyduino installation procedure, choose to install the optional teensy **library** called **ADC**.
 
-  `#define _TEMPS_UTILE_REV` [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/temps_utile/temps_utile.ino#L20) and [here](https://github.com/mxmxmx/temps_utile-/blob/master/soft/libraries/u8g_teensy_14/u8g_teensy_14.cpp#L5)
+### step 2): install ADC library
 
-- you should now be able to **compile** the temps_utile firmware. now download it to your board (in `Tools` select: `Board > Teensy3.1` and `CPU Speed > 96 MHz (overclock)`). the display should come to life now: 
+- if you don't have it already (see above - it comes with teensyduino), you have to install this additional [library](https://github.com/pedvide/ADC). 
 
-![](https://farm4.staticflickr.com/3845/14895548967_a5a993f94c_b.jpg)
+- an easy way to do so is by downloading the .zip file from github, then add it via the "library manager": 
 
-- ( * ) in practice, **better to run the whole thing at 120 MHz**. to do so, you need to first edit the file teensy boards.txt file (on osx, the path would be: `/Applications/Arduino.app/Contents/Resources/Java/hardware/teensy/boards.txt` ): find the line that says `teensy31.menu.speed.120.name=120 MHz (overclock)`, and remove the hash character. save and restart the arduino IDE; in the `Tools > CPU Speed` menu, select `120 MHz (overclock)`. re-upload the sketch.
+  `Sketch` > `Include Library` > `Add .ZIP Library`
 
-- ( ** ) the default setting is `clock: external` and `mode: clock division`, so you should see 6 empty boxes, doing nothing. plug in a clock signal into the main clock input and (if all went well) the boxes should start blinking.
+- or clone the repo (with git) and put the folder in your libraries folder.
+
+### step 3): overclock
+
+- now, prepare to **overclock**. (overclocking is required to increase the SPI clock to 30MHz / make the firmware run properly). 
+
+- to do so, find the file called **boards.txt**. on OSX, it lives in your Arduino.app folder: 
+
+   `/Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt `
+
+  - (the path will be slightly different on linux or windows systems, of course).
+
+  - now, **uncomment the line** that says: 
+
+    `teensy31.menu.speed.120opt=120 MHz optimized (overclock)` 
+
+  - (while you're at it, you may also want to change the optimization level: **-o2**)
+
+    `teensy31.menu.speed.120opt.build.flags.optimize=-O2`
+
+- restart the arduino IDE.
+
+### step 4): clone or download the firmware source code repository to your computer
+- clone from https://github.com/mxmxmx/temps_utile-/tree/devdev_SEQ_RESET [will eventually be master]
+  
+### step 5): compile
+
+- once the libraries and the source code are in place, you should be able to **compile** the temps_utile firmware. Open the file called **t_u_REV.ino**. now make sure you:
+
+      - 1) select teensy 3.2/3.1 in `Tools>Board`. and 
+      - 2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`.
+
+- compile. and download to your board (since you've cut the usb trace, the module needs to be powered from your eurorack PSU): the display should come to life now.
+
+- proceed to Calibration
