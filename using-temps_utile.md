@@ -25,8 +25,8 @@
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: duty cycle = incoming clock, 50% = 50% duty cycle|
-| `multiplier` | /8, /7, .... x7, x8 | - |
-| `clock source`| TR1, TR2, INT, none | - |
+| `mult/div` | /8, /7, .... x7, x8 | select division/multiplication factor |
+| `clock source`| TR1, TR2, INT, none | any channel can be driven by any of those three sources |
 | `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset: resets divider, sequencer, or euclidian; mute: mute outputs when TR2 goes high (or low)|
 
 - NB: these basic settings are available **across all modes** (when applicable).
@@ -68,4 +68,16 @@
 | `sequence #` | USER1-USER4 | select trigger pattern #1-4 |
 | `--> edit` | 4 - 16 | edit trigger pattern |
 
+#### `DAC`
+|available parameters | range/values | note |
+| --- | --- | --- |
+| `DAC: mode` | BIN, RAND, T_M, LSTC | binary, random, 'turing machine', logistic map |
+| `DAC: range` | 1 - 255 | range (centred at 0V) |
 
+- the four modes come with a set of additional, mode-specific parameters.
+- binary: 5-bit sequencer, where the clock on/off states determine the output: 
+    - clock channel 1: MSB, clock channel 6: LSB (channel 4, being the DAC, isn't counted)
+    - the sequencer can either track pulse-width or on/off state.
+- random: random output, with weighted history.
+- 'turing machine': emulation, sort of, of the popular 'turing machine', ie some sort of shift register.
+- logistic map: provides somewhat chaotic rather than random output
