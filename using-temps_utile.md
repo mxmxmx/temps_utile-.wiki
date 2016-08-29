@@ -22,9 +22,49 @@
 ### brief run down of the modes/settings:
 
 #### `MULT`
-|available parameters | range | note |
+|available parameters | range/values | note |
 | --- | --- | --- |
-| `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: duty cycle reflects incoming clock, 50% = 50% duty cycle|
+| `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: duty cycle = incoming clock, 50% = 50% duty cycle|
 | `multiplier` | /8, /7, .... x7, x8 | - |
 | `clock source`| TR1, TR2, INT, none | - |
-| `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset divider, or sequencer/euclidian; mute outputs when TR2 high (or low)|
+| `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset: resets divider, sequencer, or euclidian; mute: mute outputs when TR2 high (or low)|
+
+- NB: these basic settings are available **across all modes** (when applicable).
+
+#### `LFSR`
+|available parameters | range/values | note |
+| --- | --- | --- |
+| `LFSR length` | 4-32 | sets length of shift register|
+| `LFSR p(x)` | 0 ... 128 ... 255 | probability of the least significant bit flipping (0 = 0%, 128 = 50%, 255 = 0%) |
+| `LFSR tap1`| 0 - LFSR length | tap #1 in LFSR (which bit to XOR with LSB when updating the shiftregister)|
+| `LFSR tap2`| 0 - LFSR length | tap #2 in LFSR (ditto) |
+
+#### `RANDOM`
+|available parameters | range/values | note |
+| --- | --- | --- |
+| `rand > n` | 0 - 31 | output goes high if random number > n, larger values of n < > less frequent triggers |
+
+#### `EUCLID`
+|available parameters | range/values | note |
+| --- | --- | --- |
+| `euclid: N` | 0 - 31 | slots in pattern |
+| `euclid: K` | 0 - N | fills |
+| `euclid: OFFSET` | 0 - N | offset |
+
+#### `LOGIC`
+|available parameters | range/values | note |
+| --- | --- | --- |
+| `logic type` | AND, OR, XOR, NAND, XNOR, NOR | logic operation to perform |
+| `op1` | 1 - 6 | channel used as operator |
+| `op2` | 1 - 6 | channel used as operator |
+| `track -->` | PW, state | what to work on: pulse-width, or on/off states |
+
+NB: since channels are processed sequentially, rather than in some quantum-entangled fashion, the state of the operator may lag behind one clock (ie, if selected channel > operator channels).
+
+#### `SEQ`
+|available parameters | range/values | note |
+| --- | --- | --- |
+| `sequence #` | USER1-USER4 | select trigger pattern #1-4 |
+| `--> edit` | 4 - 16 | edit trigger pattern |
+
+
