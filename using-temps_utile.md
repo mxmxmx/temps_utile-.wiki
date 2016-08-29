@@ -11,14 +11,14 @@
 
 ### assigning CV inputs and clock source (internal/external):
 
-- **CV mapping**
+- **CV mapping:**
   - long press the `down` bottom, that'll take you to the CV page; assign CV channel # by selecting the destination, then the source (`CV1`-`CV4`)
   - assignments are cleared either by specifically selecting destination `-`, or by long-pressing the `down` bottom (when on CV page) -- that'll clear all CV mappings in that channel)
-- **clock sources**
+- **clock sources:**
   - long press the `up` bottom, that'll take you to the screensaver page; now long-press the `up` bottom to slave all channels to the internal clock. a `BPM` setting will appear, where you can adjust the tempo. the default tempo is given in quarter notes, which can then be divided down or multiplied.
   - alternatively, you can assign individual channels to either `TR1`, `TR2`, or `INT` (the internal timer) by adjusting the channel parameter `clock source`
   - long press the `down` bottom on the `BPM` page will reset all channels to `TR1`.
 
-### brief run down of the modes 
+### brief run down of the modes/settings:
 
 - tba
