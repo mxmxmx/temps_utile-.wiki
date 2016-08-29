@@ -18,7 +18,7 @@
   - trigger sequencer/sequence editor
   - clock division/multiplication
   - LFSR
-  - random w/ treshold
+  - random w/ threshold
   - euclidian
   - logic (AND, OR, XOR, NAND, NOR, XNOR)
   - DAC (channel #4 only): random, binary, "Turing", logistic (+/- 6 volts))
