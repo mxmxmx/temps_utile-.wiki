@@ -9,10 +9,14 @@
 
 ### hardware basics, in brief:
 
-- **teensy 3.x** w/ 128x64 OLED
+- **teensy 3.x** @ 120MHz, w/ 128x64 OLED
 - **2 clock inputs** (100k input impedance; threshold ~ 2.5V)
 - **4 CV inputs** (100k input impedance, range: -/+ 5V, assignable to any parameter)
 - **6 clock outputs** (5 digital, 1 DAC (12 bit): 10V (GPIO), -/+ 6V (DAC))
+- two encoders w/ switches; 2 tactile buttons.
+
+### firmware: 
+
 - **6 modes, selectable per channel:** 
 
   - trigger sequencer/sequence editor
