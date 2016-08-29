@@ -38,7 +38,7 @@
 
 - the jacks share the ground pad, facing each other:
 
-  ![](https://farm8.staticflickr.com/7523/15841583607_9831411ac0_b.jpg)
+  ![](https://c1.staticflickr.com/9/8501/29231809101_80c88501ed_b.jpg)
 
 ###encoders: 
 
