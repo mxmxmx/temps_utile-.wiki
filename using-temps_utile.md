@@ -74,10 +74,10 @@
 | `DAC: mode` | BIN, RAND, T_M, LSTC | binary, random, 'turing machine', logistic map |
 | `DAC: range` | 1 - 255 | range (centred at 0V) |
 
-- the four modes come with a set of additional, mode-specific parameters.
-- binary: 5-bit sequencer, where the clock on/off states determine the output: 
+- the four modes come with a set of additional, mode-specific parameters:
+  - binary: 5-bit sequencer, where the clock on/off states determine the output: 
     - clock channel 1: MSB, clock channel 6: LSB (channel 4, being the DAC, isn't counted)
     - the sequencer can either track pulse-width or on/off state.
-- random: random output, with weighted history.
-- 'turing machine': emulation, sort of, of the popular 'turing machine', ie some sort of shift register.
-- logistic map: provides somewhat chaotic rather than random output
+  - random: random output, with weighted history.
+  - 'turing machine': emulation, sort of, of the popular 'turing machine', ie some sort of shift register.
+  - logistic map: provides somewhat chaotic rather than random output
