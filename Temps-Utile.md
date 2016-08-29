@@ -9,11 +9,11 @@
 
 ### hardware basics, in brief:
 
-
-**- 2 clock inputs** (100k input impedance; threshold ~ 2.5V)
-**- 4 CV inputs** (100k input impedance, range: -/+ 5V, assignable to any parameter)
-**- 6 clock outputs** (5 digital, 1 DAC (12 bit): 10V (GPIO), -/+ 6V (DAC))
-**- 6 modes, selectable per channel:** 
+- **teensy 3.x** w/ 128x64 OLED
+- **2 clock inputs** (100k input impedance; threshold ~ 2.5V)
+- **4 CV inputs** (100k input impedance, range: -/+ 5V, assignable to any parameter)
+- **6 clock outputs** (5 digital, 1 DAC (12 bit): 10V (GPIO), -/+ 6V (DAC))
+- **6 modes, selectable per channel:** 
 
   - trigger sequencer/sequence editor
   - clock division/multiplication
