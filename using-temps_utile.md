@@ -72,7 +72,7 @@
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `DAC: mode` | BIN, RAND, T_M, LSTC | binary, random, 'turing machine', logistic map |
-| `DAC: range` | 1 - 255 | range (centred at 0V) |
+| `DAC: range` | 1 - 255 | output range (centred at 0V) |
 
 - the four modes come with a set of additional, mode-specific parameters:
   - binary: 5-bit sequencer, where the clock on/off states determine the output: 
