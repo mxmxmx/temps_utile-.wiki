@@ -58,9 +58,10 @@
 | `logic type` | AND, OR, XOR, NAND, XNOR, NOR | logic operation to perform |
 | `op1` | 1 - 6 | channel used as operator |
 | `op2` | 1 - 6 | channel used as operator |
-| `track -->` | PW, state | what to work on: pulse-width, or on/off states |
+| `track -->` | P_W, state | what to work on: pulse-width, or on/off states |
 
 - NB: since channels are processed sequentially, rather than in some quantum-entangled fashion, the state of the operator may lag behind one clock (ie, if selected channel > operator channels).
+- tracking pulse-width differs from tracking on/off state in the way the operands enter the equation. a skipped beat will simply be off (or false), of course, but a beat with, say, 25% duty cycle will count (as far as the logic operation is concerned) as "true" 25% of the duty cycle, and "false" 75% of the duty cycle (in terms of `P_W`); but "true" for its entire duty-cycle in terms of `state`.
 
 #### `SEQ` : basic trigger sequencer/editor
 |available parameters | range/values | note |
@@ -79,5 +80,5 @@
     - clock channel 1: MSB, clock channel 6: LSB (channel 4, being the DAC, isn't counted)
     - the sequencer can either track pulse-width or on/off state.
   - random: random output, with weighted history.
-  - 'turing machine': emulation, sort of, of the popular 'turing machine', ie some sort of shift register.
+  - 'turing machine': emulation, sort of, of the popular 'turing machine', ie some kind of shift register based output.
   - logistic map: provides somewhat chaotic rather than random output
