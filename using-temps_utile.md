@@ -17,10 +17,10 @@
   - values with just 0/1 states (notably `clock source`) are toggled, if the CV input goes above 1.2V
   - assignments are cleared either by specifically selecting destination `-`, or by long-pressing the `down` bottom (when on CV page) -- that'll clear all CV mappings in that channel)
 - **clock sources:**
-  - long press the `up` bottom, that'll take you to the screensaver page; now long-press the `up` bottom to slave all channels to the internal clock. a `BPM` setting will appear, where you can adjust the tempo. the default tempo is given in quarter notes, which can then be divided down or multiplied.
-  - alternatively, you can assign individual channels to either `TR1`, `TR2`, or `INT` (the internal timer) by adjusting the channel parameter `clock source`
-  - long press the `down` bottom on the `BPM` page will reset all channels to `TR1`.
-  - `reset/mute`: this assigns a reset source, where applicable (`MULT`, `EUCLID`, `SEQ`); it typically doesn't make sense, of course, to choose RST1 when the `clock source` is TR1. Alternatively, `=LO2` and `=HI2` mute a/the channel whenever `TR2` goes low or high, respectively.
+  - long press the `up` bottom, that'll take you to the screensaver page; now long-press the `up` bottom to slave all channels to the internal clock. a `BPM` setting will appear, which allows you adjust the tempo of the internal timer. the default tempo is given in quarter notes, which can then be divided down or multiplied.
+  - alternatively, you can assign individual channels to either `TR1`, `TR2`, or `INT` (the internal timer) by adjusting the channel parameter `clock source`.
+  - long press the `down` bottom when ion the `BPM` page will reset all channels to `TR1`.
+  - `reset/mute`: this assigns a reset source, ie where applicable (basically: `MULT`, `EUCLID`, `SEQ`); it typically doesn't make sense, of course, to choose RST1 when the `clock source` is TR1, and v.v. Alternatively, choose `=LO2` or `=HI2` to mute a/the channel whenever `TR2` goes low, respectively high.
 
 ### brief run down of the modes/settings:
 
