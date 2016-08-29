@@ -10,7 +10,7 @@
 
 - the example firmware is a **6x clock sequencer** with six independent (or interacting) channels; each channel features the following 6 modes: `CLOCK DIVISION/MULTIPLICATION`, `LFSR`, `RANDOM`, `EUCLIDIAN`, `TRIGGER SEQUENCER`, and `LOGIC`. 
 
-- channel #4, because it's a DAC, has additional `DAC` modes: presently that's 'random', 'turing, 'logistic map', and 'binary', a 6 bit binary sequencer (clock output state 1: MSB, ... clock output state 6: LSB).
+- channel #4, because it's a DAC, has additional `DAC` modes: presently that's `random`, `turing`, `logistic map`, and `binary` (basically, a 6 bit sequencer (clock output state 1: MSB, ... clock output state 6: LSB)).
 
 - the four CV inputs can be assigned to modulate resp. toggle any parameter.
  
