@@ -32,7 +32,7 @@
 - NB: these basic settings are available **across all modes** (when applicable).
 - NB: when multiplying (x2, x3, ...), the pulse-width gets halved, too; in those cases, the displayed number is no longer reflecting the actual pulse-width, but will be a fraction of that value. rather, say, 60ms is 30ms when multiplying 2x, 20ms when x3, etc.
 
-#### `LFSR`
+#### `LFSR` : linear feedback shift register
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `LFSR length` | 4-32 | sets length of shift register|
@@ -40,19 +40,19 @@
 | `LFSR tap1`| 0 - LFSR length | tap #1 in LFSR (which bit to XOR with LSB when updating the shift-register)|
 | `LFSR tap2`| 0 - LFSR length | tap #2 in LFSR (ditto) |
 
-#### `RANDOM`
+#### `RANDOM` : random output w/ adjustable threshold 
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `rand > n` | 0 - 31 | output goes high if random number > n, larger values of n < > less frequent triggers |
 
-#### `EUCLID`
+#### `EUCLID` : euclidian trigger sequencer
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `euclid: N` | 0 - 31 | slots in pattern |
 | `euclid: K` | 0 - N | fills |
 | `euclid: OFFSET` | 0 - N | offset |
 
-#### `LOGIC`
+#### `LOGIC` : logic ... 
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `logic type` | AND, OR, XOR, NAND, XNOR, NOR | logic operation to perform |
@@ -62,13 +62,13 @@
 
 - NB: since channels are processed sequentially, rather than in some quantum-entangled fashion, the state of the operator may lag behind one clock (ie, if selected channel > operator channels).
 
-#### `SEQ`
+#### `SEQ` : basic trigger sequencer/editor
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `sequence #` | USER1-USER4 | select trigger pattern #1-4 |
 | `--> edit` | length: 4 - 16, on/off | edit trigger pattern |
 
-#### `DAC`
+#### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `DAC: mode` | BIN, RAND, T_M, LSTC | binary, random, 'turing machine', logistic map |
