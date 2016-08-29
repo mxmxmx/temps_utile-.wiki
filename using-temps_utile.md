@@ -23,7 +23,7 @@
 
 #### `MULT`
 |available parameters | range | note |
-| -- | -- | -- |
+| --- | --- | --- |
 | `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: duty cycle reflects incoming clock, 50% = 50% duty cycle|
 | `multiplier` | /8, /7, .... x7, x8 | - |
 | `clock source`| TR1, TR2, INT, none | - |
