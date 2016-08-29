@@ -15,7 +15,7 @@
 - simply ignore the pads labelled `29` and `79L05`; none of this is required.
 
 - the `lm4040-5` **is** required; it generates the -5V offset. see [here](https://github.com/mxmxmx/temps_utile-/wiki/hardware-basics#cv-inputs) 
-- (to generate the -5V offset, you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF** using a 79L05 regulator instead of LM4040-5, you also have to **leave off** the 1k resistor marked with a `*` (!)). 
+- (to generate the -5V offset, you _could_ alternatively install a TO-92 `79L05` (pcb top), **but not both**! (of course). **IF** using a 79L05 (SEVEN-**NINE**-OH-FIVE) regulator instead of LM4040-5, you also have to **leave off** the 1k resistor marked with a `*` (!)). 
 
 - if you happen to still have an older PCB revision (yellow) see [here](https://github.com/mxmxmx/temps_utile-/wiki/yellow-boards).
 
