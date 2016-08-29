@@ -30,13 +30,14 @@
 | `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset: resets divider, sequencer, or euclidian; mute: mute outputs when TR2 high (or low)|
 
 - NB: these basic settings are available **across all modes** (when applicable).
+- NB: when multiplying (x2, x3, ...), the pulse-width gets halved, too; in those cases, the displayed number is no longer reflecting the actual pulse-width, but will be a fraction of that value. rather, say, 60ms is 30ms when multiplying 2x, 20ms when x3, etc.
 
 #### `LFSR`
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `LFSR length` | 4-32 | sets length of shift register|
 | `LFSR p(x)` | 0 ... 128 ... 255 | probability of the least significant bit flipping (0 = 0%, 128 = 50%, 255 = 0%) |
-| `LFSR tap1`| 0 - LFSR length | tap #1 in LFSR (which bit to XOR with LSB when updating the shiftregister)|
+| `LFSR tap1`| 0 - LFSR length | tap #1 in LFSR (which bit to XOR with LSB when updating the shift-register)|
 | `LFSR tap2`| 0 - LFSR length | tap #2 in LFSR (ditto) |
 
 #### `RANDOM`
@@ -59,7 +60,7 @@
 | `op2` | 1 - 6 | channel used as operator |
 | `track -->` | PW, state | what to work on: pulse-width, or on/off states |
 
-NB: since channels are processed sequentially, rather than in some quantum-entangled fashion, the state of the operator may lag behind one clock (ie, if selected channel > operator channels).
+- NB: since channels are processed sequentially, rather than in some quantum-entangled fashion, the state of the operator may lag behind one clock (ie, if selected channel > operator channels).
 
 #### `SEQ`
 |available parameters | range/values | note |
