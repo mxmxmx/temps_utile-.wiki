@@ -61,7 +61,7 @@
 | `track -->` | P_W, state | what to work on: pulse-width, or on/off states |
 
 - NB: since channels are processed sequentially, rather than in some quantum-entangled fashion, the state of the operator may lag behind one clock (ie, if selected channel > operator channels).
-- tracking pulse-width differs from tracking on/off states in the way the operands enter the equation, which tends to result in different output patterns. Thus a beat with, say, 10% duty cycle will count (as far as the logic operation is concerned) as "true" 10% of the duty cycle, and "false" 90% of the duty cycle (in terms of `P_W`); in terms of `state`, it'll count as "true" for the entire duty-cycle. A skipped beat will simply be "false", either way, of course. 
+- tracking pulse-width differs from tracking on/off states in the way the operands enter the equation, which tends to result in different output patterns. Thus a beat with, say, 10% duty cycle will be treated (as far as the logic operation is concerned) as "true" only 10% of the duty cycle, and as "false" 90% of the duty cycle (in terms of `P_W`); in terms of `state`, it'll count as "true" for the entire duty-cycle. A skipped beat will simply be "false", either way, of course. 
 
 #### `SEQ` : basic trigger sequencer/editor
 |available parameters | range/values | note |
