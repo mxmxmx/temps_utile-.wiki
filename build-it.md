@@ -9,7 +9,7 @@
   - omit the trimpot and, if you have a pre **rev.1b** PCB, **use 100k where it says 49k9** (around the MCP6004)
   - other than that, no particular precautions are required. **though make sure to look at the notes below re:**
      - OLED pins/aluminium panels (these shouldn't **touch** !).
-     - the two jumpers.
+     - jumpers.
      - teensy **pin 13/LED**: PCBs version prior to rev.1**b** lack a suitable external pull-up, so the onboard teensy SMD LED **needs** to be removed for right encoder switch to work properly.
 
 - simply ignore the pads labelled `29` and `79L05`; none of this is required.
