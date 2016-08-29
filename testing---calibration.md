@@ -4,7 +4,7 @@
 
 - The calibration menu is entered by keeping the **left encoder** pushed down during start up / power-on.
 
-- you'll need a **multimeter**; precision isn't too important; we justd want to tune the output #4 to roughly ~ `0V`.
+- you'll need a **multimeter**; precision isn't too important; we just need to tune the output #4 to roughly ~ `0V`.
 
 - Note that at each step, you click the **right encoder** to proceed, or click the left encoder to go back one step. Rotating the **left encoder** clockwise also advances through the calibration steps, and anticlockwise steps back through the calibration steps.
 
