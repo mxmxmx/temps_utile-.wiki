@@ -35,7 +35,7 @@
 #### `LFSR` : linear feedback shift register
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `LFSR length` | 4-32 | sets length of shift register|
+| `LFSR length` | 4-31 | sets length of shift register|
 | `LFSR p(x)` | 0 ... 128 ... 255 | probability of the least significant bit flipping (0 = 0%, 128 = 50%, 255 = 0%) |
 | `LFSR tap1`| 0 - LFSR length | tap #1 in LFSR (which bit to XOR with LSB when updating the shift-register)|
 | `LFSR tap2`| 0 - LFSR length | tap #2 in LFSR (ditto) |
