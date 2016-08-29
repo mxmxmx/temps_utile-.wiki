@@ -69,6 +69,12 @@
 | `sequence #` | USER1-USER4 | select trigger pattern #1-4 |
 | `--> edit` | length: 4 - 16, on/off | edit trigger pattern |
 
+- click on `--> edit` (right encoder) to open the edit window. 
+- edit with left encoder (select slot, click in/out slots); rotate the pattern with right encoder.
+- length is set by moving the cursor to the dot on the far right, then expand or contract the pattern w/ by turning right encoder.
+- push the 'up' or 'down' buttons to invert the pattern.
+
+
 #### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
 | --- | --- | --- |
