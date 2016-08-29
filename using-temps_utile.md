@@ -66,7 +66,7 @@
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `sequence #` | USER1-USER4 | select trigger pattern #1-4 |
-| `--> edit` | 4 - 16 | edit trigger pattern |
+| `--> edit` | length: 4 - 16, on/off | edit trigger pattern |
 
 #### `DAC`
 |available parameters | range/values | note |
