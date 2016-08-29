@@ -8,9 +8,9 @@
 - select the channel (1-6) you want to edit by turning the **left** encoder. 
 - mode parameters are selected and edited with the **right** encoder; click to edit. click again to exit edit-mode.
 - the first parameter is the main clock mode. it defaults to the basic `MULT`, though division/multiplication and pulse-width are available across modes. other parameters are specific to a given mode. channel 4 has an additional mode: `DAC`
-- clicking the **left** encoder once will **re-sync** the channels.
-- long-pressing the left encoder will **reset** all channels to `MULT` / default settings.
-- long-pressing the right encoder will take you to the 'app' page (there's just one, atm); long-press again to save the state; or just click to resume.
+- pushing the **left** encoder once will **re-sync** the channels.
+- long-pressing the **left** encoder will **reset** all channels to `MULT` / default settings, and **clear** all CV mappings.
+- long-pressing the **right** encoder will take you to the 'app' page (though there's just one app, atm); long-press again to **save** the state; or just click to resume.
 
 ### assigning CV inputs and choosing clock sources (internal/external):
 
