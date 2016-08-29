@@ -1,3 +1,7 @@
+# TU_rev firmware
+
+- revised firmware based on the [**Ornaments & Crimes**](https://github.com/mxmxmx/O_C/wiki/Ornaments-and-Crimes-extended-firmware) engine/UI framework, written by Patrick Dowling (aka pld), and adapted for temps utile. 
+
 # compiling the firmware:
 
 ### step 1): get the arduino IDE + teensy add-on
