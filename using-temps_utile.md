@@ -7,7 +7,7 @@
 
 - select the channel (1-6) you want to edit by turning the **left** encoder. 
 - mode parameters are selected and edited with the **right** encoder; double-click to edit. double-click again to exit edit-mode.
-- the first parameter is the main clock mode; division/multiplication and pulse-width are available across modes; other parameters are specific to a given mode. channel 4 has an additional mode: `DAC`
+- the first parameter is the main clock mode. it defaults to the basic `MULT`, though division/multiplication and pulse-width are available across modes. other parameters are specific to a given mode. channel 4 has an additional mode: `DAC`
 
 ### assigning CV inputs and clock source (internal/external):
 
