@@ -55,4 +55,4 @@
 
 - compile. and download to your board (since you've cut the usb trace, the module needs to be powered from your eurorack PSU): the display should come to life now.
 
-- proceed to Calibration
+- proceed to [Calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)
