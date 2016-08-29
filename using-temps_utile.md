@@ -27,7 +27,7 @@
 | `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: duty cycle = incoming clock, 50% = 50% duty cycle|
 | `multiplier` | /8, /7, .... x7, x8 | - |
 | `clock source`| TR1, TR2, INT, none | - |
-| `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset: resets divider, sequencer, or euclidian; mute: mute outputs when TR2 high (or low)|
+| `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset: resets divider, sequencer, or euclidian; mute: mute outputs when TR2 goes high (or low)|
 
 - NB: these basic settings are available **across all modes** (when applicable).
 - NB: when multiplying (x2, x3, ...), the pulse-width gets halved, too; in those cases, the displayed number is no longer reflecting the actual pulse-width, but will be a fraction of that value. rather, say, 60ms is 30ms when multiplying 2x, 20ms when x3, etc.
