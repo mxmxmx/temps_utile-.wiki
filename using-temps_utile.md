@@ -21,7 +21,7 @@
 
 ### brief run down of the modes/settings:
 
-#### `MULT`
+#### `MULT` : multiplication / division
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: duty cycle = incoming clock, 50% = 50% duty cycle|
