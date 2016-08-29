@@ -5,14 +5,8 @@
 - either way, the board features: 
   - 5 digital outputs (10V)
   - plus one 12 bit DAC output with an active output filter (~ +/- 6V). 
-  - in addition, there's four bipolar CV inputs (12 bit, 10V range) as well as 
+  - in addition, there's four bipolar CV inputs (12 bit, +/- 5V) as well as 
   - two digital inputs.
-
-- the example firmware is a **6x clock sequencer** with six independent (or interacting) channels; each channel features the following 6 modes: `CLOCK DIVISION/MULTIPLICATION`, `LFSR`, `RANDOM`, `EUCLIDIAN`, `TRIGGER SEQUENCER`, and `LOGIC`. 
-
-- channel #4, because it's a DAC, has additional `DAC` modes: presently that's `random`, `turing`, `logistic map`, and `binary` (basically, a 5-bit sequencer (clock output state 1: MSB/bit1, ... clock output state 6: LSB/bit5)).
-
-- the four CV inputs can be assigned to modulate resp. toggle any parameter.
  
 ===================
 
@@ -25,7 +19,7 @@
     <img src="https://c2.staticflickr.com/8/7615/27241281983_ef11708823_o.png" width="90%">.
 
 - note the silkscreen (wrongly) says `49k9` (whereas you should use `100k` (fixed rev.1b)).
-- (also note the inputs have to be inverted in the software) (also NB - **rev1 boards and later (the blue ones) use a MCP6004** instead of TL074 + bat54s).
+- (NB - **rev1 boards and later (the blue ones) use a MCP6004** instead of TL074 + bat54s).
 
 
 ### digital inputs: 
