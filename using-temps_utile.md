@@ -31,7 +31,7 @@
 #### `MULT` : multiplication / division
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: duty cycle = incoming clock, 50% = 50% duty cycle|
+| `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: pulse-width = pulse-width of external clock, 50% = 50% duty cycle|
 | `mult/div` | /8, /7, .... x7, x8 | select channel division/multiplication factor |
 | `clock source`| TR1, TR2, INT, none | select channel clock source |
 | `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset: reset source for divider, sequencer, or euclidian generator; mute: mute outputs when `TR2` goes high (or low)|
