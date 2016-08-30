@@ -20,7 +20,7 @@
 
 ###component overlay:
 
-- here is the [silkscreen](https://c2.staticflickr.com/2/1577/26061693643_5ea36db7e7_o.png) (bottom) for orientation (rev 1). (rev 1b is basically identical) 
+- here is the [silkscreen (rev 1b)](https://c1.staticflickr.com/9/8308/29333605105_58257e5199_o.png) (bottom) for orientation. (rev 1 is basically identical) 
 
 ###populate:
 
