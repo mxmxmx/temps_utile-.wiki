@@ -3,23 +3,24 @@
 - the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) module (ie plus clock outputs, minus the quad DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action but for dialling in complex clock sequences. 
 
 - either way, the board features: 
-  - 5 digital outputs (10V)
-  - plus one 12 bit DAC output with an active output filter (~ +/- 6V). 
-  - in addition, there's four bipolar CV inputs (12 bit, +/- 5V) as well as 
-  - two digital inputs.
+  - 5 **digital outputs** (10V)
+  - plus one **analog output** (12 bit DAC) with an active output filter (~ +/- 6V). 
+  - in addition, there's four bipolar **CV inputs** (12 bit, +/- 5V) as well as 
+  - two **digital inputs**.
+  - a 128x64 1.3" OLED display (SH1106), driven via SPI/DMA 
  
 ===================
 
-- **i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff; here's the basics, anyway.
+- **i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff (and essentially similar to [O+C](https://github.com/mxmxmx/O_C/wiki/hardware-basics)); here's the basics, anyway.
 
 ### CV inputs:
 
-- A3, A4, A5, A6. inverting op amp with negative offset (via LM4040-5). the offset is set to half the ADC range, so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing-&-trouble-shooting#calibrate-inputs)).
+- teensy pins: A3, A4, A5, A6. via inverting op amp with negative offset (via LM4040-5). the offset is set to half the ADC range (3v3), so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing-&-trouble-shooting#calibrate-inputs)).
 
     <img src="https://c2.staticflickr.com/8/7615/27241281983_ef11708823_o.png" width="90%">.
 
 - note the silkscreen (wrongly) says `49k9` (whereas you should use `100k` (fixed rev.1b)).
-- (NB - **rev1 boards and later (the blue ones) use a MCP6004** instead of TL074 + bat54s).
+- (also NB - **rev1 boards and later (the blue ones) use a MCP6004** instead of TL074 + bat54s).
 
 
 ### digital inputs: 
@@ -30,11 +31,11 @@
 
 ### digital outputs: 
 
-- GPIO pins 2, 9, 10, 28, 29 --> non-inverting op amps, 1k output resistor; gain ~ 3x. (rev 1 boards use pins 2, 5, 6, 7, 8, A14, to simplify wiring)
+- GPIO pins 2, 5, 6, 7, and 8 --> buffered/amplified. basic non-inverting op amp configuration, plus 1k output resistor; gain is ~ 3x. (NB: rev 0 boards (yellow) used pins 2, 9, 10, 28, 29, which was less than convenient, so i've changed it. keep this in mind when compiling the code. there's a switch, as noted [here](https://github.com/mxmxmx/temps_utile-/wiki/firmware#step-5-compile)).
 
 ### DAC output: 
 
-- onboard 12 bit DAC (A14) into 2x multiple feedback low pass, ~ 18kHz; 1k output resistor.
+- onboard 12 bit DAC (A14), buffered/amplified via 2-stage multiple feedback lowpass filter (~ 18kHz); 1k output resistor.
 
 ### encoders: 
 
