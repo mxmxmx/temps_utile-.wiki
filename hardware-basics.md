@@ -15,7 +15,7 @@
 
 ### CV inputs:
 
-- teensy pins: A3, A4, A5, A6. via inverting op amp with negative offset (via LM4040-5). the offset is set to half the ADC range (3v3), so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing-&-trouble-shooting#calibrate-inputs)).
+- teensy pins: A3, A4, A5, A6. via inverting op amp with negative offset (via LM4040-5). the offset is set to half the ADC range (3v3), so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)).
 
     <img src="https://c2.staticflickr.com/8/7615/27241281983_ef11708823_o.png" width="90%">.
 
