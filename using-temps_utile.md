@@ -31,9 +31,9 @@
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: duty cycle = incoming clock, 50% = 50% duty cycle|
-| `mult/div` | /8, /7, .... x7, x8 | select division/multiplication factor |
-| `clock source`| TR1, TR2, INT, none | any channel can be driven by any of those three sources |
-| `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset: resets divider, sequencer, or euclidian; mute: mute outputs when TR2 goes high (or low)|
+| `mult/div` | /8, /7, .... x7, x8 | select channel division/multiplication factor |
+| `clock source`| TR1, TR2, INT, none | select channel clock source |
+| `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset: reset source for divider, sequencer, or euclidian generator; mute: mute outputs when `TR2` goes high (or low)|
 
 - NB: these basic settings are available **across all modes** (when applicable).
 - NB: when multiplying (x2, x3, ...), the pulse-width gets halved, too; in those cases, the displayed number is no longer reflecting the actual pulse-width, but will be a fraction of that value. rather, say, 60ms is 30ms when multiplying 2x, 20ms when x3, etc.
@@ -49,48 +49,48 @@
 #### `RANDOM` : random output w/ adjustable threshold 
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `rand > n` | 0 - 31 | output goes high if random number > n, larger values of n < > less frequent triggers |
+| `rand > n` | 0 - 31 | output goes high if random number > n, larger values of n --> less frequent triggers |
 
-#### `EUCLID` : euclidian trigger sequencer
+#### `EUCLID` : euclidian trigger generator
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `euclid: N` | 0 - 31 | slots in pattern |
-| `euclid: K` | 0 - N | fills |
+| `euclid: N` | 3 - 31 | # slots in pattern |
+| `euclid: K` | 1 - N | fills |
 | `euclid: OFFSET` | 0 - N | offset |
 
-#### `LOGIC` : logic ... 
+#### `LOGIC` : logic operations
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `logic type` | AND, OR, XOR, NAND, XNOR, NOR | logic operation to perform |
-| `op1` | 1 - 6 | channel used as operator |
-| `op2` | 1 - 6 | channel used as operator |
-| `track -->` | P_W, state | what to work on: pulse-width, or on/off states |
+| `op1` | 1 - 6 | channel used as operand #1 |
+| `op2` | 1 - 6 | channel used as operand #2 |
+| `track -->` | P_W, state | what to work with: pulse-width, or on/off states |
 
 - NB: since channels are processed sequentially, rather than in some quantum-entangled fashion, the state of the operator may lag behind one clock (ie, if selected channel > operator channels).
-- tracking pulse-width differs from tracking on/off states in the way the operands enter the equation, which tends to result in different output patterns. Thus a beat with, say, 10% duty cycle will be treated (as far as the logic operation is concerned) as "true" only 10% of the duty cycle, and as "false" 90% of the duty cycle (in terms of `P_W`); in terms of `state`, it'll count as "true" for the entire duty-cycle. A skipped beat will simply be "false", either way, of course. 
+- 'tracking' pulse-width differs from tracking on/off states in the way the operands enter the equation, which tends to result in different output patterns. Thus a beat with, say, 10% duty cycle will be treated (as far as the logic operation is concerned) as "true" only 10% of the duty cycle, and as "false" 90% of the duty cycle (in terms of `P_W`); in terms of `state`, it'll count as "true" for the entire duty-cycle. A skipped beat will simply be "false", either way, of course. 
 
 #### `SEQ` : basic trigger sequencer/editor
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `sequence #` | USER1-USER4 | select trigger pattern #1-4 |
-| `--> edit` | length: 4 - 16, on/off | edit trigger pattern |
+| `sequence #` | `USER1` - `USER4` | **select** trigger pattern #1-4 |
+| `--> edit` | length: 4 - 16, on/off | **edit** trigger pattern |
 
 - click on `--> edit` (right encoder) to open the edit window. 
-  - edit with left encoder (select slot, click in/out slots)
-  - rotate the pattern with right encoder.
-  - pattern length is set by moving the cursor to the dot on the far right, then expand or contract the pattern w/ by turning right encoder.
-  - push the 'up' or 'down' buttons to invert the pattern.
+  - edit with **left** encoder: select slot, click to activate/de-activate slot.
+  - rotate the pattern with **right** encoder.
+  - pattern length is set by moving the cursor to the right-most slot (the one with a **dot**), then expand or contract the pattern by turning right encoder.
+  - push the `up` or `down` buttons to invert the pattern.
 
 #### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `DAC: mode` | BIN, RAND, T_M, LSTC | binary, random, 'turing machine', logistic map |
+| `DAC: mode` | `BIN`, `RAND`, `T_M`, `LSTC` | binary, random, 'turing machine', logistic map |
 | `DAC: range` | 1 - 255 | output range (centred at 0V) |
 
 - the four modes come with a set of additional, mode-specific parameters:
-  - binary: 5-bit sequencer, where the clock on/off states determine the output: 
-    - clock channel 1: MSB, clock channel 6: LSB (channel 4, being the DAC, isn't counted)
-    - the sequencer can either track pulse-width or on/off state.
-  - random: random output, with weighted history.
-  - 'turing machine': emulation, sort of, of the popular 'turing machine', ie some kind of shift register based output.
-  - logistic map: provides somewhat chaotic rather than random output
+  - `BIN`: 5-bit sequencer, where the channel on/off states determine the output: 
+    - clock channel #1 = MSB, clock channel #6 = LSB (channel #4, being the DAC, isn't counted)
+    - the sequencer can either **track** pulse-width or on/off state. (for details see `LOGIC` above)
+  - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states)
+  - `T_M`: emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output.
+  - `LSTC`: logistic map provides chaotic rather than random output.
