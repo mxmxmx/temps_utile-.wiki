@@ -21,10 +21,10 @@
   - assignments are cleared either by specifically selecting destination `-` (ie none), or by long-pressing the `down` button (when on the CV page) -> that'll clear **all** CV mappings in that particular channel)
 
 - **clock sources:**
-  - push the `up` button, that'll take you to the screensaver page; now long-press the `up` bottom to slave all channels to the internal clock. a `BPM` setting will appear, which allows you to adjust the tempo of the internal timer. the default tempo is given in quarter notes, which can then be divided down or multiplied.
+  - push the `up` button, that'll take you to the **screensaver** preview; now long-press the `up` button to slave **all** channels to the internal clock. a `BPM` setting will appear, which allows you to adjust the tempo of the internal timer. the default tempo is given in quarter notes, which can then be divided down or multiplied.
   - alternatively, you can assign individual channels to either `TR1`, `TR2`, or `INT` (the internal timer) by adjusting the channel parameter `clock source`.
-  - long pressing the `down` button while the `BPM` page is active will reset all channels to `TR1`.
-  - `reset/mute`: this assigns a **reset source**, ie where applicable (basically: `MULT`, `EUCLID`, `SEQ`); it typically doesn't make sense, of course, to choose RST1 when the `clock source` is TR1, and v.v. Alternatively, choose `=LO2` or `=HI2` to **mute** a/the channel whenever `TR2` goes low, respectively high.
+  - long pressing the `down` button while the `BPM` page is active will **reset** all channels to `TR1`.
+  - `reset/mute`: when applicable, this assigns a **reset source** (basically: `MULT`, `EUCLID`, `SEQ`); it typically doesn't make sense, of course, to choose RST1 when the `clock source` is TR1, and v.v. Alternatively, choose `=LO2` or `=HI2` to **mute** a/the channel whenever `TR2` goes low, respectively high.
 
 ### brief run down of the modes/settings:
 
