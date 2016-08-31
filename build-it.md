@@ -64,3 +64,6 @@
 
 - you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron. **NB: if you have a pcb labelled `rev 1.b`, this is no longer required** (as noted).
 
+- done:
+
+  ![](https://c1.staticflickr.com/9/8477/29089030102_78b36e03a8_c.jpg)
