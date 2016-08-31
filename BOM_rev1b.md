@@ -66,7 +66,7 @@
 | jumpers | - | 2x | - | for `DAC` and `J`, use a piece of wire|
 
  
-- (‡) rotary encoder w/ switch: for instance: mouser # 652-PEC11R-4215F-S24 (15 mm, 'D' shaft); 652-PEC11R-4215K-S24 (15 mm shaft, knurled); 652-PEC11R-4220F-S24 (20 mm, 'D'), 652-PEC11R-4220K-S24 (20 mm, knurled), etc)
+- (‡) rotary encoder w/ switch: alternatives include mouser # 652-PEC11R-4215F-S24 (15 mm, 'D' shaft); 652-PEC11R-4215K-S24 (15 mm shaft, knurled); 652-PEC11R-4220F-S24 (20 mm, 'D'), 652-PEC11R-4220K-S24 (20 mm, knurled), etc)
 
 - (†) also see the build guide: we need **14 pins** on either side **plus** the DAC pin, so best to simply use 14 on the one side, and 13 + 2 on the other. the PCBs holes are small, so best to use so-called "machine" pin sockets + pin strip to match.
 
