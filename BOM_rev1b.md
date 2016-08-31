@@ -24,31 +24,29 @@
 | value | # | part | note |
 | ---: | ---: | --- | --- |
 | 1n    | 2x  | 581-08055A102J | (NP0/C0G) (50V)|
-|3n3   |1x | 77-VJ0805A332JXATBC | (NP0/C0G) (50V)|
-|18n   | 1x | 81-GRM21B5C1H183JA1L | (NP0/C0G) (50V)|
-|100nF | 9x | # 80-C0805C104K5R | (25V or better)|
-|470nF | 5x | # 77-VJ0805Y474JXJTBC | (25V or better) **(‡)**|
+| 3n3   |1x | 77-VJ0805A332JXATBC | (NP0/C0G) (50V)|
+| 18n   | 1x | 81-GRM21B5C1H183JA1L | (NP0/C0G) (50V)|
+| 100nF | 9x | # 80-C0805C104K5R | (25V or better)|
+| 470nF | 5x | # 77-VJ0805Y474JXJTBC | (25V or better) |
 | 1uF   | 2x | # 581-08055C105K4Z2A | (25V or better)|
-|10uF  | 1x | # 81-GRM21BR6YA106KE3L | (16V or better; may be 1206)|
-
-- (‡) use one in lieu of 330nF, adjacent to the 78L33 regulator.
+| 10uF  | 1x | # 81-GRM21BR6YA106KE3L | (16V or better; may be 1206)|
 
 ###SMD caps (0603):
-| value | # | note |
-| ---: | ---: | --- |
-|10n   | 4x | (NP0/C0G) (16V or better)|
+| value | # | part | note |
+| ---: | ---: | --- | --- |
+|10n   | 4x | 81-GRM1885C1H103JA1D | (NP0/C0G) (16V or better)|
 
 ###ICs/semis:
 
-| what | package | # | note |
-| --- | --- | ---: | --- |
-| TL074 | SOIC-14 | 2x | - |
-| MCP6004 | SOIC-14 | 1x | - |
-| MMBT3904 | SOT-23 | 2x | NPN |
-| 1N5817 | DO-41 | 2x | Schottky, reverse voltage protection|
-| LM1117-5v0 | SOT-223 | 1x | 5v LDO |
-| LM4040-5.0 | SOT-23 |  1x | prec. voltage reference, 5v0|
-| fixed inductor, 10uH | 1206 | 1x |  > 25mA |
+| what | package | # | part | note |
+| --- | --- | ---: | --- | --- |
+| TL074 | SOIC-14 | 2x | - | - |
+| MCP6004 | SOIC-14 | 1x | # 579-MCP6004T-I/SL | CV input buffer |
+| MMBT3904 | SOT-23 | 2x | # 512-MMBT3904 | NPN |
+| 1N5817 | DO-41 | 2x | # 621-1N5817 | Schottky, reverse voltage protection|
+| LM1117-5v0 | SOT-223 | 1x | # 511-LD1117S50 | 5v LDO |
+| LM4040-5.0 | SOT-23 |  1x |  # 926-LM4040DIM350NOPB | prec. voltage reference, 5v0|
+| fixed inductor, 10uH | 1206 | 1x |  - | > 25mA |
 
 ###misc *through-hole*:
 | what | package | # | note |
