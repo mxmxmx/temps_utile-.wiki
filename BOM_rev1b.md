@@ -55,7 +55,7 @@
 | 470nf | 5mm |  1x | film/ceramic, 35v | 
 | 78L33 |  TO-92 | 1x | 3v3 regulator |
 |  jacks | [PJ301M-12](https://www.thonk.co.uk/shop/3-5mm-jacks/) | 12x |  'thonkiconn' (or kobiconn) | 
-| encoder w/ switch | 9mm | 2x | 24 steps (e.g. PEC11R-4215K-S0024) **(‡)**  | 
+| encoder w/ switch, 24 steps | 9mm | 2x | 652-PEC11R-4220F-S24 **(‡)**  | 
 |  2x5 male header | 2.54mm |  1x |  (euro power connector) | 
 |  1x7 female socket |  2.54mm  |  1x |  low profile (for oled) | 
 |  1x3 make header |  2.54mm |  1x | or use a piece of wire **(†)**  | 
