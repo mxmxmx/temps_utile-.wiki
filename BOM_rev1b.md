@@ -59,7 +59,7 @@
 | encoder w/ switch | 9mm | 2x | 652-PEC11R-4220F-S24  | 20mm, D-shaft **(‡)** |
 |  2x5 male header | 2.54mm |  1x | 649-67996-410HLF | euro power connector | 
 |  1x7 female socket |  2.54mm  |  1x | 517-929870-01-07-RA | low profile socket (for OLED) | 
-|  1x14 **+ 1** (breakable) sockets + headers |  2.54mm | 2x | - | 'machine' pin (round pin) **(†)** | 
+|  1x14 **+ 1** sockets + headers | 2.54mm | 2x | - | breakable, 'machine' pin (round pin) **(†)** | 
 | tact switches | multimecs 5E/5G | 2x | 642-5GTH935 or 642-5ETH935 | - |
 | + caps | multimecs 5E/5G | 2x | 642-1SS09-15.0, or -16.0| - |
 | teensy 3.x | - | 1x | oshpark / mouser #: 485-2756  | cut the usb/power trace! |
@@ -74,7 +74,6 @@
 
 - (††) OLEDs:
   - you can find these 1.3" displays on ebay or aliexpress for < 10$. as long as the description claims that they are `SH1106` or `SSD1306` and the pinout is: `GND - VCC - D0 - D1 - RST - DC - CS`, they should work (or `GND - VCC - CLK - MOSI - RES - DC - CS`, which is the same). **make sure you get the right size**: 1.3" (not 0.96")! 
-
   - alternatively, [here](https://github.com/mxmxmx/O_C/tree/master/hardware/gerbers/128x64_1_3_oled) are **.brd/.sch** files for a/the OLED carrier board. in that case, you'd need to get the **bare** OLED (and some passives). [for example here](http://www.buydisplay.com/default/serial-spi-1-3-inch-128x64-oled-display-module-ssd1306-white-on-black) (though there's cheaper options for getting bare OLEDs).
 
 
