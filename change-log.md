@@ -1,0 +1,31 @@
+NB: prior to version rev 1 (typically, yellow), the input stage consisted of a **TL074** (+BAT54s), _not_ a MCP6004. other than that, the differences between recent versions are very minor. 
+
+#PCB versions:
+
+###rev 1.b (05/2016)
+
+- colour: blue, labelled `rev 1b`
+- silkscreen corrections (100k, 470n)
+- add 10k pull-up (pin 13)
+- added holes for jacks and standoff
+- supported by current firmware
+
+###rev 1.b (06/2015)
+
+- colour: blue, labelled `temps utile`
+- ditch adafruit OLED connector
+- ditch pull-up resistors
+- replace TL074 w/ MCP6004
+- use LM1117-5, not 7805
+- **change pins** for: OLED (use only CS), outputs (don't use SMD pins).
+- supported by current firmware
+
+###rev 2.d (11/2014) 
+
+- colour: yellow, labelled `temps utile`
+- supported by current firmware: uncomment switch in `TU_gpio.h`
+
+### rev 0 (07/2014)
+
+- colour: green, labelled `6 clocks`
+- supported by current firmware: uncomment switch in `TU_gpio.h`
