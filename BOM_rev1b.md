@@ -48,7 +48,8 @@
 | LM4040-5.0 | SOT-23 |  1x |  # 926-LM4040DIM350NOPB | prec. voltage reference, 5v0|
 | fixed inductor, 10uH | 1206 | 1x | # 81-LQH31MN100K03L | > 25mA |
 
-###misc *through-hole*:
+###misc *through-hole/mechanical*:
+
 | what | package | # | part | note |
 | --- | --- | ---: | --- | --- |
 | 22uF | 2.5mm | 2x | 647-UPM1V220MDD1TD |  electrolytic, 35v | 
@@ -63,7 +64,8 @@
 | + caps | multimecs 5E/5G | 2x | mouser #: 642-1SS09-15.0, or -16.0| - |
 | teensy 3.x | - | 1x | oshpark / mouser # 485-2756  | cut the usb/power trace! |
 | OLED, 1.3" | 7 pin | 1x | SH1106, 128x64 | **(††)** |
-| jumpers | - | 2x | - | for `DAC` and `J`, use a piece of wire|
+| spacer | 10mm, 3M | 1x | 855-R30-1611000 | - | 
+| jumpers | - | 2x | - | for `DAC` and `J`, use a piece of wire |
 
  
 - (‡) rotary encoder w/ switch: alternatives include mouser # 652-PEC11R-4215F-S24 (15 mm, 'D' shaft); 652-PEC11R-4215K-S24 (15 mm shaft, knurled); 652-PEC11R-4220F-S24 (20 mm, 'D'), 652-PEC11R-4220K-S24 (20 mm, knurled), etc)
