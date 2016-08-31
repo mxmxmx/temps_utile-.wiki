@@ -48,7 +48,7 @@
 | LM4040-5.0 | SOT-23 |  1x |  926-LM4040DIM350NOPB | prec. voltage reference, 5v0|
 | fixed inductor, 10uH | 1206 | 1x | 81-LQH31MN100K03L | > 25mA |
 
-###misc *through-hole/mechanical*:
+###misc **through-hole/mechanical**:
 
 | what | package | # | part | note |
 | --- | --- | ---: | --- | --- |
@@ -59,11 +59,11 @@
 | encoder w/ switch | 9mm | 2x | 652-PEC11R-4220F-S24  | 20mm, D-shaft **(‡)** |
 |  2x5 male header | 2.54mm |  1x | 649-67996-410HLF | euro power connector | 
 |  1x7 female socket |  2.54mm  |  1x | 517-929870-01-07-RA | low profile socket (for OLED) | 
-|  1x14 **+ 1** sockets + headers | 2.54mm | 2x | - | breakable, 'machine' pin (round pin) **(†)** | 
+|  1x14 **+ 1** sockets+headers | 2.54mm | 2x | - | breakable, 'machine' pin (round pin) **(†)** | 
 | tact switches | multimecs 5E/5G | 2x | 642-5GTH935 or 642-5ETH935 | - |
 | + caps | multimecs 5E/5G | 2x | 642-1SS09-15.0, or -16.0| - |
 | teensy 3.x | - | 1x | oshpark / mouser #: 485-2756  | cut the usb/power trace! |
-| OLED, 1.3" | 7 pin | 1x | SH1106, 128x64 | **(††)** |
+| OLED, 1.3" | 7 pin | 1x | SH1106, 128x64 | `GND - VCC - D0 - D1 - RST - DC - CS` **(††)** |
 | spacer | 10mm, 3M | 1x | 855-R30-1611000 | - | 
 | jumpers | - | 2x | - | for `DAC` and `J`, use a piece of wire |
 
