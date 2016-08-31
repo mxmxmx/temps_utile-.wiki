@@ -52,7 +52,7 @@
 | what | package | # | part | note |
 | --- | --- | ---: | --- | --- |
 | 22uF | 2.5mm | 2x | 647-UPM1V220MDD1TD |  electrolytic, 35v | 
-| 470nf | 5mm |  1x | - | film/ceramic, 35v | 
+| 470nf | 5mm |  1x | 505-MKS2C034701CJI00 | film/ceramic, 35v | 
 | 78L33 |  TO-92 | 1x | 511-L78L33ACZ | 3v3 regulator |
 |  jacks | - | 12x | [PJ301M-12](https://www.thonk.co.uk/shop/3-5mm-jacks/) | 'thonkiconn' (or kobiconn) | 
 | encoder w/ switch, 24 steps | 9mm | 2x | 652-PEC11R-4220F-S24  | 20mm, D-shaft **(‡)** |
