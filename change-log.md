@@ -1,4 +1,8 @@
-NB: prior to version rev 1 (typically, yellow), the input stage consisted of a **TL074** (+BAT54s), _not_ a MCP6004. other than that, the differences between recent versions are very minor. the main thing to watch out for: early versions of the board use a different set of pins, hence the code needs a tiny **edit** before compiling (it defaults to PCB revisions rev1, rev1b - see firmware page).
+##NB:
+ 
+- prior to version rev 1 (typically, yellow), the input stage consisted of a **TL074** (+BAT54s), _not_ a MCP6004. other than that, the differences between recent versions are very minor. 
+
+- the main thing to watch out for: early versions of the board use a different set of **pins**, hence the code needs a tiny **edit** before compiling (it defaults to PCB revisions rev1, rev1b - see the [firmware](https://github.com/mxmxmx/temps_utile-/wiki/firmware) page).
 
 
 #PCB versions:
