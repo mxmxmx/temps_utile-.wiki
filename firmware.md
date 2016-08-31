@@ -47,12 +47,12 @@
 
 - once the libraries and the source code are in place, you should be able to **compile** the temps_utile firmware: 
   - open the file called **t_u_REV.ino**. 
-  - **NB:** when compiling the firmware for the older/yellow PCB version (the one with a TL074), you have to comment out the line that says `#define _TEMPS_UTILE_REV` in **TU_gpio.h**.
+  - **NB:** when compiling the firmware for the older/yellow PCB version (the one with a TL074), you have to **comment out** the line that says `#define _TEMPS_UTILE_REV` (in **TU_gpio.h**).
   - now make sure you:
 
-      - 1) select teensy 3.2/3.1 in `Tools>Board`. and 
-      - 2) select '120MHz optimzed (overclock)' in `Tools>CPU Speed`.
+      - 1) select `Teensy 3.2/3.1` in `Tools>Board`. and 
+      - 2) select `120MHz optimzed (overclock)` in `Tools>CPU Speed`.
 
-- compile. and download to your board (since you've cut the usb trace, the module needs to be powered from your eurorack PSU): the display should come to life now.
+- compile and download to your board (if you've cut the usb trace (which you should, just to be on the safe side), the module needs to be powered from your eurorack PSU): the display should come to life now.
 
 - proceed to [Calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)
