@@ -49,22 +49,20 @@
 | fixed inductor, 10uH | 1206 | 1x | # 81-LQH31MN100K03L | > 25mA |
 
 ###misc *through-hole*:
-| what | package | # | note |
-| --- | --- | ---: | --- |
-| 22uF | 2.5mm | 2x |  electrolytic, 35v | 
-| 470nf | 5mm |  1x | film/ceramic, 35v | 
-| 78L33 |  TO-92 | 1x | 3v3 regulator |
-|  jacks | [PJ301M-12](https://www.thonk.co.uk/shop/3-5mm-jacks/) | 12x |  'thonkiconn' (or kobiconn) | 
-| encoder w/ switch, 24 steps | 9mm | 2x | 652-PEC11R-4220F-S24 **(‡)**  | 
-|  2x5 male header | 2.54mm |  1x |  (euro power connector) | 
-|  1x7 female socket |  2.54mm  |  1x |  low profile (for oled) | 
-|  1x3 make header |  2.54mm |  1x | or use a piece of wire **(†)**  | 
-|  + jumper |  2.54mm |  1x |  ditto |  
-|  (breakable) sockets / headers for teensy 3.x |  2.54mm | 2x | 1x14 + 1 **(††)** | 
-| tact switches | multimecs 5E/5G | 2x  | mouser #: 642-5GTH935 or 642-5ETH935 |
-| + caps | multimecs 5E/5G | 2x | mouser #: 642-1SS09-15.0, or -16.0| 
-| teensy 3.x | - | 1x | cut the usb/power trace! |
-| OLED, 1.3" | 7 pin | 1x | SH1106, 128x64 **(†††)** |
+| what | package | # | part | note |
+| --- | --- | ---: | --- | --- |
+| 22uF | 2.5mm | 2x | 647-UPM1V220MDD1TD |  electrolytic, 35v | 
+| 470nf | 5mm |  1x | - | film/ceramic, 35v | 
+| 78L33 |  TO-92 | 1x | - | 3v3 regulator |
+|  jacks | - | 12x | [PJ301M-12](https://www.thonk.co.uk/shop/3-5mm-jacks/) | 'thonkiconn' (or kobiconn) | 
+| encoder w/ switch, 24 steps | 9mm | 2x | 652-PEC11R-4220F-S24  | 20mm, D-shaft **(‡)** |
+|  2x5 male header | 2.54mm |  1x | # 649-67996-410HLF | euro power connector | 
+|  1x7 female socket |  2.54mm  |  1x | # 517-929870-01-07-RA | low profile socket (for OLED) | 
+|  (breakable) sockets / headers for teensy 3.x |  2.54mm | 2x | - | 1x14 + 1 **(††)** | 
+| tact switches | multimecs 5E/5G | 2x | mouser #: 642-5GTH935 or 642-5ETH935 | - |
+| + caps | multimecs 5E/5G | 2x | mouser #: 642-1SS09-15.0, or -16.0| - |
+| teensy 3.x | - | 1x | oshpark / mouser # 485-2756  | cut the usb/power trace! |
+| OLED, 1.3" | 7 pin | 1x | SH1106, 128x64 | **(†††)** |
 
 - (‡) rotary encoder w/ switch: for instance: mouser # 652-PEC11R-4215F-S24 (15 mm, 'D' shaft); 652-PEC11R-4215K-S24 (15 mm shaft, knurled); 652-PEC11R-4220F-S24 (20 mm, 'D'), 652-PEC11R-4220K-S24 (20 mm, knurled), etc)
 
