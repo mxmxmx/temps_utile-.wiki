@@ -40,13 +40,13 @@
 
 | what | package | # | part | note |
 | --- | --- | ---: | --- | --- |
-| TL074 | SOIC-14 | 2x | - | - |
+| TL074 | SOIC-14 | 2x | 595-TL074CDR | output amplifier |
 | MCP6004 | SOIC-14 | 1x | # 579-MCP6004T-I/SL | CV input buffer |
 | MMBT3904 | SOT-23 | 2x | # 512-MMBT3904 | NPN |
 | 1N5817 | DO-41 | 2x | # 621-1N5817 | Schottky, reverse voltage protection|
 | LM1117-5v0 | SOT-223 | 1x | # 511-LD1117S50 | 5v LDO |
 | LM4040-5.0 | SOT-23 |  1x |  # 926-LM4040DIM350NOPB | prec. voltage reference, 5v0|
-| fixed inductor, 10uH | 1206 | 1x |  - | > 25mA |
+| fixed inductor, 10uH | 1206 | 1x | # 81-LQH31MN100K03L | > 25mA |
 
 ###misc *through-hole*:
 | what | package | # | note |
