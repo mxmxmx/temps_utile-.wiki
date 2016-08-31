@@ -26,7 +26,7 @@ NB: prior to version rev 1 (typically, yellow), the input stage consisted of a *
 - **change pins** for: OLED (use only CS), outputs (don't use SMD pins).
 - supported by current firmware
 
-###rev 2.d (11/2014) 
+###rev 2.d (9/2014) 
 
 - colour: yellow, labelled `temps utile`
 - supported by current firmware: uncomment switch in `TU_gpio.h`
