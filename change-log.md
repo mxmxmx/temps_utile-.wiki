@@ -14,7 +14,7 @@ NB: prior to version rev 1 (typically, yellow), the input stage consisted of a *
 
 - colour: blue, labelled `temps utile`
 - ditch adafruit OLED connector
-- ditch pull-up resistors
+- ditch pull-up resistors for trigger inputs
 - replace TL074 w/ MCP6004
 - use LM1117-5, not 7805
 - **change pins** for: OLED (use only CS), outputs (don't use SMD pins).
