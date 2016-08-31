@@ -29,6 +29,7 @@
 - use LM1117-5, not 7805
 - add LM4040-5 
 - **change pins** for: OLED (use only CS), outputs (don't use SMD pins).
+- use 100k/33k divider, not 100k/diode (trigger inputs)
 - silkscreen corrections
 - supported by current firmware
 
