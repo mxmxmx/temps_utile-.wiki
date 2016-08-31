@@ -21,15 +21,15 @@
 
 ###SMD caps (0805):
 
-| value | # | note |
-| ---: | ---: | --- |
-| 1n    | 2x  |(NP0/C0G) (50V)|
-|3n3   |1x |(NP0/C0G) (50V)|
-|18n   | 1x |(NP0/C0G) (50V)|
-|100nF | 9x | (25V or better)|
-|470nF | 5x | (25V or better) **(‡)**|
-| 1uF   | 2x | (25V or better)|
-|10uF  | 1x |(16V or better; may be 1206)|
+| value | # | part | note |
+| ---: | ---: | --- | --- |
+| 1n    | 2x  | 581-08055A102J | (NP0/C0G) (50V)|
+|3n3   |1x | 77-VJ0805A332JXATBC | (NP0/C0G) (50V)|
+|18n   | 1x | 81-GRM21B5C1H183JA1L | (NP0/C0G) (50V)|
+|100nF | 9x | # 80-C0805C104K5R | (25V or better)|
+|470nF | 5x | # 77-VJ0805Y474JXJTBC | (25V or better) **(‡)**|
+| 1uF   | 2x | # 581-08055C105K4Z2A | (25V or better)|
+|10uF  | 1x | # 81-GRM21BR6YA106KE3L | (16V or better; may be 1206)|
 
 - (‡) use one in lieu of 330nF, adjacent to the 78L33 regulator.
 
