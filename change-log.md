@@ -3,10 +3,15 @@ NB: prior to version rev 1 (typically, yellow), the input stage consisted of a *
 
 #PCB versions:
 
-###rev 1.b (05/2016)
+###rev 1.b (06/2016)
 
 - colour: blue, labelled `rev 1b`
-- silkscreen corrections (100k, 470n)
+- silkscreen correction (100k, jumpers)
+- supported by current firmware
+
+###rev 1.b (02/2016)
+
+- colour: blue, labelled `rev 1b`
 - add 10k pull-up (pin 13)
 - added holes for jacks and standoff
 - supported by current firmware
@@ -14,7 +19,7 @@ NB: prior to version rev 1 (typically, yellow), the input stage consisted of a *
 ###rev 1.b (06/2015)
 
 - colour: blue, labelled `temps utile`
-- ditch adafruit OLED connector
+- ditch adafruit OLED header
 - ditch pull-up resistors for trigger inputs
 - replace TL074 w/ MCP6004
 - use LM1117-5, not 7805
