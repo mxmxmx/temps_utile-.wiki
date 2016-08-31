@@ -55,6 +55,7 @@
   ![](https://c2.staticflickr.com/2/1656/26451997170_da7bf6df1c_c.jpg)
 
 - if using an aluminium panel, **make sure the OLED pins don't touch the panel!** (ie cut them flush with the pcb)!
+- a 10mm spacer - there's a 3M hole next to the buttons - will provide more stability (e.g. mouser # 855-R30-1611000)
 
 ###finally. prepare the teensy: 
 
