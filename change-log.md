@@ -1,4 +1,5 @@
-NB: prior to version rev 1 (typically, yellow), the input stage consisted of a **TL074** (+BAT54s), _not_ a MCP6004. other than that, the differences between recent versions are very minor. 
+NB: prior to version rev 1 (typically, yellow), the input stage consisted of a **TL074** (+BAT54s), _not_ a MCP6004. other than that, the differences between recent versions are very minor. the main thing to watch out: early versions of the board use a different set of pins, hence the code needs **editing** (default is rev1 +).
+
 
 #PCB versions:
 
