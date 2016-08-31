@@ -35,9 +35,9 @@
 ###rev 2.d (9/2014) 
 
 - colour: yellow, labelled `temps utile`
-- supported by current firmware: **uncomment out** switch in `TU_gpio.h`
+- supported by current firmware: **comment out** the switch in `TU_gpio.h`
 
 ### rev 0 (07/2014)
 
 - colour: green, labelled `6 clocks`
-- supported by current firmware: **comment out** switch in `TU_gpio.h`
+- supported by current firmware: **comment out** the switch in `TU_gpio.h`
