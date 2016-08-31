@@ -62,13 +62,13 @@
 #### `LOGIC` : logic operations
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `logic type` | AND, OR, XOR, NAND, XNOR, NOR | logic operation to perform |
+| `logic type` | `AND`, `OR`, `XOR`, `NAND`, `XNOR`, `NOR` | logic operation to perform |
 | `op1` | 1 - 6 | channel used as operand #1 |
 | `op2` | 1 - 6 | channel used as operand #2 |
-| `track -->` | P_W, state | what to work with: pulse-width, or on/off states |
+| `track -->` | `P_W`, `state` | what to work with: pulse-width, or on/off states |
 
-- NB: since the channels are processed **sequentially**, rather than in some quantum-entangled fashion, the result of the logic operation may not reflect the state of the operands; those may lag behind by one clock (notably, when logic operations are performed on channels performing logic operations).
-- 'tracking' pulse-width differs from tracking on/off states in the way the operands enter the equation, which tends to result in different output patterns. Thus, a pulse with, say, 10% duty cycle will be treated (as far as the logic operation is concerned) as "true" only 10% of the duty cycle, and as "false" 90% of the duty cycle (in terms of `P_W`); in terms of `state`, it'll count as "true" for the entire duty-cycle. A skipped beat will simply be "false", either way, of course. 
+- NB: since the channels are processed **sequentially**, rather than in some quantum-entangled fashion, the result of the logic operation may not reflect the current output-state of the operand channels; it may lag behind by one clock or be lost in time in some way or another (notably, when logic operations are performed on channels performing logic operations).
+- 'tracking' `P_W` differs from tracking on/off `state` (beats) in the way the operands enter the equation, which tends to result in different output patterns. Thus, a pulse with, say, 10% duty cycle will be treated (as far as the logic operation is concerned) as "true" only 10% of the duty cycle, and as "false" 90% of the duty cycle (in terms of `P_W`); in terms of `state`, it'll count as "true" for the entire duty-cycle. A skipped beat will simply be "false", either way, of course. 
 
 #### `SEQ` : basic trigger sequencer/editor
 |available parameters | range/values | note |
