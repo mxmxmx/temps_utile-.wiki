@@ -1,4 +1,4 @@
-NB: prior to version rev 1 (typically, yellow), the input stage consisted of a **TL074** (+BAT54s), _not_ a MCP6004. other than that, the differences between recent versions are very minor. the main thing to watch out: early versions of the board use a different set of pins, hence the code needs **editing** (it defaults to PCB revisions rev1, rev1b).
+NB: prior to version rev 1 (typically, yellow), the input stage consisted of a **TL074** (+BAT54s), _not_ a MCP6004. other than that, the differences between recent versions are very minor. the main thing to watch out for: early versions of the board use a different set of pins, hence the code needs a tiny **edit** before compiling (it defaults to PCB revisions rev1, rev1b - see firmware page).
 
 
 #PCB versions:
@@ -23,15 +23,17 @@ NB: prior to version rev 1 (typically, yellow), the input stage consisted of a *
 - ditch pull-up resistors for trigger inputs
 - replace TL074 w/ MCP6004
 - use LM1117-5, not 7805
+- add LM4040-5 
 - **change pins** for: OLED (use only CS), outputs (don't use SMD pins).
+- silkscreen corrections
 - supported by current firmware
 
 ###rev 2.d (9/2014) 
 
 - colour: yellow, labelled `temps utile`
-- supported by current firmware: uncomment switch in `TU_gpio.h`
+- supported by current firmware: **uncomment out** switch in `TU_gpio.h`
 
 ### rev 0 (07/2014)
 
 - colour: green, labelled `6 clocks`
-- supported by current firmware: uncomment switch in `TU_gpio.h`
+- supported by current firmware: **comment out** switch in `TU_gpio.h`
