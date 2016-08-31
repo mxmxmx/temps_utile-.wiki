@@ -1,4 +1,4 @@
-#/* BOM for temps utile (blue pcbs) */
+#/* BOM for temps utile, rev1.b */
 
 ###SMD resistors (0805):
 
