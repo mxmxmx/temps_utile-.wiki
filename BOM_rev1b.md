@@ -2,11 +2,12 @@
 
 ###OLED:
 
-- you can find these 1.3" displays on ebay, aliexpress and other places for < 10$. as long as the description claims that they are `SH1106` or `SSD1306`, and that the pinout is: 
+- you can find these 1.3" displays on ebay, aliexpress and other places for < 10$. they'll work, as long as the description claims that they are `SH1106` or `SSD1306`, and that the pinout is: 
 
-  `GND - VCC - D0 - D1 - RST - DC - CS` (or `GND - VCC - CLK - MOSI - RES - DC - CS`)
+  `GND - VCC - D0 - D1 - RST - DC - CS` or 
 
-   they'll work. 
+  `GND - VCC - CLK - MOSI - RES - DC - CS`
+
 
 - **make sure you get the right size**: 1.3" (not 0.96")! 
 - alternatively, [here](https://github.com/mxmxmx/O_C/tree/master/hardware/gerbers/128x64_1_3_oled) are **.brd/.sch** files for a/the OLED carrier board. in that case, you'd need to get the **bare** OLED (and some passives). [for example here](http://www.buydisplay.com/default/serial-spi-1-3-inch-128x64-oled-display-module-ssd1306-white-on-black) (though there's cheaper options for getting bare OLEDs).
