@@ -11,7 +11,7 @@
  
 #more verbose:
 
-- **i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff (and essentially similar to [O+C](https://github.com/mxmxmx/O_C/wiki/hardware-basics)); here's the basics, anyway.
+- disclaimer: **i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff (and essentially similar to [O+C](https://github.com/mxmxmx/O_C/wiki/hardware-basics)); here's the basics, anyway:
 
 ###- CV inputs:
 
