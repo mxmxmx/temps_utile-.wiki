@@ -1,6 +1,12 @@
 #/* BOM for temps utile, rev1.b */
 
-- part numbers = mouser 
+###OLED:
+
+- you can find these 1.3" displays on ebay, aliexpress and other places for < 10$. as long as the description claims that they are `SH1106` or `SSD1306`, and that the pinout is: 
+  `GND - VCC - D0 - D1 - RST - DC - CS` or `GND - VCC - CLK - MOSI - RES - DC - CS`
+they should work. **make sure you get the right size**: 1.3" (not 0.96")! 
+
+- alternatively, [here](https://github.com/mxmxmx/O_C/tree/master/hardware/gerbers/128x64_1_3_oled) are **.brd/.sch** files for a/the OLED carrier board. in that case, you'd need to get the **bare** OLED (and some passives). [for example here](http://www.buydisplay.com/default/serial-spi-1-3-inch-128x64-oled-display-module-ssd1306-white-on-black) (though there's cheaper options for getting bare OLEDs).
 
 ###SMD resistors (0805):
 
@@ -65,7 +71,7 @@
 | tact switches | multimecs 5E/5G | 2x | 642-5GTH935 or 642-5ETH935 | - |
 | + caps | multimecs 5E/5G | 2x | 642-1SS09-15.0, or -16.0| - |
 | teensy 3.x | - | 1x | oshpark / mouser #: 485-2756  | cut the usb/power trace! |
-| OLED, 1.3" | 7 pin | 1x | SH1106, 128x64 | `GND - VCC - D0 - D1 - RST - DC - CS` **(††)** |
+| OLED, 1.3" | 7 pin | 1x | SH1106, 128x64 | `GND - VCC - D0 - D1 - RST - DC - CS` **(see note above)** |
 | spacer | 10mm, 3M | 1x | 855-R30-1611000 | - | 
 | jumpers | - | 2x | - | for `DAC` and `J`, use a piece of wire |
 
@@ -74,9 +80,6 @@
 
 - (†) also see the build guide: we need **14 pins** on either side **plus** the DAC pin, so best to simply use 14 on the one side, and 13 + 2 on the other. the PCBs holes are small, so best to use so-called "machine" pin sockets + pin strip to match.
 
-- (††) OLEDs:
-  - you can find these 1.3" displays on ebay or aliexpress for < 10$. as long as the description claims that they are `SH1106` or `SSD1306` and the pinout is: `GND - VCC - D0 - D1 - RST - DC - CS`, they should work (or `GND - VCC - CLK - MOSI - RES - DC - CS`, which is the same). **make sure you get the right size**: 1.3" (not 0.96")! 
-  - alternatively, [here](https://github.com/mxmxmx/O_C/tree/master/hardware/gerbers/128x64_1_3_oled) are **.brd/.sch** files for a/the OLED carrier board. in that case, you'd need to get the **bare** OLED (and some passives). [for example here](http://www.buydisplay.com/default/serial-spi-1-3-inch-128x64-oled-display-module-ssd1306-white-on-black) (though there's cheaper options for getting bare OLEDs).
 
 
 
