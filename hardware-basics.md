@@ -36,12 +36,17 @@
 
 - GPIO pins 2, 5, 6, 7, and 8 --> basic, non-inverting op amp configuration, plus 1k series resistor. gain is ~ 3, so the output level is ~ 10V (`= (20k/10k + 1) * 3.3V`).
 
-- note: rev0 boards (yellow) used pins 2, 9, 10, 28, and 29 for the outputs, which was inconvenient, so i've changed it. keep this in mind when **compiling** the code for these boards. there's a switch in the code, as noted [here](https://github.com/mxmxmx/temps_utile-/wiki/firmware#step-5-compile)).
+- note: rev0 boards (yellow) used pins 2, 9, 10, 28, and 29 for the outputs, which was inconvenient, so i've changed it. keep this in mind when **compiling** the code for these boards. there's a switch in the code, as noted [here](https://github.com/mxmxmx/temps_utile-/wiki/firmware#step-5-compile).
 
 ###- DAC output: 
 
 - onboard 12-bit DAC (pin A14), buffered/amplified via 2-stage multiple feedback lowpass filter (~ 18kHz); plus 1k series resistor. 
 
-###- encoders: 
+###- encoders/buttons: 
 
-- the encoders use GPIO pins 13, 15, 16 resp. 21, 22, 23; the two tact switches use pins 4 and 5.
+- the encoders use GPIO pins 13, 15, 16 resp. 21, 22, 23; the two tact switches use pins 4 and 5. For details, see `TU_gpio.h`
+
+###- power:
+
+- reverse voltage protection via the two Schottky diodes (in series) 
+- Teensy 3.x is powered from 5V (LM1117-5), the OLED from 3v3_#1 (78L33); the MCP6004 from 3v3_#2 (from teensy onboard regulator, via 10uH inductor); the TL074s from +/- 12V. 
