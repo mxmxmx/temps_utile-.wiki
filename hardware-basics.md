@@ -1,6 +1,6 @@
 #hardware basics
 
-- the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) module (ie plus clock outputs, minus the quad DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action but for dialling in complex clock sequences. 
+- the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) module (ie plus clock outputs, **minus** the quad 16-bit DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action perhaps but for dialling in complex clock sequences. 
 
 - either way, the board features: 
   - 5 **digital outputs** (10V)
@@ -11,17 +11,17 @@
  
 #more verbose:
 
-- disclaimer: **i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff (and essentially similar to [O+C](https://github.com/mxmxmx/O_C/wiki/hardware-basics)); here's the basics, anyway:
+- disclaimer: **i drew the schematic by hand** (which is to say, in pcb-view), **so i don't have a proper one.** sorry. but it's all generic digital module stuff (and essentially similar to [O+C](https://github.com/mxmxmx/O_C/wiki/hardware-basics), so you may want to have a look there); here's the basics, anyway:
 
 ###- CV inputs:
 
    <img src="https://c1.staticflickr.com/9/8755/29299990721_aa88a0c785_o.png" width="70%">.
 
-- teensy pins A3, A4, A5, A6 --> inverting op-amp (MCP6004) with negative offset (via LM4040-5). the offset is set to half the ADC range (3v3), so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)).
+- teensy pins A3, A4, A5, A6 --> inverting op-amp (MCP6004) with negative offset (via LM4040-5). the offset is set to half the ADC range (3v3) (ie `-(-5V * 33k/100k) = 1.65V`), so the inputs will be bipolar, with a 10V range (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)).
 - the MCP6004 is powered from the teensy 3v3 supply (via the 10uH inductor).
-- note: jumper (to connect AREF) --> 3 pin connector near where is says `LM4040-5`
-- note: the silkscreen (wrongly) says `49k9` (where you should use `100k` (fixed in rev.1b)).
-- (also NB - **rev0 boards** (yellow) used a TL074 (+ bat54s), not a MCP6004).
+- note: there's one jumper (to connect AREF) --> 3 pin connector near where is says `LM4040-5`
+- note #2: the silkscreen (wrongly) says `49k9` (where you should use `100k`): fixed in rev.1b.
+- note #3: **rev0 boards** (yellow) still used a TL074 (+ bat54s), not a MCP6004.
 
 
 ###- digital inputs: 
@@ -34,13 +34,13 @@
 
    <img src="https://c1.staticflickr.com/9/8139/29268420072_b3222c3ae0_o.png" width="60%">
 
-- GPIO pins 2, 5, 6, 7, and 8 --> basic, non-inverting op amp configuration, plus 1k output resistor. gain is ~ 3 = (20k/10k + 1), so the output level is ~ 10V ( = 3 * 3.3V).
+- GPIO pins 2, 5, 6, 7, and 8 --> basic, non-inverting op amp configuration, plus 1k series resistor. gain is ~ 3, so the output level is ~ 10V (`= (20k/10k + 1) * 3.3V`).
 
-- (NB: rev 0 boards (yellow) used pins 2, 9, 10, 28, 29, which was less than convenient, so i've changed it. keep this in mind when compiling the code for these boards. there's a switch, as noted [here](https://github.com/mxmxmx/temps_utile-/wiki/firmware#step-5-compile)).
+- note: rev0 boards (yellow) used pins 2, 9, 10, 28, and 29 for the outputs, which was inconvenient, so i've changed it. keep this in mind when **compiling** the code for these boards. there's a switch in the code, as noted [here](https://github.com/mxmxmx/temps_utile-/wiki/firmware#step-5-compile)).
 
 ###- DAC output: 
 
-- onboard 12 bit DAC (A14), buffered/amplified via 2-stage multiple feedback lowpass filter (~ 18kHz); 1k output resistor.
+- onboard 12-bit DAC (pin A14), buffered/amplified via 2-stage multiple feedback lowpass filter (~ 18kHz); plus 1k series resistor. 
 
 ###- encoders: 
 
