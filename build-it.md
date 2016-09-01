@@ -11,7 +11,7 @@
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except**:
 
   - omit the trimpot and, if you have a pre **rev.1b** PCB, **use 100k where it says 49k9** (around the MCP6004)
-  - simply ignore the pads labelled `29` and `79L05`; none of this is required (†).
+  - simply ignore the pads labelled `29`, `79L05`, and (if present) `LM4040-3`; none of this is required (†).
   - if you happen to still have an older PCB revision (yellow) see [here](https://github.com/mxmxmx/temps_utile-/wiki/yellow-boards).
 
 - other than that, **no** particular precautions are required. **that said, make sure to look at the notes below re:**
