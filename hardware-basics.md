@@ -13,7 +13,7 @@
 
 - **i drew the schematic by hand (which is to say, in pcb-view), so i don't have a proper one.** sorry. but it's all generic digital module stuff (and essentially similar to [O+C](https://github.com/mxmxmx/O_C/wiki/hardware-basics)); here's the basics, anyway.
 
-### CV inputs:
+###- CV inputs:
 
    <img src="https://c2.staticflickr.com/8/7615/27241281983_ef11708823_o.png" width="90%">.
 
@@ -22,13 +22,13 @@
 - (also NB - **rev1 boards and later (the blue ones) use a MCP6004** instead of TL074 + bat54s).
 
 
-### digital inputs: 
+###- digital inputs: 
 
    <img src="https://camo.githubusercontent.com/09a767050a158e35f9f62643195df4fe22547d04/68747470733a2f2f63322e737461746963666c69636b722e636f6d2f362f353739342f32323733393732373534335f613566376234666332385f632e6a7067" width="60%">
 
 - GPIO pins 0 and 1 --> wired as transistor switches, pulled-up via the respective GPIO pins (internal pull-up): collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. 
 
-### clock (digital) outputs: 
+###- clock (digital) outputs: 
 
    <img src="https://c1.staticflickr.com/9/8139/29268420072_b3222c3ae0_o.png" width="60%">
 
@@ -36,10 +36,10 @@
 
 - (NB: rev 0 boards (yellow) used pins 2, 9, 10, 28, 29, which was less than convenient, so i've changed it. keep this in mind when compiling the code for these boards. there's a switch, as noted [here](https://github.com/mxmxmx/temps_utile-/wiki/firmware#step-5-compile)).
 
-### DAC output: 
+###- DAC output: 
 
 - onboard 12 bit DAC (A14), buffered/amplified via 2-stage multiple feedback lowpass filter (~ 18kHz); 1k output resistor.
 
-### encoders: 
+###- encoders: 
 
 - the encoders use GPIO pins 13, 15, 16 resp. 21, 22, 23; the two tact switches use pins 4 and 5.
