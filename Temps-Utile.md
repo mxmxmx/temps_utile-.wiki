@@ -14,6 +14,7 @@
 - **4 CV inputs** (100k input impedance, range: -/+ 5V, assignable to any parameter)
 - **6 clock outputs** (5 digital, **1 DAC** (12 bit): 10V (GPIO), -/+ 6V (DAC))
 - two encoders w/ switches; 2 tactile buttons.
+- 14HP, ~ 25 mm Depth
 
 ### firmware: 
 
@@ -27,4 +28,3 @@
   - logic (AND, OR, XOR, NAND, NOR, XNOR)
   - DAC (channel #4 only): random, binary, "Turing", logistic
 
-25 mm Depth
