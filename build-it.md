@@ -2,6 +2,10 @@
 
   ![rev1b](https://c2.staticflickr.com/8/7298/27267559846_d7a3503ed5_b.jpg)
 
+###BOM:
+
+- [BOM](https://github.com/mxmxmx/temps_utile-/wiki/BOM_rev1b) (for rev1.b)
+
 ###notes:
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except**:
