@@ -9,7 +9,7 @@
 ###component overlay (bottom):
 
 - jumpers high-lighted (in blue), red: ignore/don't populate:
-  - [silkscreen (rev 1b)](https://c1.staticflickr.com/9/8308/29333605105_8c8f4682f6_o.png)  
+  - [silkscreen (rev 1b)](https://c1.staticflickr.com/9/8308/29333605105_8c8f4682f6_o.png) (pictured above) 
   - [silkscreen (rev 1)](https://c1.staticflickr.com/9/8359/29278157182_c8d4f41d98_o.png) 
 - in case of doubt, check the [change log](https://github.com/mxmxmx/temps_utile-/wiki/change-log)
 
@@ -17,14 +17,13 @@
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except**:
 
-  - omit the trimpot and, if you have a pre-**rev.1b** PCB, **use 100k where it says 49k9** (around the MCP6004): see below
+  - if you have a pre-**rev.1b** PCB, **use 100k where it says 49k9** (around the MCP6004): see below.
   - simply ignore the pads labelled `29`, `79L05`, and (if present) `LM4040-3`; none of this is required (†).
-  - if you happen to still have the initial version of the PCB (yellow) see [here](https://github.com/mxmxmx/temps_utile-/wiki/yellow-boards).
 
 - other than that, **no** particular precautions are required. **that said, make sure to look at the notes below re:**
   - OLED pins/aluminium panels (these shouldn't **touch** !).
   - jumpers.
-  - teensy **pin 13/LED**: PCBs version prior to rev.1**b** lack a suitable external pull-up, so the onboard teensy SMD LED **needs** to be removed for right encoder switch to work properly. in most recent versions, the `10k` resistor right next to the teensy 3v3 pin takes care of that.
+  - teensy **pin 13/LED**: PCBs version prior to rev.1**b** lack a suitable external pull-up, and the LED interferes with the switch; so, the onboard teensy SMD LED **needs** to be removed for right encoder switch to work properly. in most recent versions, the `10k` resistor right next to the teensy 3v3 pin takes care of that.
 
 - (†) (to generate the negative offset, rather than use a LM4040-5, you _could_ **alternatively** install a -5V regulator (TO-92) where it says `79L05` (PCB top), **but not both**! (of course). **IF** using a 79L05 (SEVEN-**NINE**-OH-FIVE) regulator instead of LM4040-5, you also have to **leave off** the 1k resistor marked with a `*` (!)). 
 
