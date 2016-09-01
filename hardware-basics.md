@@ -27,9 +27,11 @@
 
 - GPIO pins 0 and 1; wired as transistor switches, pulled-up via the respective GPIO pins: collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. 
 
-    <img src="https://camo.githubusercontent.com/09a767050a158e35f9f62643195df4fe22547d04/68747470733a2f2f63322e737461746963666c69636b722e636f6d2f362f353739342f32323733393732373534335f613566376234666332385f632e6a7067" width="70%">.
+    <img src="https://camo.githubusercontent.com/09a767050a158e35f9f62643195df4fe22547d04/68747470733a2f2f63322e737461746963666c69636b722e636f6d2f362f353739342f32323733393732373534335f613566376234666332385f632e6a7067" width="70%">
 
 ### digital outputs: 
+
+    <img src="https://c1.staticflickr.com/9/8139/29268420072_b3222c3ae0_o.pngwidth="70%">
 
 - GPIO pins 2, 5, 6, 7, and 8 --> buffered/amplified: basic non-inverting op amp configuration, plus 1k output resistor; gain is ~ 3x. (NB: rev 0 boards (yellow) used pins 2, 9, 10, 28, 29, which was less than convenient, so i've changed it. keep this in mind when compiling the code. there's a switch, as noted [here](https://github.com/mxmxmx/temps_utile-/wiki/firmware#step-5-compile)).
 
