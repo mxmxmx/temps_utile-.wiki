@@ -25,6 +25,6 @@
   - random w/ threshold
   - euclidian
   - logic (AND, OR, XOR, NAND, NOR, XNOR)
-  - DAC (channel #4 only): random, binary, "Turing", logistic (+/- 6 volts))
+  - DAC (channel #4 only): random, binary, "Turing", logistic
 
 25 mm Depth
