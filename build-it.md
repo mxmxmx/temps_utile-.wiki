@@ -9,7 +9,7 @@
 ###component overlay (bottom):
 
 - [silkscreen (rev 1b)](https://c1.staticflickr.com/9/8308/29333605105_58257e5199_o.png)  
-- [silkscreen (rev 1)](https://c1.staticflickr.com/9/8359/29278157182_c8d4f41d98_o.png) (jumpers high-lighted (blue), red: ignore)
+- [silkscreen (rev 1)](https://c1.staticflickr.com/9/8359/29278157182_c8d4f41d98_o.png) (with jumpers high-lighted (blue), red: ignore/don't populate)
 
 ###notes:
 
