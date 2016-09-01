@@ -18,7 +18,7 @@
    <img src="https://c1.staticflickr.com/9/8755/29299990721_aa88a0c785_o.png" width="70%">.
 
 - teensy pins A3, A4, A5, A6 --> inverting op-amp (MCP6004) with negative offset (via LM4040-5). the offset is set to half the ADC range (3v3) (ie `-(-5V * 33k/100k) = 1.65V`), so the inputs will be bipolar, with a 10V range (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)).
-- the MCP6004 is powered from the teensy 3v3 supply (via the 10uH inductor).
+- the MCP6004 is powered from the teensy 3v3 supply (via the 10uH inductor); the jack (switch) normalled to 0V.
 - note: there's one jumper (to connect AREF) --> 3 pin connector near where is says `LM4040-5`
 - note #2: the silkscreen (wrongly) says `49k9` (where you should use `100k`): fixed in rev.1b.
 - note #3: **rev0 boards** (yellow) still used a TL074 (+ bat54s), not a MCP6004.
