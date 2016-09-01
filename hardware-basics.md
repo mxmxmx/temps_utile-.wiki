@@ -17,10 +17,10 @@
 
    <img src="https://c1.staticflickr.com/9/8755/29299990721_aa88a0c785_o.png" width="70%">.
 
-- teensy pins A3, A4, A5, A6 --> inverting op-amp with negative offset (via LM4040-5). the offset is set to half the ADC range (3v3), so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)).
+- teensy pins A3, A4, A5, A6 --> inverting op-amp (MCP6004) with negative offset (via LM4040-5). the offset is set to half the ADC range (3v3), so the inputs will be bipolar (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)).
 - note: jumper (to connect AREF)
-- note the silkscreen (wrongly) says `49k9` (where you should use `100k` (fixed in rev.1b)).
-- (also NB - **rev1 boards and later (the blue ones) use a MCP6004** instead of TL074 + bat54s).
+- note: the silkscreen (wrongly) says `49k9` (where you should use `100k` (fixed in rev.1b)).
+- (also NB - **rev0 boards** (yellow) used a TL074 (+ bat54s), not a MCP6004).
 
 
 ###- digital inputs: 
