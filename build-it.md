@@ -13,19 +13,19 @@
   - [silkscreen (rev 1b)](https://c1.staticflickr.com/9/8308/29333605105_8c8f4682f6_o.png) (pictured above) 
   - [silkscreen (rev 1)](https://c1.staticflickr.com/9/8359/29278157182_c8d4f41d98_o.png) 
 
-- in case of doubt, check the [change log](https://github.com/mxmxmx/temps_utile-/wiki/change-log)
+- in case of doubt, check the [change log](https://github.com/mxmxmx/temps_utile-/wiki/change-log).
 
 ###notes:
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except**:
 
-  - if you have a pre-**rev.1b** PCB, **use 100k where it says 49k9** (around the MCP6004): see below.
-  - simply ignore the pads labelled `29`, `79L05`, and (if present) `LM4040-3`; none of this is required (†).
+  - if you have a pre-**rev.1b** PCB, as per BOM **use 100k where it says 49k9** (around the MCP6004): see below.
+  - ignore the pads labelled `29`, `79L05`, and (if present) `LM4040-3`; none of this is required (†).
 
 - other than that, **no** particular precautions are required. **that said, make sure to look at the notes below re:**
   - OLED pins/aluminium panels (these shouldn't **touch** !).
-  - jumpers.
-  - teensy **pin 13/LED**: PCBs version prior to rev.1**b** lack a suitable external pull-up, and the LED interferes with the switch; so, the onboard teensy SMD LED **needs** to be removed for right encoder switch to work properly. in most recent versions, the `10k` resistor right next to the teensy 3v3 pin takes care of that.
+  - jumpers (you need two).
+  - teensy **pin 13/LED**: PCBs version prior to rev.1**b** lack a suitable external pull-up to override the LED; so, the onboard teensy SMD LED **needs** to be removed for right encoder switch to work properly. in most recent versions, the `10k` resistor right next to the teensy 3v3 pin takes care of that.
 
 - (†) (to generate the negative offset, rather than use a LM4040-5, you _could_ **alternatively** install a -5V regulator (TO-92) where it says `79L05` (PCB top), **but not both**! (of course). **IF** using a 79L05 (SEVEN-**NINE**-OH-FIVE) regulator instead of LM4040-5, you also have to **leave off** the 1k resistor marked with a `*` (!)). 
 
