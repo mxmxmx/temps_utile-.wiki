@@ -4,12 +4,13 @@
 
 ###BOM:
 
-- [BOM](https://github.com/mxmxmx/temps_utile-/wiki/BOM_rev1b) (for rev1.b)
+- [BOM](https://github.com/mxmxmx/temps_utile-/wiki/BOM_rev1b) (for rev1.b, rev1)
 
 ###component overlay (bottom):
 
-- [silkscreen (rev 1b)](https://c1.staticflickr.com/9/8308/29333605105_58257e5199_o.png)  
-- [silkscreen (rev 1)](https://c1.staticflickr.com/9/8359/29278157182_c8d4f41d98_o.png) (with jumpers high-lighted (blue), red: ignore/don't populate)
+- jumpers high-lighted (in blue), red: ignore/don't populate:
+  - [silkscreen (rev 1b)](https://c1.staticflickr.com/9/8308/29333605105_8c8f4682f6_o.png)  
+  - [silkscreen (rev 1)](https://c1.staticflickr.com/9/8359/29278157182_c8d4f41d98_o.png) 
 
 ###notes:
 
