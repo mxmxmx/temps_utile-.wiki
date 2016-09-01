@@ -1,5 +1,7 @@
 #/* BOM for temps utile, rev1.b */
 
+- part numbers = mouser 
+
 ###SMD resistors (0805):
 
 | value | # | part | note |
