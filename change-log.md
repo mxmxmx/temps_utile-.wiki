@@ -18,9 +18,10 @@
 - colour: blue, labelled `rev 1b`
 - add 10k pull-up (pin 13)
 - added holes for jacks and standoff
+- ditch `LM4040-3V` (for AREF pin) 
 - supported by current firmware
 
-###rev 1.b (06/2015)
+###rev 1 (06/2015)
 
 - colour: blue, labelled `temps utile`
 - ditch adafruit OLED header
@@ -33,7 +34,7 @@
 - silkscreen corrections
 - supported by current firmware
 
-###rev 2.d (9/2014) 
+###rev 0 (9/2014) 
 
 - colour: yellow, labelled `temps utile`
 - supported by current firmware: **comment out** the switch in `TU_gpio.h`
