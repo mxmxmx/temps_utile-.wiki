@@ -31,7 +31,7 @@
 
 ### clock (digital) outputs: 
 
-   <img src="https://c1.staticflickr.com/9/8139/29268420072_b3222c3ae0_o.png width="50%">
+   <img src="https://c1.staticflickr.com/9/8139/29268420072_b3222c3ae0_o.png width="30%">
 
 - GPIO pins 2, 5, 6, 7, and 8 --> buffered/amplified: basic non-inverting op amp configuration, plus 1k output resistor; gain is ~ 3x. (NB: rev 0 boards (yellow) used pins 2, 9, 10, 28, 29, which was less than convenient, so i've changed it. keep this in mind when compiling the code. there's a switch, as noted [here](https://github.com/mxmxmx/temps_utile-/wiki/firmware#step-5-compile)).
 
