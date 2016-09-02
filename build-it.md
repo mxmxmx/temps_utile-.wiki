@@ -71,7 +71,7 @@
 
   ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
-- _and_, for PCBs prior to version rev.1b: **remove the onboard SMD LED**, otherwise the button that's attached to pin 13 won't work. (don't worry, your teensy will be ok, the LED is entirely superfluous). you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron. **if you have a pcb labelled `rev 1.b`, this is no longer required** (as noted).
+- and, for PCB versions **prior to version rev.1b**: remove the onboard SMD LED; otherwise the button that's attached to pin 13 won't work. (don't worry, your teensy will be ok, the LED is entirely superfluous). you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron. **if you have a pcb labelled `rev 1.b`, this is no longer required** (as noted).
 
 ### spacer:
 
