@@ -5,7 +5,7 @@
 ###BOM:
 
 - [BOM](https://github.com/mxmxmx/temps_utile-/wiki/BOM_rev1b) (for rev1.b, rev1)
-- note this doesn't include part # for the breakable, "machine" pin [headers](http://www.ebay.com/itm/Single-Row-40Pin-2-54mm-Round-Male-Pin-Header-gold-plated-machined-J8-/301747757572) and [sockets](http://www.ebay.com/itm/3Pcs-Single-Row-40Pin-2-54mm-Round-Female-Pin-Header-gold-plated-machined-H-/301723646399). re knobs: options include [sifam](https://www.thonk.co.uk/shop/intellijel-style-knobs/) (w/ "encoder caps"), [rogan 2s](https://www.thonk.co.uk/shop/make-noise-mutable-style-knobs/), and [cliff K85](https://www.google.com/search?q=CL17094) (+ suitable [cap](https://www.google.com/search?q=CL1709761)).
+- note this doesn't include part #s for the breakable, round/machine pin [headers](http://www.ebay.com/itm/Single-Row-40Pin-2-54mm-Round-Male-Pin-Header-gold-plated-machined-J8-/301747757572) and [sockets](http://www.ebay.com/itm/3Pcs-Single-Row-40Pin-2-54mm-Round-Female-Pin-Header-gold-plated-machined-H-/301723646399). re knobs: options include [sifam](https://www.thonk.co.uk/shop/intellijel-style-knobs/) (w/ "encoder caps"), [rogan 2s](https://www.thonk.co.uk/shop/make-noise-mutable-style-knobs/), and [cliff K85](https://www.google.com/search?q=CL17094) (+ suitable [cap](https://www.google.com/search?q=CL1709761)).
 
 ###component overlay (bottom):
 
