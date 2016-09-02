@@ -67,7 +67,7 @@
 
 ###finally. prepare the teensy: 
 
-- **you have to cut one trace**. this is the trace: 
+- **you have to cut one trace**, to separate USB and the external/eurorack PSU. this is the trace: 
 
   ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
