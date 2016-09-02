@@ -26,7 +26,7 @@
 - other than that, **no** particular precautions. **that said, make sure to look at the notes below re:**
   - OLED pins/aluminium panels (these shouldn't **touch** !).
   - jumpers (you need two).
-  - teensy **pin 13/LED**: must be removed when used with PCBs **prior** to version rev.1**b**; details below. 
+  - teensy **pin 13**: the **SMD LED** must be removed when used with PCBs **prior** (!) to version rev.1**b**; details below. 
 
 - (†) (to generate the negative offset, rather than use a LM4040-5, you _could_ **alternatively** install a -5V regulator (TO-92) where it says `79L05` (PCB top), **but not both**! (of course). **IF** using a 79L05 (SEVEN-**NINE**-OH-FIVE) regulator instead of LM4040-5, you also have to **leave off** the 1k resistor marked with a `*` (!)). 
 
