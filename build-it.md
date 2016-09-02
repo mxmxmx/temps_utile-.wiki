@@ -20,8 +20,8 @@
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except**:
 
-  - if you have a pre-**rev.1b** PCB, as per BOM **use 100k where it says 49k9** (around the MCP6004): see below.
-  - ignore the pads labelled `29`, `79L05`, and (if present) `LM4040-**3**`; none of this is required. the `LM4040-**5**` _is_ required. (†)
+  - ignore the pads labelled `29`, `79L05`, and (if present) `LM4040-3`; none of this is required. the `LM4040-5` _is_ required. (†)
+ - if you have a pre-**rev.1b** PCB, as per BOM **use 100k where it says 49k9** (around the MCP6004): see below.
 
 - other than that, **no** particular precautions. **that said, make sure to look at the notes below re:**
   - OLED pins/aluminium panels (these shouldn't **touch** !).
