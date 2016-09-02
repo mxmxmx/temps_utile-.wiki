@@ -72,6 +72,14 @@
 
 - you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron. **NB: if you have a pcb labelled `rev 1.b`, this is no longer required** (as noted).
 
+### spacer:
+
+- rev1/1b:  to improve the mechanical stability, it makes sense to use a spacer (10mm, 3M) in between panel and PCB: 
+
+ ![](https://c1.staticflickr.com/9/8245/29402485655_84a6fdc4e6_b.jpg)
+
+- (in the picture, i cheated, because i ran out of 10mm spacers; but you get the idea).
+
 - done:
 
   ![](https://c1.staticflickr.com/9/8477/29089030102_78b36e03a8_c.jpg)
