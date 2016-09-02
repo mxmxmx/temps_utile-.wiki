@@ -41,7 +41,7 @@
 
   ![](https://c2.staticflickr.com/8/7402/27853510605_0b9edeca70_k.jpg)
 
-- NB: in the above picture, a 79L05 was used (hence the unpopulated `1k*` and `lm4040` pads)
+- NB: in the above picture, a 79L05 was used (hence the unpopulated `1k*` and `lm4040` pads). as per BOM, use 1k + LM4040.
 
 ###jacks: 
 
