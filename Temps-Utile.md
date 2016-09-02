@@ -31,7 +31,3 @@
 
 ### build guide: [see here](https://github.com/mxmxmx/temps_utile-/wiki/build-it)
 
-
-![](https://c1.staticflickr.com/9/8119/29115877290_81e5fc2658_c.jpg)
-
-- with [black matte PCB panel](http://shop.oscillosaurus.com/product/tempsutile-black-matte-pcb-panel/)
