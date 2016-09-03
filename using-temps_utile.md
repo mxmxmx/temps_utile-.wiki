@@ -75,7 +75,7 @@
 | --- | --- | --- |
 | `sequence #` | `USER1` - `USER4` | **select** trigger pattern #1-4 |
 | `--> edit` | length: 4 - 16, on/off | **edit** trigger pattern |
-| `playmode` | ` - `, `SEQ+1`, `SEQ+2`, `SEQ+3` | chain trigger patterns |
+| `playmode` | ` - `, `SEQ+1`, `SEQ+2`, `SEQ+3` | chain trigger patterns, up to 64 steps|
 
 - click on `--> edit` (right encoder) to open the edit window. 
   - edit with **left** encoder: select slot, click to activate/de-activate slot.
