@@ -80,7 +80,7 @@
   - edit with **left** encoder: select slot, click to activate/de-activate slot.
   - rotate the pattern with **right** encoder.
   - pattern length is set by moving the cursor to the right-most slot (the one with a **dot**), then expand or contract the pattern by turning right encoder.
-  - by default, the editor 'opens' the **selected** sequence (ie `USER1`- `USER4`); the selected sequence is the one that's being played, but you can edit the other sequences 'offline', so to speak, by pushing the `up` and `down` buttons to cycle through the four patterns. a litte arrow will appear next to the sequencer id, e.g. `--> #2`, indicating that the sequence being edited is not the noe currently selected by the `sequence #` parameter.
+  - by default, the editor 'opens' the **selected** sequence (ie `USER1`- `USER4`); the selected sequence is the one that's being played, but you can edit the other sequences 'offline', so to speak, by pushing the `up` and `down` buttons to cycle through the four patterns. a litte arrow will appear next to the sequencer id, e.g. `--> #2`, indicating that the sequence being edited is not the not currently selected by the `sequence #` parameter.
 
 #### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
