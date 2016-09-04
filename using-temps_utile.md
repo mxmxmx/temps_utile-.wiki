@@ -32,9 +32,9 @@
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: pulse-width = pulse-width of external clock, 50% = 50% duty cycle|
-| `mult/div` | /8, /7, .... x7, x8 | select channel division/multiplication factor |
-| `clock source`| TR1, TR2, INT, none | select channel clock source |
-| `reset/mute`| RST1, RST2, none, =HI2, =LO2| reset: reset source for divider, sequencer, or euclidian generator; mute: mute outputs when `TR2` goes high (or low)|
+| `mult/div` | `/8`, `/7`, .... `x7`, `x8` | select channel division/multiplication factor |
+| `clock source`| `TR1`, `TR2`, `INT`, `none` | select channel clock source |
+| `reset/mute`| `RST1`, `RST2`, `none`, `=HI2`, `=LO2`| reset: reset source for divider, sequencer, or euclidian generator; mute: mute outputs when `TR2` goes high (or low)|
 
 - NB: these basic settings are available **across all modes** (when applicable).
 - NB: when multiplying (x2, x3, ...), the pulse-width gets halved, too; in those cases, the displayed number is no longer reflecting the actual pulse-width, but will be a fraction of that value. rather, say, 60ms is 30ms when multiplying 2x, 20ms when x3, etc.
@@ -82,7 +82,7 @@
   - rotate the pattern with **right** encoder.
   - pattern **length** is set by moving the cursor to the right-most slot (the one with a **dot**), then expand or contract the pattern by turning right encoder. by default, the pattern is **preserved** when contracting, then expanding again a pattern. in contrast, pushing the **left** encoder down **while** expanding the pattern will fill up the pattern will empty slots.
   - by default, the editor 'opens' the **selected** sequence (ie `USER1`- `USER4`); the selected sequence is the one that's being played, but you can edit the other sequences 'offline', so to speak, by pushing the `up` and `down` buttons to cycle through the four patterns. a litte arrow will appear next to the sequencer id, e.g. `--> #2`, indicating that the sequence being edited is not the one currently active/selected by the `sequence #` parameter. that's mainly useful when modulating the `sequence #` with CV or when chaining patterns.
-  - the `playmode` parameter allows to play the sequences in sequence; ie `SEQ+1` alternates between the selected pattern x and x+1; `SEQ+2` plays the patterns x, x+1, x+2, x, x+1, etc. the counter wraps around `USER4`. `TR2+1`,`TR2+2`, and `TR2+3` increment in the same way, whenever `TR2` goes high.
+  - the `playmode` parameter allows to play the sequences in sequence; ie `SEQ+1` alternates between the selected pattern x and x+1; `SEQ+2` plays the patterns x, x+1, x+2, x, x+1, etc. the counter wraps around `USER4`. `TR2+1`,`TR2+2`, and `TR2+3` increment in the same way, whenever `TR2` goes **high**.
  - when the editor is active, long-pressing the `up` button will **invert** the mask; long-pressing the `down` button will clear it.
 
 #### `DAC` : DAC output (12 bit, channel #4 only)
