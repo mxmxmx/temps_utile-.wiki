@@ -85,7 +85,7 @@
   - the `playmode` parameter allows to play the sequences in sequence; ie `SEQ+1` alternates between the selected pattern x and x+1; `SEQ+2` plays the patterns x, x+1, x+2, x, x+1, etc. the counter wraps around `USER4`. `TR2+1`,`TR2+2`, and `TR2+3` increment in the same way, whenever `TR2` goes **high**.
  - when the editor is active, long-pressing the `up` button will **invert** the mask; long-pressing the `down` button will clear it.
  - `reset/mute`: choose `RST2 `(or `RST1`) to reset the sequence to the first step, when `TR2` (or `TR1`) goes high. muting works just like in the other modes. 
-- in contrast, when assigning as CV input to `sequence #`, the counter doesn't get reset, so when the sequences changes, playing resumes from current step.
+ - in contrast, when assigning as CV input to `sequence #`, the counter doesn't get reset, so when the sequences changes, playing resumes from current step.
 
 #### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
