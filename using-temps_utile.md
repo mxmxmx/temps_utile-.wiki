@@ -16,7 +16,7 @@
 
 - **CV mapping:**
   - push the `down` button, that'll take you to the CV page; assign CV channel # by selecting the destination (right encoder), then click to edit / select the source (`CV1`-`CV4`)
-  - basically any parameter can be assigned to a CV input, except `reset/mute`. 
+  - basically any parameter can be assigned to a CV input, except `reset/mute` and a very few others. 
   - values with just 0/1 states (notably `clock source`) are toggled, if the CV input goes above 1.2V
   - assignments are cleared either by specifically selecting destination `-` (ie none), or by long-pressing the `down` button (when on the CV page) -> that'll clear **all** CV mappings in that particular channel)
 
