@@ -17,54 +17,54 @@
 - **CV mapping:**
   - push the `down` button, that'll take you to the CV page; assign CV channel # by selecting the destination (right encoder), then click to edit / select the source (`CV1`-`CV4`)
   - basically any parameter can be assigned to a CV input, except `reset/mute` and a very few others. 
-  - values with just 0/1 states (notably `clock source`) are toggled, if the CV input goes above 1.2V
-  - assignments are cleared either by specifically selecting destination `-` (ie none), or by long-pressing the `down` button (when on the CV page) -> that'll clear **all** CV mappings in that particular channel)
+  - values with just 0/1 states (notably `clock source`) are toggled, if the CV input goes above ~ 1.2V
+  - assignments are cleared either by **specifically** selecting destination `-` (ie none), or by long-pressing the `down` button (when on the CV page) -> that'll clear **all** CV mappings in that particular channel)
 
 - **clock sources:**
   - push the `up` button, that'll take you to the **screensaver** preview; now long-press the `up` button to slave **all** channels to the internal clock. a `BPM` setting will appear, which allows you to adjust the tempo of the internal timer. the default tempo is given in quarter notes, which can then be divided down or multiplied.
   - alternatively, you can assign individual channels to either `TR1`, `TR2`, or `INT` (the internal timer) by adjusting the channel parameter `clock source`.
   - long pressing the `down` button while the `BPM` page is active will **reset** all channels to `TR1`.
-  - `reset/mute`: when applicable, this assigns a **reset source** (basically: `MULT`, `EUCLID`, `SEQ`); it typically doesn't make sense, of course, to choose RST1 when the `clock source` is TR1, and v.v. Alternatively, choose `=LO2` or `=HI2` to **mute** a/the channel whenever `TR2` goes low, respectively high.
+  - `reset/mute`: when applicable, this assigns a **reset source** (basically: `MULT`, `EUCLID`, `SEQ`); it typically doesn't make sense, of course, to choose `RST1` when the `clock source` is `TR1`, and v.v. Alternatively, choose `=LO2` or `=HI2` to **mute** a/the channel whenever `TR2` goes low, respectively high.
 
 ### brief run down of the modes/settings:
 
 #### `MULT` : multiplication / division
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `pulse-width` | echo, 1ms, 2ms, ..., 254ms, 50% | echo: pulse-width = pulse-width of external clock, 50% = 50% duty cycle|
+| `pulse-width` | `echo`, `1ms`, `2ms`, ..., `254ms`, `50%` | `echo`: pulse-width = pulse-width of external clock, `50%` = 50% duty cycle|
 | `mult/div` | `/8`, `/7`, .... `x7`, `x8` | select channel division/multiplication factor |
 | `clock source`| `TR1`, `TR2`, `INT`, `none` | select channel clock source |
 | `reset/mute`| `RST1`, `RST2`, `none`, `=HI2`, `=LO2`| reset: reset source for divider, sequencer, or euclidian generator; mute: mute outputs when `TR2` goes high (or low)|
 
 - NB: these basic settings are available **across all modes** (when applicable).
-- NB: when multiplying (x2, x3, ...), the pulse-width gets halved, too; in those cases, the displayed number is no longer reflecting the actual pulse-width, but will be a fraction of that value. rather, say, 60ms is 30ms when multiplying 2x, 20ms when x3, etc.
+- NB: when multiplying (`x2`, `x3`, ...), the pulse-width gets halved, too; in those cases, the displayed number is no longer reflecting the actual pulse-width, but will be a fraction of that value. rather, say, 60ms is 30ms when multiplying `2x`, 20ms when `x3`, etc.
 
 #### `LFSR` : linear feedback shift register
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `LFSR length` | 4-31 | sets length of shift register|
-| `LFSR p(x)` | 0 ... 128 ... 255 | probability of the least significant bit flipping (0 = 0%, 128 = 50%, 255 = 0%) |
-| `LFSR tap1`| 0 - LFSR length | tap #1 in LFSR (which bit to XOR with LSB when updating the shift-register)|
-| `LFSR tap2`| 0 - LFSR length | tap #2 in LFSR (ditto) |
+| `LFSR length` | `4`-`31` | sets length of shift register|
+| `LFSR p(x)` | `0` ... `128` ... `255` | probability of the least significant bit flipping (0 = 0%, 128 = 50%, 255 = 0%) |
+| `LFSR tap1`| `0` - `LFSR length` | tap #1 in LFSR (which bit to XOR with LSB when updating the shift-register)|
+| `LFSR tap2`| `0` - `LFSR length` | tap #2 in LFSR (ditto) |
 
 #### `RANDOM` : random output w/ adjustable threshold 
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `rand > n` | 0 - 31 | output goes high if random number > n, larger values of n --> less frequent triggers |
+| `rand > n` | `0` - `31` | output goes high if random number > n, larger values of n --> less frequent triggers |
 
 #### `EUCLID` : euclidian trigger generator
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `euclid: N` | 3 - 31 | # slots in pattern |
-| `euclid: K` | 1 - N | fills |
-| `euclid: OFFSET` | 0 - N | offset |
+| `euclid: N` | `3` - `31` | # slots in pattern |
+| `euclid: K` | `1` - `N` | fills |
+| `euclid: OFFSET` | `0` - `N` | offset |
 
 #### `LOGIC` : logic operations
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `logic type` | `AND`, `OR`, `XOR`, `NAND`, `XNOR`, `NOR` | logic operation to perform |
-| `op1` | 1 - 6 | channel used as operand #1 |
-| `op2` | 1 - 6 | channel used as operand #2 |
+| `op1` | `ch#1` - `ch#6` | channel used as operand #1 |
+| `op2` | `ch#1` - `ch#6` | channel used as operand #2 |
 | `track -->` | `P_W`, `state` | what to work with: pulse-width, or on/off states |
 
 - NB: since the channels are processed **sequentially**, rather than in some quantum-entangled fashion, the result of the logic operation may not reflect the current output-state of the operand channels; it may lag behind by one clock or be lost in time in some way or another (notably, when logic operations are performed on channels performing logic operations).
@@ -84,6 +84,8 @@
   - by default, the editor 'opens' the **selected** sequence (ie `USER1`- `USER4`); the selected sequence is the one that's being played, but you can edit the other sequences 'offline', so to speak, by pushing the `up` and `down` buttons to cycle through the four patterns. a litte arrow will appear next to the sequencer id, e.g. `--> #2`, indicating that the sequence being edited is not the one currently active/selected by the `sequence #` parameter. that's mainly useful when modulating the `sequence #` with CV or when chaining patterns.
   - the `playmode` parameter allows to play the sequences in sequence; ie `SEQ+1` alternates between the selected pattern x and x+1; `SEQ+2` plays the patterns x, x+1, x+2, x, x+1, etc. the counter wraps around `USER4`. `TR2+1`,`TR2+2`, and `TR2+3` increment in the same way, whenever `TR2` goes **high**.
  - when the editor is active, long-pressing the `up` button will **invert** the mask; long-pressing the `down` button will clear it.
+ - `reset/mute`: choose `RST2 `(or `RST1`) to reset the sequence to the first step, when `TR2` (or `TR1`) goes high. muting works just like in the other modes. 
+- in contrast, when assigning as CV input to `sequence #`, the counter doesn't get reset, so when the sequences changes, playing resumes from current step.
 
 #### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
