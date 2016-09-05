@@ -45,4 +45,6 @@
     - the display should **track** the incoming clock and you should see the incoming clock passed on to each of the six clock outputs.
     - the 5 digital outputs should be outputting **~10V** pulses, output #4 (= DAC channel) should be outputting **~6V** pulses. 
     - if you can't see the module responding at all, chances are something is wrong with the clock input. check your soldering around the NPN transistors. if individual outputs fail, check your soldering around the two TL074s.
+
+- if something's not right with your CV inputs, there's a 'debug' menu which can help to diagnose certain issues: long-press the right encoder to go to the 'app' selection menu, then press the left encoder; page 3 of the debug menu (reached by pushing the left encoder twice) will display the raw values returned from the ADC.
  
