@@ -97,6 +97,6 @@
   - `BIN`: 5-bit sequencer, where the channel on/off states determine the output: 
     - clock channel #1 = MSB, clock channel #6 = LSB (channel #4, being the DAC, isn't counted, hence 5-bit)
     - the sequencer can either **track** pulse-width or on/off state. (for details see `LOGIC` above)
-  - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states)
+  - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states (= `depth`) according to some weight factor (= `weight`))
   - `T_M`: emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output.
   - `LSTC`: logistic map provides chaotic rather than random output.
