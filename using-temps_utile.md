@@ -83,9 +83,9 @@
   - pattern **length** is set by moving the cursor to the right-most slot (the one with a **dot**), then expand or contract the pattern by turning right encoder. by default, the pattern is **preserved** when contracting, then expanding again a pattern. in contrast, pushing the **left** encoder down **while** expanding the pattern will fill up the pattern will empty slots.
   - by default, the editor 'opens' the **selected** sequence (ie `USER1`- `USER4`); the selected sequence is the one that's being played, but you can edit the other sequences 'offline', so to speak, by pushing the `up` and `down` buttons to cycle through the four patterns. a litte arrow will appear next to the sequencer id, e.g. `--> #2`, indicating that the sequence being edited is not the one currently active/selected by the `sequence #` parameter. that's mainly useful when modulating the `sequence #` with CV or when chaining patterns.
   - the `playmode` parameter allows to play the sequences in sequence; ie `SEQ+1` alternates between the selected pattern x and x+1; `SEQ+2` plays the patterns x, x+1, x+2, x, x+1, etc. the counter wraps around `USER4`. `TR2+1`,`TR2+2`, and `TR2+3` increment in the same way, whenever `TR2` goes **high**.
- - when the editor is active, long-pressing the `up` button will **invert** the mask; long-pressing the `down` button will clear it.
- - `reset/mute`: choose `RST2 `(or `RST1`) to reset the sequence to the first step, when `TR2` (or `TR1`) goes high. muting works just like in the other modes. 
- - in contrast, when assigning a CV input to `sequence #`, the counter doesn't get reset, so when the sequences changes, playing resumes from current step.
+ - when the editor is active, long-pressing the `up` button will **invert** the selected pattern; long-pressing the `down` button will **clear** it.
+ - `reset/mute`: choose `RST2 `(or `RST1`) to reset the sequence to the first step, when `TR2` (or `TR1`) goes high. muting works much like in the other modes; in this case, it pauses the sequence at whichever step it's at, from where it will resume when `TR2` (or `TR1`) goes low again.
+ - in contrast, when assigning a CV input to `sequence #`, the step-counter isn't reset. modulation of `sequence #` literally just swaps the sequence, and continues from the currently active step (unless, of course, the sequence replacing the previous one is shorter than the active step count).
 
 #### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
