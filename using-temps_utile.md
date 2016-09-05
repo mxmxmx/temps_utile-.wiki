@@ -85,17 +85,17 @@
   - the `playmode` parameter allows to play the sequences in sequence; ie `SEQ+1` alternates between the selected pattern x and x+1; `SEQ+2` plays the patterns x, x+1, x+2, x, x+1, etc. the counter wraps around `USER4`. `TR2+1`,`TR2+2`, and `TR2+3` increment in the same way, whenever `TR2` goes **high**.
  - when the editor is active, long-pressing the `up` button will **invert** the mask; long-pressing the `down` button will clear it.
  - `reset/mute`: choose `RST2 `(or `RST1`) to reset the sequence to the first step, when `TR2` (or `TR1`) goes high. muting works just like in the other modes. 
- - in contrast, when assigning as CV input to `sequence #`, the counter doesn't get reset, so when the sequences changes, playing resumes from current step.
+ - in contrast, when assigning a CV input to `sequence #`, the counter doesn't get reset, so when the sequences changes, playing resumes from current step.
 
 #### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `DAC: mode` | `BIN`, `RAND`, `T_M`, `LSTC` | binary, random, 'turing machine', logistic map |
-| `DAC: range` | 1 - 255 | output range (centred at 0V) |
+| `DAC: range` | `1` - `255` | DAC output range (centred at 0V) |
 
 - the four modes come with a set of additional, mode-specific parameters:
   - `BIN`: 5-bit sequencer, where the channel on/off states determine the output: 
-    - clock channel #1 = MSB, clock channel #6 = LSB (channel #4, being the DAC, isn't counted)
+    - clock channel #1 = MSB, clock channel #6 = LSB (channel #4, being the DAC, isn't counted, hence 5-bit)
     - the sequencer can either **track** pulse-width or on/off state. (for details see `LOGIC` above)
   - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states)
   - `T_M`: emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output.
