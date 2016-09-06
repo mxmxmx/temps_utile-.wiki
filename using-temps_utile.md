@@ -26,7 +26,7 @@
   - long pressing the `down` button while the `BPM` page is active will **reset** all channels to `TR1`.
   - `reset/mute`: when applicable, this assigns a **reset source** (basically: `MULT`, `EUCLID`, `SEQ`); it typically doesn't make sense, of course, to choose `RST1` when the `clock source` is `TR1`, and v.v. Alternatively, choose `=LO2` or `=HI2` to **mute** a/the channel whenever `TR2` goes low, respectively high.
 
-### brief run down of the modes/settings:
+# brief run down of the modes/settings:
 
 #### `MULT` : multiplication / division
 |available parameters | range/values | note |
