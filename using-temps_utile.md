@@ -65,7 +65,7 @@
 | `logic type` | `AND`, `OR`, `XOR`, `NAND`, `XNOR`, `NOR` | logic operation to perform |
 | `op1` | `ch#1` - `ch#6` | channel used as operand #1 |
 | `op2` | `ch#1` - `ch#6` | channel used as operand #2 |
-| `track -->` | `P_W`, `state` | what to work with: pulse-width, or on/off states |
+| `track -->` | `P_W`, `state` | what to operate on: pulse-width, or on/off states |
 
 - NB: since the channels are processed **sequentially**, rather than in some quantum-entangled fashion, the result of the logic operation may not reflect the current output-state of the operand channels; it may lag behind by one clock or be lost in time in some way or another (notably, when logic operations are performed on channels performing logic operations).
 - 'tracking' `P_W` differs from tracking on/off `state` (beats) in the way the operands enter the equation, which tends to result in different output patterns. Thus, a pulse with, say, 10% duty cycle will be treated (as far as the logic operation is concerned) as "true" only 10% of the duty cycle, and as "false" 90% of the duty cycle (in terms of `P_W`); in terms of `state`, it'll count as "true" for the entire duty-cycle. A skipped beat will simply be "false", either way, of course. 
@@ -96,7 +96,7 @@
 - the four modes come with a set of additional, mode-specific parameters:
   - `BIN`: 5-bit sequencer, where the channel on/off states determine the output: 
     - clock channel #1 = MSB, clock channel #6 = LSB (channel #4, being the DAC, isn't counted, hence 5-bit)
-    - the sequencer can either **track** pulse-width or on/off state. (for details see `LOGIC` above)
+    - the sequencer can either **track** `P_W` (pulsewidth) or on/off `state`. (for details see `LOGIC` above)
   - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states (= `depth`) according to some weight factor (= `weight`))
   - `T_M`: emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output. the parameters (`LFSR length`, `LFSR p(x)`) work as above (see `LFSR`mode). 
-  - `LSTC`: logistic map provides chaotic rather than random output.
+  - `LSTC`: logistic map provides chaotic rather than random output, with one parameter: `LGST(R)`, the r coefficient of the equation.
