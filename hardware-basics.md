@@ -1,14 +1,21 @@
 #hardware basics
 
-- the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) module (ie plus clock outputs, **minus** the quad 16-bit DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's quite useful  ... not so much for live action perhaps, but for dialling in complex clock sequences. 
+- the board is entirely based on the ['ornament+crime'](https://github.com/mxmxmx/O_C) module (ie plus clock outputs, **minus** the quad 16-bit DAC); it is also somewhat inspired by the 'trigger happy' module. it's probably (certainly) not how i'd design a clock module from ground up; that said, it's not bad at all ... not so much for live action perhaps, but for dialling in complex clock sequences. either way, the board features ... 
 
-- either way, the board features: 
-  - 5 **digital outputs** (10V)
-  - plus one **analog output** (12 bit DAC) with an active output filter (~ +/- 6V). 
-  - in addition, there's four bipolar **CV inputs** (12 bit, +/- 5V) as well as 
-  - two **digital inputs**.
-  - a 128x64 1.3" OLED display (SH1106), driven via SPI/DMA 
- 
+##in brief:
+
+- [Teensy 3.1 / 3.2 dev board](https://www.pjrc.com/teensy/) (Freescale MK20DX256 / 32-bit ARM Cortex M4).
+- 5x **digital outputs** (10V), plus
+- 1x **analog output** (12-bit DAC), with an active output filter (~ +/- 6V).
+- 4x CV inputs, +/- 5V, 12 bit, 100k input impedance.
+- 2x trigger/gate inputs, threshold ~ 2.5v, 100k input impedance.
+- two rotary encoders, with built-in push switches.
+- two push buttons.
+- 128 x 64 pixel 1.3" OLED display (with an SPI interface and SH1106 driver chip).
+- trigger-to-output latency < 100 microseconds
+- 16.67kHz internal timer (CPU overclocked to 120MHz), which is also the DAC update rate. the ADC is also read at 16.67kHz but in several of the o_C "apps", 16 values are averaged to remove noise, meaning that the effective sample rate for CV inputs is about 1 kHz. Digital (gate/trigger) inputs are read at 16.7 KHz - this ensures very low latency.
+- +/-12V power only, ca. 85mA power draw on +12V bus, much less on -12V bus)
+
 #more verbose:
 
 - disclaimer: **i drew the circuit by hand** (which is to say, in pcb-view), **so i don't have a proper schematic.** sorry. but it's all generic digital module stuff (and essentially similar to [O+C](https://github.com/mxmxmx/O_C/wiki/hardware-basics), so you may want to have a look there); here's the basics, anyway:
