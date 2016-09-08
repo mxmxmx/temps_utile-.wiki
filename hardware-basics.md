@@ -16,7 +16,7 @@
 - 16.67kHz internal timer (CPU overclocked to 120MHz), which is also the DAC update rate. the ADC is also read at 16.67kHz but in several of the o_C "apps", 16 values are averaged to remove noise, meaning that the effective sample rate for CV inputs is about 1 kHz. Digital (gate/trigger) inputs are read at 16.7 KHz - this ensures very low latency.
 - +/-12V power only, ca. 85mA power draw on +12V bus, much less on -12V bus)
 
-#more verbose:
+##more verbose:
 
 - disclaimer: **i drew the circuit by hand** (which is to say, in pcb-view), **so i don't have a proper schematic.** sorry. but it's all generic digital module stuff (and essentially similar to [O+C](https://github.com/mxmxmx/O_C/wiki/hardware-basics), so you may want to have a look there); here's the basics, anyway:
 
