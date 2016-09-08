@@ -19,7 +19,7 @@
 
 - inverting op-amp (MCP6004) with negative offset (via LM4040-5), 100R series resistor --> teensy pins A3, A4, A5, A6. the offset is set to half the ADC range (3v3) (ie `-(-5V * 33k/100k) = 1.65V`), so the inputs will be **bipolar**, with a 10V range (+/- 5V) (see [calibration](https://github.com/mxmxmx/temps_utile-/wiki/testing---calibration)). 
 - the MCP6004 is powered from the teensy 3v3 supply (via the 10uH inductor); the jack (switch) is normalled to 0V.
-- note: there's one **jumper** (to connect AREF), that's the 3-pin connector near where is says `LM4040-5`
+- note: there's one **jumper** `J` (to connect AREF), that's the 3-pin connector near where is says `LM4040-5`
 
 
 ###- digital inputs: 
