@@ -41,7 +41,7 @@
 - restart the arduino IDE.
 
 ### step 4): clone or download the firmware source code repository to your computer
-- clone from https://github.com/mxmxmx/temps_utile-/tree/devdev_SEQ_RESET [will eventually be master]
+- clone from https://github.com/mxmxmx/temps_utile-/tree/devdev_DIV [will eventually be master]
   
 ### step 5): compile
 
