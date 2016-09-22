@@ -36,7 +36,7 @@
 
   ![](https://c1.staticflickr.com/9/8024/28780789953_da5ab1b639_b.jpg)
 
-- pin header labelled `clk/DAC`: connect the two pins where it says `DAC`, ie the middle and top-most hole (cf picture above) (unless you have a teensy **3.0**, in which case there is no DAC: the **jumper** serves the purpose of switching output #4 between the DAC and a digital output pin (29)). 
+- pin header labelled `clk/DAC`: connect the two pins where it says `DAC`, ie the middle and top-most hole (cf picture above).
 
 - the second jumper (simply use wire) goes between the square pin and the middle pin:
 
