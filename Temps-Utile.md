@@ -2,14 +2,14 @@
 
 ![](https://c1.staticflickr.com/1/628/20400765240_149a3ea220_b.jpg)
 
-... a fairly simple breakout board for teensy 3.2, focused on **clock sequencing** 
+... a fairly simple breakout board for teensy 3.1/3.2, focused on **clock sequencing** 
 
 (the name may suggest as much ... it was stolen from M. **[Louis Lapicque](https://en.wikipedia.org/wiki/Louis_Lapicque)** (see: idem, 1907: Sur l'excitation par décharge de condensateurs; détermination directe de la durée et de la quantité utiles. _Comptes Rendus Soc. Biol._ (Paris) 62, 701-704).
 
 
 ### hardware basics, in brief:
 
-- **teensy 3.2** @ 120MHz, w/ 128x64 OLED
+- **teensy 3.1/3.2** @ 120MHz, w/ 128x64 OLED
 - **2 clock inputs** (100k input impedance; threshold ~ 2.5V)
 - **4 CV inputs** (100k input impedance, -/+ 5V, assignable to (almost) any parameter)
 - **6 clock outputs** (5 digital, **1 DAC** (12 bit): 10V (GPIO), -/+ 6V (DAC))
