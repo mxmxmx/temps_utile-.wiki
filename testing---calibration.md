@@ -26,7 +26,7 @@
 
 ### 3. DAC/channel 4
 
-- connect your multimeter to the channel 4 output (typically using alligator clip connectors on a patch cable inserted in the channel A jack, or some other equivalent arrangement), and twist the right encoder until you see ~ 0.0 volts on the DAC output. 
+- connect your multimeter to the channel 4 output (typically using alligator clip connectors on a patch cable inserted in the channel **D** (4) jack, or some other equivalent arrangement), and twist the right encoder until you see ~ 0.0 volts on the DAC output. 
 
 ### 4. calibrate CV inputs:
 
