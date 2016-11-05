@@ -43,8 +43,8 @@
 - restart the arduino IDE.
 
 ### step 4): clone or download the firmware source code repository to your computer
-- clone from https://github.com/mxmxmx/temps_utile-/tree/fix_6_11 [will eventually be master]
-  
+- clone from https://github.com/mxmxmx/temps_utile-
+
 ### step 5): compile
 
 - once the libraries and the source code are in place, you should be able to **compile** the temps_utile firmware: 
