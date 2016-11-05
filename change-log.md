@@ -7,11 +7,11 @@
 
 #PCB versions:
 
-###rev 1.b (06/2016)
+###rev 1.c (06/2016)
 
 - labelled `rev 1c`
 - enlarged encoder holes
-- ditch 78L05
+- ditch 78L05 pad (as it was unused, anyways)
 - supported by current firmware
 
 ###rev 1.b (06/2016)
