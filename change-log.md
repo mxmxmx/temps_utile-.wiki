@@ -7,7 +7,7 @@
 
 #PCB versions:
 
-###rev 1.c (06/2016)
+###rev 1.c (10/2016)
 
 - labelled `rev 1c`
 - enlarged encoder holes
