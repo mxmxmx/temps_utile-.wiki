@@ -11,6 +11,7 @@
 
 - jumpers high-lighted (in blue), **red**: ignore/don't populate:
 
+  - [silkscreen (rev 1c)](https://c2.staticflickr.com/6/5496/30800012525_cc549c4281_o.png)
   - [silkscreen (rev 1b)](https://c1.staticflickr.com/9/8308/29333605105_8c8f4682f6_o.png) (pictured above) 
   - [silkscreen (rev 1)](https://c1.staticflickr.com/9/8359/29278157182_c8d4f41d98_o.png) 
 
