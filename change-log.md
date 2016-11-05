@@ -9,6 +9,13 @@
 
 ###rev 1.b (06/2016)
 
+- labelled `rev 1c`
+- enlarged encoder holes
+- ditch 78L05
+- supported by current firmware
+
+###rev 1.b (06/2016)
+
 - colour: blue, labelled `rev 1b`
 - silkscreen correction (100k, jumpers)
 - supported by current firmware
