@@ -21,15 +21,13 @@
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except**:
 
-  - ignore the pads labelled `29`, `79L05`, and (if present) `LM4040-3`; none of this is required. the `LM4040-5` _is_ required. (†)
+  - ignore the pads labelled `29`, `79L05`, and (if present) `LM4040-3`; none of this is required. the `LM4040-5` _is_ required. 
  - if you have a pre-**rev.1b** PCB, as per BOM **use 100k where it says 49k9** (around the MCP6004): see below.
 
 - other than that, **no** particular precautions. **that said, make sure to look at the notes below re:**
   - OLED pins/aluminium panels (these shouldn't **touch** !).
-  - jumpers (you need two).
+  - jumper(s).
   - teensy **pin 13**: the **SMD LED** must be removed when used with PCBs **prior** (!) to version rev.1**b**; details below. 
-
-- (†) (to generate the negative offset, rather than use a LM4040-5, you _could_ **alternatively** install a -5V regulator (TO-92) where it says `79L05` (PCB top), **but not both**! (of course). **IF** using a 79L05 (SEVEN-**NINE**-OH-FIVE) regulator instead of LM4040-5, you also have to **leave off** the 1k resistor marked with a `*` (!)). 
 
 ###populate:
 
@@ -39,11 +37,10 @@
 
 - pin header labelled `clk/DAC`: connect the two pins where it says `DAC`, ie the middle and top-most hole (cf picture above).
 
-- the second jumper (simply use wire) goes between the square pin and the middle pin:
+- the second jumper (simply use wire) goes between the square pin and the middle pin (NB: entirely removed in rev 1c):
 
   ![](https://c2.staticflickr.com/8/7402/27853510605_0b9edeca70_k.jpg)
 
-- and as mentioned above, use 100k where it says `49k9`. (if it says -- silkscreen fixed in rev.1b)
 - NB: in the above picture, a 79L05 was used (hence the unpopulated `1k*` and `lm4040` pads). as per BOM, use 1k + LM4040.
 
 ###jacks: 
