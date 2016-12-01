@@ -51,11 +51,11 @@
 
 ###encoders: 
 
-- NB: pre-**rev1.c** PCBS: if using the Bourns ones, the lugs won't fit the holes. you have to solder them onto the top side of the board, so that they line up with the jacks:
+- NB: pre-**rev1.c** PCBs: if using the Bourns ones, the lugs won't fit the holes. you have to solder them onto the top side of the board, so that they line up with the jacks (or snip off the lugs):
 
   ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
-- rev1.c has wider holes:
+- rev1.c has wider holes, so the encoders fit ok:
 
  ![](https://c2.staticflickr.com/6/5776/30822238106_bb68443097_b.jpg)
 
