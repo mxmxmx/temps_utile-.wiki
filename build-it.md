@@ -27,7 +27,6 @@
 - other than that, **no** particular precautions. **that said, make sure to look at the notes below re:**
   - OLED pins/aluminium panels (these shouldn't **touch** !).
   - jumper(s).
-  - teensy **pin 13**: the **SMD LED** must be removed when used with PCBs **prior** (!) to version rev.1**b**; details below. 
 
 ###populate:
 
