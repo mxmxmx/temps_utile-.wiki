@@ -30,7 +30,7 @@
 
 ###populate:
 
-- this is how it should look with the all the parts installed. note the socket for the teensy with extra hole for the DAC pin (1x14 + 1x14 + 1 **extra pin**):
+- this is how things should look with the all the parts installed. note the socket for the teensy with **extra hole** for the DAC pin (1x14 + 1x14 + 1 **extra pin**):
 
   ![](https://c1.staticflickr.com/9/8024/28780789953_da5ab1b639_b.jpg)
 
