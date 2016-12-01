@@ -21,7 +21,7 @@
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except**:
 
-  - ignore the pads labelled `29`, `79L05`, and (if present) `LM4040-3`; none of this is required. the `LM4040-5` _is_ required. 
+  - ignore the pads labelled `29`, and (if present) `79L05` and `LM4040-3`; none of this is required. the `LM4040-5` _is_ required. 
  - if you have a pre-**rev.1b** PCB, as per BOM **use 100k where it says 49k9** (around the MCP6004): see below.
 
 - other than that, **no** particular precautions. **that said, make sure to look at the notes below re:**
@@ -51,11 +51,11 @@
 
 ###encoders: 
 
-- NB: pre-**rev1.c** PCBs: if using the Bourns ones, the lugs won't fit the holes. you have to solder them onto the top side of the board, so that they line up with the jacks (or snip off the lugs):
+- NB: PCB versions **prior to version rev.1c**: if using the Bourns ones, the lugs won't fit the holes. you have to solder them onto the top side of the board, so that they line up with the jacks (or snip off the lugs):
 
   ![](https://farm8.staticflickr.com/7481/15840079890_d7bf79a39f_b.jpg)
 
-- rev1.c has wider holes, so the encoders fit ok:
+- rev1.c has wider holes, so the encoders will fit just fine:
 
  ![](https://c2.staticflickr.com/6/5776/30822238106_bb68443097_b.jpg)
 
@@ -74,11 +74,11 @@
 
   ![](http://www.teensypi.com/wp-content/gallery/teensy3-0/teensy3_0cut.png)
 
--  PCB versions **prior to version rev.1b**: these lack a suitable external pull-up to override the LED, so the onboard teensy SMD LED **needs** to be removed for right encoder switch to work properly. in most recent versions, the `10k` resistor right next to the teensy 3v3 pin takes care of that. for older versions: don't worry, your teensy will be ok, the LED is entirely superfluous. you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron. **if you have a pcb labelled `rev 1.b`, this is no longer required** (as noted).
+-  PCB versions **prior to version rev.1b**: these lack a suitable external pull-up to override the LED, so the onboard teensy SMD LED **needs** to be removed for right encoder switch to work properly. in most recent versions, the `10k` resistor right next to the teensy 3v3 pin takes care of that. for older versions: don't worry, your teensy will be ok, the LED is entirely superfluous. you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron. **if you have a pcb labelled `rev 1.b` or `rev 1.c`, this is no longer required** (as noted).
 
 ### spacer:
 
-- rev1/1b:  to improve the mechanical stability, it makes sense to use a spacer (10mm, 3M) in between panel and PCB: 
+- to improve the mechanical stability, it makes sense to use a spacer (10mm, 3M) in between panel and PCB: 
 
  ![](https://c1.staticflickr.com/9/8245/29402485655_84a6fdc4e6_b.jpg)
 
