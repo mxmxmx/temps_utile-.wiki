@@ -36,11 +36,7 @@
 
 - pin header labelled `clk/DAC`: connect the two pins where it says `DAC`, ie the middle and top-most hole (cf picture above).
 
-- the second jumper (simply use wire) goes between the square pin and the middle pin (NB: entirely removed in rev 1c):
-
-  ![](https://c2.staticflickr.com/8/7402/27853510605_0b9edeca70_k.jpg)
-
-- NB: in the above picture, a 79L05 was used (hence the unpopulated `1k*` and `lm4040` pads). as per BOM, use 1k + LM4040.
+- the second jumper (simply use wire) goes between the **square** pin and the middle pin (NB: jumper entirely removed in rev 1c).
 
 ###jacks: 
 
