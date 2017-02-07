@@ -49,7 +49,7 @@
 
 - NB: previous PCB revisions had holes that were too small for the lugs; in case you have such a PCB, just snip off the lugs: 
 
-![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
+ ![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
 
 - **rev1.c** has wider holes, so the encoders will fit just fine:
 
