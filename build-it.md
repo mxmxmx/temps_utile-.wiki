@@ -61,7 +61,11 @@
 
 - use a **low profile socket**. you'll have to trim the pins somewhat (or replace the header) so as to make things fit / line up with the other components (ie jacks, encoders):
 
-  ![](https://c2.staticflickr.com/2/1656/26451997170_da7bf6df1c_c.jpg)
+ ![](https://c1.staticflickr.com/1/572/32512469312_22f4a74eb5_h.jpg)
+
+- if your OLED refuses to sit properly, a suitably sized spacer (~ 6mm) will help:
+
+![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
 
 - if using an aluminium panel, **make sure the OLED pins don't touch the panel!** (ie cut them flush with the pcb)!
 
