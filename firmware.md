@@ -6,7 +6,7 @@
 
 ### step 1): get the arduino IDE + teensy add-on
 
-- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions. (at the time of writing, that's arduino 1.6.11 and teensyduino 1.**30**, respectively). 
+- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions. (at the time of writing, that's arduino 1.8.1 and teensyduino 1.**35**, respectively). 
 
 - with an eye to **step #2** below, when prompted during teensyduino installation procedure, choose to install the optional teensy **library** called **ADC**.
 
@@ -20,32 +20,10 @@
 
 - or clone the repo (with git) and put the folder in your libraries folder.
 
-### step 3): overclock
-
-- NB: as of teensyduino 1.30, the option `120 MHz optimized (overclock)` is enabled by default; so the edits to boards.txt described below are no longer necessary.
-
-- now, prepare to **overclock**. (overclocking is required to increase the SPI clock to 30MHz / make the firmware run properly). 
-
-- to do so, find the file called **boards.txt**. on OSX, it lives in your Arduino.app folder: 
-
-   `/Applications/Arduino.app/Contents/Java/hardware/teensy/avr/boards.txt `
-
-  - (the path will be slightly different on linux or windows systems, of course).
-
-  - now, **uncomment the line** that says: 
-
-    `teensy31.menu.speed.120opt=120 MHz optimized (overclock)` 
-
-  - (while you're at it, you may also want to change the optimization level: **-o2**)
-
-    `teensy31.menu.speed.120opt.build.flags.optimize=-O2`
-
-- restart the arduino IDE.
-
-### step 4): clone or download the firmware source code repository to your computer
+### step 3): clone or download the firmware source code repository to your computer
 - clone from https://github.com/mxmxmx/temps_utile-
 
-### step 5): compile
+### step 4): compile
 
 - once the libraries and the source code are in place, you should be able to **compile** the temps_utile firmware: 
   - open the file called **t_u_REV.ino**. 
@@ -54,6 +32,7 @@
 
       - 1) select `Teensy 3.2/3.1` in `Tools > Board`. and 
       - 2) select `120MHz optimzed (overclock)` in `Tools > CPU Speed`.
+      - 3) select `Faster`(= o2) in `Tools > Optimize`.  
 
 - compile and download to your board (if you've cut the usb trace (which you should, just to be on the safe side), the module needs to be powered from your eurorack PSU): the display should come to life now.
 
