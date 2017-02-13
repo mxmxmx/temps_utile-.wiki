@@ -21,7 +21,7 @@
 - or clone the repo (with git) and put the folder in your libraries folder.
 
 ### step 3): clone or download the firmware source code repository to your computer
-- clone from https://github.com/mxmxmx/temps_utile-
+- clone from https://github.com/mxmxmx/temps_utile- or download [.zip](https://github.com/mxmxmx/temps_utile-/archive/master.zip)
 
 ### step 4): compile
 
