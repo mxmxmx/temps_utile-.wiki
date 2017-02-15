@@ -74,7 +74,7 @@
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `sequence #` | `USER1` - `USER4` | **select** trigger pattern #1-4 |
-| `--> edit` | length: 4 - 16, on/off | **edit** trigger pattern |
+| `--> edit` | length: `2` - `16`, on/off | **edit** trigger pattern |
 | `playmode` | ` - `, `SEQ+1`, `SEQ+2`, `SEQ+3`, `TR2+1`, `TR2+2`, `TR2+3` | concatenate patterns, up to 64 steps|
 
 - click on `--> edit` (right encoder) to open the edit window. 
