@@ -22,18 +22,19 @@
 - The first screen asks whether to use **default values** or not. If this is the **first time** you calibrate the module, or if you wish to re-calibrate from scratch, leave the selection at `Yes` and click (press) the right encoder to proceed. Otherwise, if you just want to adjust or fine-tune your **existing calibration settings**, twist the right encoder anti-clockwise so that `No` appears and then click the right encoder.
 
 ### 2. correct display offset?
+
 - The next screen allows you to adjust the **display position**: some OLED screens are offset by two pixels, some are not (SH1106 vs SSD1306, typically). You should see a **complete rectangle** around the perimeter of the screen. If not, twist the right encoder until you do, then click the right encoder to proceed.
 
 ### 3. DAC/channel 4
 
-- there's **five** calibration points which have to be adjusted: -4V, -2V, 0V, +2V, +4V:
+- next up is the DAC, there's **five** calibration points that have to be adjusted: `-4V`, `-2V`, `0V`, `+2V`, `+4V`:
    
-   - connect your multimeter to the channel #4 (**D**) output (e.g. using alligator clip connectors and a patch cable inserted in the output, or some other equivalent arrangement), and twist the right encoder to adjust the DAC code/output value.
-   - the first calibration point is -4V: turn the right encoder until the output is as close as -4V as possible. don't worry if you can't get it exactly right, none of the modes are seriously 'quantizing'. when done, proceed to the next calibration point (-2V), tune it, then go to 0V, and so on.
+   - connect your multimeter to the channel #4 (**D**) output (e.g. using alligator clip connectors and a patch cable inserted in the output, or some other equivalent arrangement); and twist the right encoder to adjust the DAC code/output value.
+   - the first calibration point is `-4V`: turn the right encoder until the output is as close as -4V as possible. don't worry if you can't get it exactly right, none of the modes are seriously 'quantizing'. when done, proceed to the next calibration point (`-2V`), tune it, then go to `0V`, and so on.
 
 ### 4. calibrate CV inputs:
 
-- The next step(s) adjusts the **CV input offsets for each channel**. click to proceed to the next page, which will say something to the effect of `ADC CV1 / Adjust`: with no inputs connected, twist the **right** encoder so that the value shown is as close to 0 as possible. There may be some jitter and it might jump around between -1 and 0, or between 0 and 1 - that's fine - just get it as close to zero as possible. when done, click to proceed and **repeat for the remaining CV inputs.**
+- the final few step(s) adjust the **CV input offsets for each channel**. click to proceed to the next page, which will say something to the effect of `ADC CV1 / Adjust`: with no inputs connected, twist the **right** encoder so that the value shown is as close to 0 as possible. There may be some jitter and it might jump around between -1 and 0, or between 0 and 1 - that's fine - just get it as close to zero as possible. when done, click to proceed and **repeat for the remaining CV inputs.**
 
 - Finally, **save** the results (by clicking the right encoder). 
 
