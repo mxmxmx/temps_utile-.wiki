@@ -1,10 +1,10 @@
 # Calibration
 
-- Calibration mode lets you fine-tune the **CV inputs** and zero the **DAC output** as well as adjust some basic settings (display offset, encoder direction).
+- Calibration mode lets you fine-tune the **CV inputs** and **DAC output** (channel #4) as well as adjust some basic settings (display offset, encoder direction).
 
 - The calibration menu is entered by keeping the **left encoder** pushed down during start up / power-on.
 
-- you'll need a **multimeter**; precision isn't too important; we just need to tune the output #4 to roughly ~ `0V`.
+- you'll need a **multimeter**; precision isn't too important, because the DAC output isn't overly high-res/accurate to begin with. (using a good multimeter won't hurt, of course).
 
 - Note that at each step, you click the **right encoder** to proceed, or click the left encoder to go back one step. Rotating the **left encoder** clockwise also advances through the calibration steps, and anticlockwise steps back through the calibration steps.
 
@@ -26,7 +26,9 @@
 
 ### 3. DAC/channel 4
 
-- connect your multimeter to the channel 4 (**D**) output (e.g. using alligator clip connectors and a patch cable inserted in the output, or some other equivalent arrangement), and twist the right encoder until you see ~ 0.0 volts on the DAC output. 
+- connect your multimeter to the channel #4 (**D**) output (e.g. using alligator clip connectors and a patch cable inserted in the output, or some other equivalent arrangement), and twist the right encoder to adjust the DAC code/output value.
+
+- there's 5 calibration points which have to be adjusted: -4V, -2V, 0V, +2V, +4V. the first calibration point is -4V: turn the right encoder until the output is as close as -4V as possible. don't worry if you can't get it exactly right, none of the apps are seriously 'quantizing'. when done, proceed to the next calibration point (-3V), and so on.
 
 ### 4. calibrate CV inputs:
 
