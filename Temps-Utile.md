@@ -26,7 +26,7 @@
   - random w/ threshold
   - euclidian
   - logic (AND, OR, XOR, NAND, NOR, XNOR)
-  - DAC (channel #4 only): random, binary, "Turing", logistic
+  - DAC (channel #4 only): random, binary, "Turing", logistic, sequencer/arpeggiator
 
 
 ### build guide: [see here](https://github.com/mxmxmx/temps_utile-/wiki/build-it)
