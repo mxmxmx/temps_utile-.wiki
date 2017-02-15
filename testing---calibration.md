@@ -35,7 +35,10 @@
 
 ### 4. calibrate CV inputs:
 
-- the final few step(s) adjust the **CV input offsets for each channel**. click to proceed to the next page, which will say something to the effect of `ADC CV1 / Adjust`: with no inputs connected, twist the **right** encoder so that the value shown is as close to 0 as possible. There may be some jitter and it might jump around between -1 and 0, or between 0 and 1 - that's fine - just get it as close to zero as possible. when done, click to proceed and **repeat for the remaining CV inputs.**
+- the final few step(s) adjust the **CV input offsets for each channel**. 
+
+  - click to proceed to the next page, which will say something to the effect of `ADC CV1 / Adjust`: with no inputs connected, twist the **right** encoder so that the value shown is as close to 0 as possible. 
+  - There may be some jitter and it might jump around between -1 and 0, or between 0 and 1 - that's fine - just get it as close to zero as possible. when done, click to proceed and **repeat for the remaining CV inputs.**
 
 - Finally, **save** the results (by clicking the right encoder). 
 
