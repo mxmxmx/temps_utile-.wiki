@@ -32,9 +32,9 @@
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `pulse-width` | `echo`, `1ms`, `2ms`, ..., `254ms`, `50%` | `echo`: pulse-width = pulse-width of external clock, `50%` = 50% duty cycle|
-| `mult/div` | `/64`, `/48`, `/32`, `/16`, `/8`, `/7`, .... `x7`, `x8` | select channel division/multiplication factor |
-| `clock source`| `TR1`, `TR2`, `INT`, `none` | select channel clock source |
-| `reset/mute`| `RST1`, `RST2`, `none`, `=HI2`, `=LO2`| reset: reset source for divider, sequencer, or euclidian generator; mute: mute outputs when `TR2` goes high (or low)|
+| `mult/div` | `/64`, `/48`, `/32`, `/24`, `/16`, `/12`, .... `x48`, `x64` | select channel division/multiplication factor |
+| `clock source`| `TR1`, `TR2`, `INT`, `-` | select channel clock source |
+| `reset/mute`| `RST1`, `RST2`, `-`, `=HI2`, `=LO2`| reset: reset source for divider, sequencer, or euclidian generator; mute: mute outputs when `TR2` goes high (or low)|
 
 - NB: these basic settings are available **across all modes** (when applicable).
 - NB: when multiplying (`x2`, `x3`, ...), the pulse-width gets halved, too; in those cases, the displayed number is no longer reflecting the actual pulse-width, but will be a fraction of that value. rather, say, 60ms is 30ms when multiplying `2x`, 20ms when `x3`, etc.
@@ -90,7 +90,7 @@
 #### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `DAC: mode` | `BIN`, `RAND`, `T_M`, `LSTC` | binary, random, 'turing machine', logistic map |
+| `DAC: mode` | `BIN`, `RAND`, `T_M`, `LSTC`, `SEQ` | binary, random, 'turing machine', logistic map, sequencer |
 | `DAC: range` | `1` - `255` | DAC output range (centred at 0V) |
 
 - the four modes come with a set of additional, mode-specific parameters:
@@ -100,3 +100,4 @@
   - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states (= `depth`) according to some weight factor (= `weight`))
   - `T_M`: emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output. the parameters (`LFSR length`, `LFSR p(x)`) work as above (see `LFSR`mode). 
   - `LSTC`: logistic map provides chaotic rather than random output, with one parameter: `LGST(R)`, the r coefficient of the equation.
+  - `SEQ`: (very) simple 16 step sequencer/arpeggiator. works much like the trigger sequencer, except you **cannot** mute steps (except when `playmode` = `ARP`), because there's no corresponding trigger outputs): use the right encoder adjust the pitch value (coarse); to fine-tune, hold down the left encoder and turn the right encoder. 
