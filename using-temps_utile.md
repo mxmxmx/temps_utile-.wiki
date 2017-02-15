@@ -90,8 +90,9 @@
 #### `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `DAC: mode` | `BIN`, `RAND`, `T_M`, `LSTC`, `SEQ` | binary, random, 'turing machine', logistic map, sequencer |
+| `DAC: mode` | `BIN`, `RAND`, `T_M`, `LGTC`, `SEQ` | binary, random, 'turing machine', logistic map, sequencer |
 | `DAC: range` | `1` - `255` | DAC output range (centred at 0V) |
+| `DAC: offset` | `-3` - `+3` | DAC voltage offset (~ 1 volt/octave (ish)) |
 
 - the four modes come with a set of additional, mode-specific parameters:
   - `BIN`: 5-bit sequencer, where the channel on/off states determine the output: 
@@ -99,5 +100,5 @@
     - the sequencer can either **track** `P_W` (pulsewidth) or on/off `state`. (for details see `LOGIC` above)
   - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states (= `depth`) according to some weight factor (= `weight`))
   - `T_M`: emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output. the parameters (`LFSR length`, `LFSR p(x)`) work as above (see `LFSR`mode). 
-  - `LSTC`: logistic map provides chaotic rather than random output, with one parameter: `LGST(R)`, the r coefficient of the equation.
-  - `SEQ`: (very) simple 16 step sequencer/arpeggiator. works much like the trigger sequencer, except you **cannot** mute steps (except when `playmode` = `ARP`), because there's no corresponding trigger outputs): use the right encoder adjust the pitch value (coarse); to fine-tune, hold down the left encoder and turn the right encoder. 
+  - `LGTC`: logistic map provides chaotic rather than random output, with one parameter: `LGST(R)`, the r coefficient of the equation.
+  - `SEQ`: (very) simple 16 step sequencer/arpeggiator. works much like the trigger sequencer, except you **cannot** mute steps because there's no corresponding trigger outputs) (except when `playmode` = `ARP`, where muting a note removes it from the arpeggiation pattern). use the right encoder adjust the pitch value (coarse); to fine-tune, hold down the left encoder and turn the right encoder. 
