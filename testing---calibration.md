@@ -27,8 +27,10 @@
 
 ### 3. DAC/channel 4
 
-- next up is the DAC, there's **five** calibration points that have to be adjusted: `-4V`, `-2V`, `0V`, `+2V`, `+4V`:
-   
+- next up is the DAC, there's **five** calibration points that have to be adjusted:
+
+  `-4V`, `-2V`, `0V`, `+2V`, `+4V`
+ 
    - connect your multimeter to the channel #4 (**D**) output (e.g. using alligator clip connectors and a patch cable inserted in the output, or some other equivalent arrangement); and twist the right encoder to adjust the DAC code/output value.
    - the first calibration point is `-4V`: turn the right encoder until the output is as close as -4V as possible. don't worry if you can't get it exactly right, none of the modes are seriously 'quantizing'. when done, proceed to the next calibration point (`-2V`), tune it, then go to `0V`, and so on.
 
