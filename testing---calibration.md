@@ -33,11 +33,11 @@
    - connect your multimeter to the channel #4 (**D**) output (e.g. using alligator clip connectors and a patch cable inserted in the output, or some other equivalent arrangement); and twist the right encoder to adjust the DAC code/output value.
    - the first calibration point is `-4V`: turn the right encoder until the output is as close as -4V as possible. don't worry if you can't get it exactly right, none of the modes are seriously 'quantizing'. when done, proceed to the next calibration point (`-2V`), tune it, then go to `0V`, and so on.
 
-### 4. calibrate CV inputs:
+### 4. CV inputs:
 
 - the final few step(s) adjust the **CV input offsets for each channel**. 
 
-  - click to proceed to the next page, which will say something to the effect of `ADC CV1 / Adjust`: with no inputs connected, twist the **right** encoder so that the value shown is as close to 0 as possible. 
+  - click to proceed to the next page, which will say something to the effect of `ADC CV1 / Adjust`: with **no inputs connected**, twist the right encoder so that the value shown is as close to 0 as possible. 
   - There may be some jitter and it might jump around between -1 and 0, or between 0 and 1 - that's fine - just get it as close to zero as possible. when done, click to proceed and **repeat for the remaining CV inputs.**
 
 - Finally, **save** the results (by clicking the right encoder). 
