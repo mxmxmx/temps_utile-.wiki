@@ -5,22 +5,25 @@
 
 ### editing channels/basics:
 
-- select the channel (#1 - #6) you want to edit by turning the **left** encoder. 
+- select the channel (`#1` - `#6`) you want to edit by turning the **left** encoder. 
 - mode parameters are selected and edited with the **right** encoder; click to edit. click again to exit edit-mode.
-- the first parameter is the main clock mode. it defaults to the basic `MULT`, though the `mult/div` and `pulsewidth` parameters are available across modes. most other parameters are mode-specific. channel #4 has an additional mode: `DAC`
+- the first parameter is the main clock mode. it defaults to the basic `MULT`, though the `mult/div` and `pulsewidth` parameters are available across modes. most other parameters are mode-specific. channel `#4` has an additional mode: `DAC`
 - pushing the **left** encoder once will **re-sync** the channels.
-- long-pressing the **left** encoder will **reset** all channels to `MULT` / default settings, and **clear** all CV mappings.
-- long-pressing the **right** encoder will take you to the 'app' page (though there's just one app, atm); long-press again to **save** the state; or just click to resume.
+- long-pressing the left encoder will **reset** all channels to `MULT` / default settings, and **clear** all CV mappings. (NB: this won't permanently reset the module, you'd also have to save the cleared settings to do so. see below)
+
+### saving settings/state:
+
+- long-pressing the **right** encoder will take you to the 'app' page (though there's just one app, atm); long-press **again** to save the current state; or just click to resume.
 
 ### assigning CV inputs and choosing clock sources (internal/external):
 
-- **CV mapping:**
+####CV mapping:
   - push the `down` button, that'll take you to the CV page; assign CV channel # by selecting the destination (right encoder), then click to edit / select the source (`CV1`-`CV4`)
   - basically any parameter can be assigned to a CV input, except `reset/mute` and a very few others. 
   - values with just 0/1 states (notably `clock source`) are toggled, if the CV input goes above ~ 1.2V
   - assignments are cleared either by **specifically** selecting destination `-` (ie none), or by long-pressing the `down` button (when on the CV page) -> that'll clear **all** CV mappings in that particular channel)
 
-- **clock sources:**
+####clock sources:
   - push the `up` button, that'll take you to the **screensaver** preview; now long-press the `up` button to slave **all** channels to the internal clock. a `BPM` setting will appear, which allows you to adjust the tempo of the **internal** timer. the default tempo (= `-`) is quarter notes, which can then be further divided down or multiplied via the individual channel settings.
   - alternatively, you can assign individual channels to either `TR1`, `TR2`, or `INT` (the internal timer) by adjusting the channel parameter `clock source`.
   - long pressing the `down` button while the `BPM` page is active will **reset** all channels to `TR1`.
@@ -101,4 +104,8 @@
   - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states (= `depth`) according to some weight factor (= `weight`))
   - `T_M`: emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output. the parameters (`LFSR length`, `LFSR p(x)`) work as above (see `LFSR`mode). 
   - `LGTC`: logistic map provides chaotic rather than random output, with one parameter: `LGST(R)`, the r coefficient of the equation.
-  - `SEQ`: (very) simple 16 step sequencer/arpeggiator. works much like the trigger sequencer, except there's only **one** 16 step track and you **cannot** mute steps because there's no corresponding trigger outputs) (except when `playmode` = `ARP`, where muting a note removes it from the arpeggiation pattern). use the right encoder adjust the pitch value (coarse); to fine-tune, hold down the left encoder and turn the right encoder. 
+  - `SEQ`: (very) simple 16 step sequencer/arpeggiator, with the typical set of directions (`fwd`, `rev`, `pendulum`, `random`). 
+    - works much like the trigger sequencer, except there's only **one** 16 step track and you **cannot** mute steps (because there's no corresponding trigger output)
+    - use the right encoder adjust the **pitch** value (coarse); to fine-tune, hold down the left encoder and turn the right encoder. 
+    - when `playmode` = `ARP`, steps _can_ be muted: muting a note removes it from the arpeggiation pattern. the ARP mask can also be rotated (-> mask CV). 
+    
