@@ -31,7 +31,7 @@
 
 ###- digital inputs: 
 
-   <img src="https://camo.githubusercontent.com/09a767050a158e35f9f62643195df4fe22547d04/68747470733a2f2f63322e737461746963666c69636b722e636f6d2f362f353739342f32323733393732373534335f613566376234666332385f632e6a7067" width="60%">
+   <img src="https://c2.staticflickr.com/6/5794/22739727543_b0061ccf10_b.jpg" width="60%">
 
 - GPIO pins 0 and 1 --> wired as transistor switches, pulled-up via the respective GPIO pins (internal pull-up): collector tied to 3V3 via a series resistor; emitter to ground; the trigger signals go into the base via a 100k series resistor and 33k to ground. 
 
