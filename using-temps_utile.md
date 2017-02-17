@@ -98,14 +98,31 @@
 | `DAC: offset` | `-3` - `+3` | DAC voltage offset (~ 1 volt/octave (ish)) |
 
 - the four modes come with a set of additional, mode-specific parameters:
-  - `BIN`: 5-bit sequencer, where the channel on/off states determine the output: 
-    - clock channel #1 = MSB, clock channel #6 = LSB (channel #4, being the DAC, isn't counted, hence 5-bit)
-    - the sequencer can either **track** `P_W` (pulsewidth) or on/off `state`. (for details see `LOGIC` above)
-  - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states (= `depth`) according to some weight factor (= `weight`))
-  - `T_M`: emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output. the parameters (`LFSR length`, `LFSR p(x)`) work as above (see `LFSR`mode). 
-  - `LGTC`: logistic map provides chaotic rather than random output, with one parameter: `LGST(R)`, the r coefficient of the equation.
-  - `SEQ`: (very) simple 16 step sequencer/arpeggiator, with the typical set of directions (`fwd`, `rev`, `pendulum`, `random` resp. `up`, `down`, `up/down` and `random`). 
-    - editing works much like the trigger sequencer (see above), except there's only **one** 16 step track and you **cannot** mute steps (because there's no corresponding trigger output).
-    - use the right encoder adjust the **pitch** value (coarse); to fine-tune, hold down the left encoder while turning the right encoder. 
-    - when `playmode` = `ARP`, steps _can_ be muted: muting a note removes it from the arpeggiation pattern. the ARP mask can also be rotated (-> mask CV). 
+
+#### `BIN`: 5-bit sequencer
+
+- primitive sequencer, where the channel on/off states determine the output value:
+  - clock channel #1 = MSB, clock channel #6 = LSB (channel #4, being the DAC, isn't counted, hence 5-bit)
+  - the sequencer can either **track** `P_W` (pulsewidth) or on/off `state`. (for details see `LOGIC` above)
+
+#### `RAND`: random output
+
+- random values, with weighted history (basically, this averages over the last 1-8 output states (= `depth`) according to some weight factor (= `weight`))
+
+
+#### `T_M`: LFSR/'turing machine'
+
+- emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output. the parameters (`LFSR length`, `LFSR p(x)`) work as above (see `LFSR`mode). 
+
+
+#### `LGTC`: logistic map
+
+- provides chaotic rather than random output, with one parameter: `LGST(R)`, the r coefficient of the equation.
+
+#### `SEQ`: (very) simple 16-step sequencer/arpeggiator. 
+
+- editing works much like the trigger sequencer (see above), except there's only **one** 16 step track and you **cannot** mute steps (because there's no corresponding trigger output).
+- use the right encoder adjust the **pitch** value (coarse); to fine-tune, hold down the left encoder while turning the right encoder.
+- `playmode`: choose from the typical set of directions (`fwd`, `rev`, `pendulum`, `random` resp. `up`, `down`, `up/down` and `random`). 
+- when `playmode` = `ARP`, steps _can_ be muted: muting a note removes it from the arpeggiation pattern. the ARP mask can also be rotated (-> mask CV). 
     
