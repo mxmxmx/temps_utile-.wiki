@@ -3,7 +3,7 @@
 ![](https://c1.staticflickr.com/9/8403/29376414465_7e81d83bc2_o.png)
 
 
-### editing channels/basics:
+## channel basics:
 
 - select the channel (`#1` - `#6`) you want to edit by turning the **left** encoder. 
 - mode parameters are selected and edited with the **right** encoder; click to edit. click again to exit edit-mode.
@@ -11,11 +11,11 @@
 - pushing the **left** encoder once will **re-sync** the channels.
 - long-pressing the left encoder will **reset** all channels to `MULT` / default settings, and **clear** all CV mappings. (NB: this won't permanently reset the module, you'd also have to save the (cleared) settings to do so. see below)
 
-### saving settings/state:
+## save settings/state:
 
 - long-pressing the **right** encoder will take you to a page saying `6clocks`; long-press **again** to save the current state **permanently**; or just click to resume. when saving the state, a confirmation message `saving .....` will pop up and briefly interrupt the inputs/outputs.
 
-### assigning CV inputs and choosing clock sources (internal/external):
+## assigning CV inputs and choosing clock sources (internal/external):
 
 ####CV mapping:
   - push the `down` button, that'll take you to the CV page; assign CV channel # by selecting the destination (right encoder), then click to edit / select the source (`CV1`-`CV4`)
