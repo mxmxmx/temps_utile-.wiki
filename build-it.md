@@ -73,7 +73,7 @@
 
 - **you have to cut one trace**, to separate V_USB and the external/eurorack PSU. this is the trace: 
 
-  ![](https://c1.staticflickr.com/1/540/31765026055_5d82bd0ae3_z.jpg)
+  ![](https://c1.staticflickr.com/3/2344/32793071366_c3c8b2a7dd_b.jpg)
 
 -  PCB versions **prior to version rev.1b**: these lack a suitable external pull-up to override the LED, so the onboard teensy SMD LED **needs** to be removed for right encoder switch to work properly. in most recent versions, the `10k` resistor right next to the teensy 3v3 pin takes care of that. for older versions: don't worry, your teensy will be ok, the LED is entirely superfluous. you can easily identify the LED, it's near pin 14/A0. just snip it off with the tip of your iron. **if you have a pcb labelled `rev 1.b` or `rev 1.c`, this is no longer required** (as noted).
 
