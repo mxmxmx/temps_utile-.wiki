@@ -31,7 +31,7 @@
 
 # brief run down of the modes/settings:
 
-#### `MULT` : multiplication / division
+## `MULT` : multiplication / division
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `pulse-width` | `echo`, `1ms`, `2ms`, ..., `254ms`, `50%` | `echo`: pulse-width = pulse-width of external clock, `50%` = 50% duty cycle|
@@ -42,7 +42,7 @@
 - NB: these basic settings are available **across all modes** (when applicable).
 - NB: when multiplying (`x2`, `x3`, ...), the pulse-width gets halved, too; in those cases, the displayed number is no longer reflecting the actual pulse-width, but will be a fraction of that value. rather, say, 60ms is 30ms when multiplying `2x`, 20ms when `x3`, etc.
 
-#### `LFSR` : linear feedback shift register
+## `LFSR` : linear feedback shift register
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `LFSR length` | `4`-`31` | sets length of shift register|
@@ -50,19 +50,19 @@
 | `LFSR tap1`| `0` - `LFSR length` | tap #1 in LFSR (which bit to XOR with LSB when updating the shift-register)|
 | `LFSR tap2`| `0` - `LFSR length` | tap #2 in LFSR (ditto) |
 
-#### `RANDOM` : random output w/ adjustable threshold 
+## `RANDOM` : random output w/ adjustable threshold 
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `rand > n` | `0` - `31` | output goes high if random number > n, larger values of n --> less frequent triggers |
 
-#### `EUCLID` : euclidian trigger generator
+## `EUCLID` : euclidian trigger generator
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `euclid: N` | `3` - `31` | # slots in pattern |
 | `euclid: K` | `1` - `N` | fills |
 | `euclid: OFFSET` | `0` - `N` | offset |
 
-#### `LOGIC` : logic operations
+## `LOGIC` : logic operations
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `logic type` | `AND`, `OR`, `XOR`, `NAND`, `XNOR`, `NOR` | logic operation to perform |
@@ -73,7 +73,7 @@
 - NB: since the channels are processed **sequentially**, rather than in some quantum-entangled fashion, the result of the logic operation may not reflect the current output-state of the operand channels; it may lag behind by one clock or be lost in time in some way or another (notably, when logic operations are performed on channels performing logic operations).
 - 'tracking' `P_W` differs from tracking on/off `state` (beats) in the way the operands enter the equation, which tends to result in different output patterns. Thus, a pulse with, say, 10% duty cycle will be treated (as far as the logic operation is concerned) as "true" only 10% of the duty cycle, and as "false" 90% of the duty cycle (in terms of `P_W`); in terms of `state`, it'll count as "true" for the entire duty-cycle. A skipped beat will simply be "false", either way, of course. 
 
-#### `SEQ` : basic trigger sequencer/editor
+## `SEQ` : basic trigger sequencer/editor
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `sequence #` | `USER1` - `USER4` | **select** trigger pattern #1-4 |
@@ -90,7 +90,7 @@
  - `reset/mute`: choose `RST2 `(or `RST1`) to reset the sequence to the first step, when `TR2` (or `TR1`) goes high. muting works much like in the other modes; in this case, it pauses the sequence at whichever step it's at, from where it will resume when `TR2` (or `TR1`) goes low again.
  - in contrast, when assigning a CV input to `sequence #`, the step-counter isn't reset. modulation of `sequence #` literally just swaps the sequence, and continues from the currently active step (unless, of course, the sequence replacing the previous one is shorter than the active step count).
 
-#### `DAC` : DAC output (12 bit, channel #4 only)
+## `DAC` : DAC output (12 bit, channel #4 only)
 |available parameters | range/values | note |
 | --- | --- | --- |
 | `DAC: mode` | `BIN`, `RAND`, `T_M`, `LGTC`, `SEQ` | binary, random, 'turing machine', logistic map, sequencer |
