@@ -1,4 +1,4 @@
-# basic usage (TU_rev):
+# basic usage (TU_rev, v.1.x):
 
 ![](https://c1.staticflickr.com/9/8403/29376414465_7e81d83bc2_o.png)
 
@@ -9,11 +9,11 @@
 - mode parameters are selected and edited with the **right** encoder; click to edit. click again to exit edit-mode.
 - the first parameter is the main clock mode. it defaults to the basic `MULT`, though the `mult/div` and `pulsewidth` parameters are available across modes. most other parameters are mode-specific. channel `#4` has an additional mode: `DAC`
 - pushing the **left** encoder once will **re-sync** the channels.
-- long-pressing the left encoder will **reset** all channels to `MULT` / default settings, and **clear** all CV mappings. (NB: this won't permanently reset the module, you'd also have to save the cleared settings to do so. see below)
+- long-pressing the left encoder will **reset** all channels to `MULT` / default settings, and **clear** all CV mappings. (NB: this won't permanently reset the module, you'd also have to save the (cleared) settings to do so. see below)
 
 ### saving settings/state:
 
-- long-pressing the **right** encoder will take you to the 'app' page (though there's just one app, atm); long-press **again** to save the current state; or just click to resume.
+- long-pressing the **right** encoder will take you to a page saying `6clocks`; long-press **again** to save the current state **permanently**; or just click to resume. when saving the state, a confirmation message `saving .....` will pop up and briefly interrupt the inputs/outputs.
 
 ### assigning CV inputs and choosing clock sources (internal/external):
 
@@ -104,8 +104,8 @@
   - `RAND`: random output, with weighted history (basically, this averages over the last 1-8 output states (= `depth`) according to some weight factor (= `weight`))
   - `T_M`: emulation, sort of, of the popular 'turing machine'; ie some kind of shift register based output. the parameters (`LFSR length`, `LFSR p(x)`) work as above (see `LFSR`mode). 
   - `LGTC`: logistic map provides chaotic rather than random output, with one parameter: `LGST(R)`, the r coefficient of the equation.
-  - `SEQ`: (very) simple 16 step sequencer/arpeggiator, with the typical set of directions (`fwd`, `rev`, `pendulum`, `random`). 
-    - works much like the trigger sequencer, except there's only **one** 16 step track and you **cannot** mute steps (because there's no corresponding trigger output)
-    - use the right encoder adjust the **pitch** value (coarse); to fine-tune, hold down the left encoder and turn the right encoder. 
+  - `SEQ`: (very) simple 16 step sequencer/arpeggiator, with the typical set of directions (`fwd`, `rev`, `pendulum`, `random` resp. `up`, `down`, `up/down` and `random`). 
+    - editing works much like the trigger sequencer (see above), except there's only **one** 16 step track and you **cannot** mute steps (because there's no corresponding trigger output).
+    - use the right encoder adjust the **pitch** value (coarse); to fine-tune, hold down the left encoder while turning the right encoder. 
     - when `playmode` = `ARP`, steps _can_ be muted: muting a note removes it from the arpeggiation pattern. the ARP mask can also be rotated (-> mask CV). 
     
