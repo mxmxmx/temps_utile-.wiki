@@ -21,7 +21,7 @@
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except**:
 
-  - ignore the pads labelled `29`, and (if present) `79L05` and `LM4040-3`; none of this is required. the `LM4040-5` _is_ required. 
+  - **ignore** the pads labelled `29`, and (if present) `79L05` and `LM4040-3`; none of this is required. the `LM4040-5` _is_ required. 
  - if you have a pre-**rev.1b** PCB, as per BOM **use 100k where it says 49k9** (around the MCP6004): see below.
 
 - other than that, **no** particular precautions. **that said, make sure to look at the notes below re:**
@@ -36,7 +36,7 @@
 
 - pin header labelled `clk/DAC`: connect the two pins where it says `DAC`, ie the middle and top-most hole (cf picture above).
 
-- the second jumper (simply use wire) goes between the **square** pin and the middle pin (NB: jumper entirely removed in rev 1c).
+- the second jumper (simply use wire) goes between the **square** pin and the middle pin (NB: jumper entirely removed in rev 1c, so don't worry about it).
 
 ###jacks: 
 
@@ -87,7 +87,7 @@
 
 ### done:
 
-- with [black matte PCB panel](http://shop.oscillosaurus.com/product/tempsutile-black-matte-pcb-panel/):
+- with [black matte PCB panel](http://oscillosaurus.com/shop/tempsutile-pcb-panel/):
 
   ![](https://c1.staticflickr.com/9/8119/29115877290_81e5fc2658_c.jpg)
 
