@@ -14,7 +14,7 @@
 - 128 x 64 pixel 1.3" OLED display (with an SPI interface and SH1106 driver chip).
 - trigger-to-output latency < 100 microseconds
 - 16.67kHz internal timer (CPU overclocked to 120MHz)
-- +/-12V power only, ca. 85mA power draw on +12V bus, much less on -12V bus)
+- +/-12V power only, ca. 85mA power draw on +12V bus, < 10mA on -12V bus
 
 ##more verbose:
 
