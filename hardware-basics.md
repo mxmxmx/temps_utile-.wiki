@@ -8,7 +8,7 @@
 - 5x **digital outputs** (10V), plus
 - 1x **analog output** (12-bit DAC), with an active output filter (~ +/- 6V).
 - 4x CV inputs, +/- 5V, 12 bit, 100k input impedance.
-- 2x trigger/gate inputs, threshold ~ 2.5v, 100k input impedance.
+- 2x trigger/gate inputs, threshold ~ 2.5v, > 100k input impedance.
 - two rotary encoders, with built-in push switches.
 - two push buttons.
 - 128 x 64 pixel 1.3" OLED display (with an SPI interface and SH1106 driver chip).
