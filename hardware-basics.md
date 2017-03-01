@@ -13,7 +13,7 @@
 - two push buttons.
 - 128 x 64 pixel 1.3" OLED display (with an SPI interface and SH1106 driver chip).
 - trigger-to-output latency < 100 microseconds
-- 16.67kHz internal timer (CPU overclocked to 120MHz), which is also the DAC update rate. the ADC is also read at 16.67kHz but 16 values are in most cases averaged to remove noise, meaning that the effective sample rate for CV inputs is about 1 kHz. The digital (gate/trigger) inputs are read at 16.7 KHz - this ensures very low latency.
+- 16.67kHz internal timer (CPU overclocked to 120MHz)
 - +/-12V power only, ca. 85mA power draw on +12V bus, much less on -12V bus)
 
 ##more verbose:
