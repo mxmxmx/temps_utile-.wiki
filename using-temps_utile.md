@@ -80,18 +80,19 @@
 | `--> edit` | length: `2` - `16`, on/off | **edit** trigger pattern |
 | `playmode` | ` - `, `SEQ+1`, `SEQ+2`, `SEQ+3`, `TR2+1`, `TR2+2`, `TR2+3` | concatenate patterns, up to 64 steps|
 
+- editor UI:
 
-| editor UI functions | note |
+| UI | note |
 | --- | --- |
-| up button | go to next sequence ('edit offline') |
-| down button | go to previous sequence ('edit offline') |
-| up button (long press) | copy sequence |
-| down button (long press) | paste sequence |
-| left encoder (rotate) | select step |
-| left encoder (click) | mute/unmute step |
-| right encoder (rotate) | rotate pattern; adjust pattern length (see below) |
-| left encoder (push) + right encoder (rotate) | clear pattern while expanding (see below) |
-| right encoder (click) | close editor |
+| **up button** | go to next sequence ('edit offline') |
+| **down button** | go to previous sequence ('edit offline') |
+| **up button** (long press) | copy sequence |
+| **down button** (long press) | paste sequence |
+| **left encoder** (rotate) | select step |
+| **left encoder** (click) | mute/unmute step |
+| **right encoder** (rotate) | rotate pattern; adjust pattern length (see below) |
+| **left encoder** (push) + right encoder (rotate) | clear pattern while expanding (see below) |
+| **right encoder** (click) | close editor |
 
 
 - click on `--> edit` (right encoder) to open the edit window. 
