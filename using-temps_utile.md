@@ -80,13 +80,26 @@
 | `--> edit` | length: `2` - `16`, on/off | **edit** trigger pattern |
 | `playmode` | ` - `, `SEQ+1`, `SEQ+2`, `SEQ+3`, `TR2+1`, `TR2+2`, `TR2+3` | concatenate patterns, up to 64 steps|
 
+
+| editor UI functions | note |
+| up button | go to next sequence ('edit offline') |
+| down button | go to previous sequence ('edit offline') |
+| up button (long press) | copy sequence |
+| down button (long press) | paste sequence |
+| left encoder (rotate) | select step |
+| left encoder (click) | mute/unmute step |
+| right encoder (rotate) | rotate pattern; adjust pattern length (see below) |
+| left encoder (push) + right encoder (rotate) | clear pattern while expanding (see below) |
+| right encoder (click) | close editor |
+
+
 - click on `--> edit` (right encoder) to open the edit window. 
   - edit with **left** encoder: select slot, click to activate/de-activate slot.
   - rotate the pattern by turning the **right** encoder.
   - pattern **length** is set by moving the cursor to the right-most slot (the one with a **dot**), then expand or contract the pattern by turning the **right** encoder. by default, the pattern will be **preserved** when contracting, then expanding again a pattern. in contrast, pushing the **left** encoder down **while** expanding the pattern will fill up the pattern will **empty** slots.
   - by default, the editor 'opens' the **selected** sequence (ie `USER1`- `USER4`); in the absence of modulation etc, that'll be the active sequence, ie the one that's being played. you can edit the remaining sequences 'offline', so to speak, by pushing the `up` and `down` buttons to cycle through the four patterns. a litte arrow will appear next to the sequence id, e.g. `--> #2`, indicating that the sequence being edited is **not** the one currently active/selected by the `sequence #` parameter. that's mainly useful when modulating the `sequence #` parameter or when chaining patterns.
   - the `playmode` parameter allows to play the sequences in sequence; ie `SEQ+1` alternates between the selected pattern x and x+1; `SEQ+2` plays the patterns x, x+1, x+2, x, x+1, etc. the counter wraps around `USER4`. `TR2+1`,`TR2+2`, and `TR2+3` increment in the same way, whenever `TR2` goes **high**.
- - when the editor is active, long-pressing the `up` button will **invert** the selected pattern; long-pressing the `down` button will **clear** it.
+ - when the editor is active, long-pressing the `up` button will **copy** the selected pattern; long-pressing the `down` button will **paste** it (to another sequence slot). copying works across channels.
  - `reset/mute`: choose `RST2 `(or `RST1`) to reset the sequence to the first step, when `TR2` (or `TR1`) goes high. muting works much like in the other modes; in this case, it pauses the sequence at whichever step it's at, from where it will resume when `TR2` (or `TR1`) goes low again.
  - in contrast, when assigning a CV input to `sequence #`, the step-counter isn't reset. modulation of `sequence #` literally just swaps the sequence, and continues from the currently active step (unless, of course, the sequence replacing the previous one is shorter than the active step count).
 
