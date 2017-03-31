@@ -82,6 +82,7 @@
 
 
 | editor UI functions | note |
+| --- | --- |
 | up button | go to next sequence ('edit offline') |
 | down button | go to previous sequence ('edit offline') |
 | up button (long press) | copy sequence |
