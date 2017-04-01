@@ -19,7 +19,7 @@
 
 ### firmware: 
 
-- **6 modes, selectable per channel:** 
+- **7 modes, selectable per channel:** 
 
   - trigger sequencer/sequence editor
   - clock division/multiplication
@@ -27,6 +27,7 @@
   - random w/ threshold
   - euclidian
   - logic (AND, OR, XOR, NAND, NOR, XNOR)
+  - burst
   - DAC (channel #4 only): random, binary, "Turing", logistic, sequencer/arpeggiator
 
 
