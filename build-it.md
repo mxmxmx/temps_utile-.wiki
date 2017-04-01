@@ -2,12 +2,12 @@
 
   ![rev1b](https://c2.staticflickr.com/8/7298/27267559846_d7a3503ed5_b.jpg)
 
-###BOM:
+### BOM:
 
 - [BOM](https://github.com/mxmxmx/temps_utile-/wiki/BOM_rev1b) (for rev 1.c, rev1.b, rev1)
 - note this doesn't include part #s for the breakable, round/machine pin [headers](http://www.ebay.com/itm/Single-Row-40Pin-2-54mm-Round-Male-Pin-Header-gold-plated-machined-J8-/301747757572) and [sockets](http://www.ebay.com/itm/3Pcs-Single-Row-40Pin-2-54mm-Round-Female-Pin-Header-gold-plated-machined-H-/301723646399). re knobs: options include [sifam](https://www.thonk.co.uk/shop/intellijel-style-knobs/) (w/ "encoder caps"), [rogan 2s](https://www.thonk.co.uk/shop/make-noise-mutable-style-knobs/), and [cliff K85](https://www.google.com/search?q=CL17094) (+ suitable [cap](https://www.google.com/search?q=CL1709761)).
 
-###component overlay (bottom):
+### component overlay (bottom):
 
 - jumpers high-lighted (in blue), **red**: ignore/don't populate:
 
@@ -17,7 +17,7 @@
 
 - in case of doubt, check the [change log](https://github.com/mxmxmx/temps_utile-/wiki/change-log).
 
-###notes:
+### notes:
 
 - generally speaking, it's a very easy + quick build. you can follow the values printed on the board, **except**:
 
@@ -28,7 +28,7 @@
   - OLED pins/aluminium panels (these shouldn't **touch** !).
   - jumper(s).
 
-###populate:
+### populate:
 
 - this is how things should look with the all the parts installed. note the socket for the teensy with **extra hole** for the DAC pin (1x14 + 1x14 + 1 **extra pin**):
 
@@ -38,13 +38,13 @@
 
 - the second jumper (simply use wire) goes between the **square** pin and the middle pin (NB: jumper entirely removed in rev 1c, so don't worry about it).
 
-###jacks: 
+### jacks: 
 
 - the jacks share the ground pad, facing each other:
 
   ![](https://c1.staticflickr.com/9/8501/29231809101_80c88501ed_b.jpg)
 
-###encoders: 
+### encoders: 
 
 
 - NB: previous PCB revisions had holes that were too small for the lugs; in case you have such a PCB, just snip off the lugs: 
@@ -57,7 +57,7 @@
 
 - either way you'll need a bunch of washers so that things line up nicely with the jacks.
 
-###oled: 
+### OLED: 
 
 - use a **low profile socket**. you'll have to trim the pins somewhat (or replace the header) so as to make things fit / line up with the other components (ie jacks, encoders):
 
@@ -69,7 +69,7 @@
 
 - if using an aluminium panel, **make sure the OLED pins don't touch the panel!** (ie cut them flush with the pcb)!
 
-###finally. prepare the teensy: 
+### finally. prepare the teensy: 
 
 - **you have to cut one trace**, to separate V_USB and the external/eurorack PSU. this is the trace: 
 
