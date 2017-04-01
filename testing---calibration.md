@@ -44,9 +44,9 @@
 
 - Power-cycle, and you're set.
 
-#testing:
+# testing:
 
-###basic functions:
+### basic functions:
 
 - check the **basic functions** first: power up the module and **patch a clock signal into the main clock input**: 
 
