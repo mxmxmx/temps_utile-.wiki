@@ -1,9 +1,10 @@
 # TU_rev firmware
 
 - revised firmware based on the [**Ornaments & Crimes**](https://github.com/mxmxmx/O_C/wiki/Ornaments-and-Crimes-extended-firmware) engine/UI framework, written by Patrick Dowling (aka pld), and adapted for temps utile. 
-- if you'd prefer not to compile any code, but just use the [teensy loader app](https://www.pjrc.com/teensy/loader.html), **go here: [.hex](https://github.com/mxmxmx/temps_utile-/releases)**
+- if you'd prefer not to compile any code, but just upload the firmware and be done with it, use the [teensy loader app](https://www.pjrc.com/teensy/loader.html), **go here: [.hex](https://github.com/mxmxmx/temps_utile-/releases)**
+- alternatively, you can ... 
 
-# compiling the firmware (yourself):
+# compile the firmware (yourself):
 
 ### step 1): get the arduino IDE + teensy add-on
 
