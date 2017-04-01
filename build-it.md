@@ -49,11 +49,11 @@
 
 - NB: previous PCB revisions had holes that were too small for the lugs; in case you have such a PCB, just snip off the lugs: 
 
- ![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
+  ![](https://c1.staticflickr.com/9/8854/28533473560_6080e36b2e_c.jpg)
 
 - **rev1.c** has wider holes, so the encoders will fit just fine:
 
- ![](https://c2.staticflickr.com/6/5776/30822238106_bb68443097_b.jpg)
+  ![](https://c2.staticflickr.com/6/5776/30822238106_bb68443097_b.jpg)
 
 - either way you'll need a bunch of washers so that things line up nicely with the jacks.
 
@@ -61,11 +61,11 @@
 
 - use a **low profile socket**. you'll have to trim the pins somewhat (or replace the header) so as to make things fit / line up with the other components (ie jacks, encoders):
 
- ![](https://c1.staticflickr.com/1/572/32512469312_22f4a74eb5_h.jpg)
+  ![](https://c1.staticflickr.com/1/572/32512469312_22f4a74eb5_h.jpg)
 
 - if your OLED refuses to sit properly, a suitably sized spacer (~ 6mm) will help:
 
- ![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
+  ![](https://c1.staticflickr.com/9/8309/28203377893_d7731be7c8_c.jpg)
 
 - if using an aluminium panel, **make sure the OLED pins don't touch the panel!** (ie cut them flush with the pcb)!
 
@@ -81,7 +81,7 @@
 
 - to improve the mechanical stability, it makes sense to use a spacer (10mm, 3M) in between panel and PCB: 
 
- ![](https://c1.staticflickr.com/9/8245/29402485655_84a6fdc4e6_b.jpg)
+  ![](https://c1.staticflickr.com/9/8245/29402485655_84a6fdc4e6_b.jpg)
 
 - (in the picture, i cheated, because i ran out of 10mm spacers; but you get the idea).
 
