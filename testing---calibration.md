@@ -51,7 +51,7 @@
 - check the **basic functions** first: power up the module and **patch a clock signal into the main clock input**: 
 
     - the display should **track** the incoming clock and you should see the incoming clock passed on to each of the six clock outputs.
-    - the 5 digital outputs should be outputting **~10V** pulses, output #4 (= DAC channel) should be outputting **~6V** pulses. 
+    - the 5 digital outputs should be outputting **~10V** pulses, output #4 (= DAC channel) should be outputting **~4.75V** pulses. 
     - if you can't see the module responding at all, chances are something is wrong with the clock input. check your soldering around the NPN transistors. if individual outputs fail, check your soldering around the two TL074s.
 
 - if something's not right with your CV inputs, there's a 'debug' menu which can help to diagnose certain issues:
