@@ -45,7 +45,7 @@
 
 ### DAC output: 
 
-- onboard 12-bit DAC (pin A14), buffered/amplified via 2-stage multiple feedback lowpass filter (~ 18kHz); plus 1k series resistor. 
+- onboard 12-bit DAC (pin A14), buffered/amplified via 2-stage multiple feedback lowpass filter (~ 18kHz) + offset; with 1k series resistor. gain is ~ 2.89.
 
 ### encoders/buttons: 
 
