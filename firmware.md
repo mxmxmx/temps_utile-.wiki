@@ -12,20 +12,10 @@
 
 - with an eye to **step #2** below, when prompted during teensyduino installation procedure, choose to install the optional teensy **library** called **ADC**.
 
-### step 2): install ADC library
-
-- if you don't have it already (see above - it comes with teensyduino), you have to install this additional [library](https://github.com/pedvide/ADC). 
-
-- an easy way to do so is by downloading the .zip file from github, then add it via the "library manager": 
-
-  `Sketch` > `Include Library` > `Add .ZIP Library`
-
-- or clone the repo (with git) and put the folder in your libraries folder.
-
-### step 3): clone or download the firmware source code repository to your computer
+### step 2): clone or download the firmware source code repository to your computer
 - clone from https://github.com/mxmxmx/temps_utile- or download [.zip](https://github.com/mxmxmx/temps_utile-/archive/master.zip)
 
-### step 4): compile
+### step 3): compile
 
 - once the libraries and the source code are in place, you should be able to **compile** the temps_utile firmware: 
   - open the file called **t_u_REV.ino**. 
