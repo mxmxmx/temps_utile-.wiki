@@ -62,6 +62,13 @@
 | `euclid: K` | `1` - `N` | fills |
 | `euclid: OFFSET` | `0` - `N` | offset |
 
+## `BURST` : burst generator
+|available parameters | range/values | note |
+| --- | --- | --- |
+| `interval (max)` | `0 - 255` | max clock interval (min is derived from the `mult/div` setting) |
+| `spread` | `0 - 31` | determines decay behaviour of the burst (sort of) |
+| `density` | `0 - 15` | # 'packets' per burst |
+
 ## `LOGIC` : logic operations
 |available parameters | range/values | note |
 | --- | --- | --- |
