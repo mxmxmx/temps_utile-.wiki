@@ -10,8 +10,6 @@
 
 - if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions, but **DO NOT USE teensyduino 1.36**. (use teensyduino 1.**35**). 
 
-- with an eye to **step #2** below, when prompted during teensyduino installation procedure, choose to install the optional teensy **library** called **ADC**.
-
 ### step 2): clone or download the firmware source code repository to your computer
 - clone from https://github.com/mxmxmx/temps_utile- or download [.zip](https://github.com/mxmxmx/temps_utile-/archive/master.zip)
 
