@@ -69,6 +69,8 @@
 | `spread` | `0 - 31` | determines decay behaviour of the burst (sort of) |
 | `density` | `0 - 15` | # 'packets' per burst |
 
+- NB: some additional control (basically re-triggering) is provided via TR2. if set to `RST2` (or `RST1`, if using TR2 as the main trigger source), that will re-trigger a/the burst.
+
 ## `LOGIC` : logic operations
 |available parameters | range/values | note |
 | --- | --- | --- |
