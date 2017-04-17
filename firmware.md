@@ -8,7 +8,7 @@
 
 ### step 1): get the arduino IDE + teensy add-on
 
-- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions. (at the time of writing, that's arduino 1.8.1 and teensyduino 1.**35**, respectively). 
+- if you don’t have it already, you need to install the [arduino IDE](https://www.arduino.cc/en/Main/Software) as well as the [teensyduino add-on](https://www.pjrc.com/teensy/td_download.html). Make sure you install **up to date** versions, but **DO NOT USE teensyduino 1.36**. (use teensyduino 1.**35**). 
 
 - with an eye to **step #2** below, when prompted during teensyduino installation procedure, choose to install the optional teensy **library** called **ADC**.
 
