@@ -6,7 +6,7 @@
 
 - [Teensy 3.1 / 3.2 dev board](https://www.pjrc.com/teensy/) (Freescale MK20DX256 / 32-bit ARM Cortex M4).
 - 5x **digital outputs** (10V), plus
-- 1x **analog output** (12-bit DAC), with an active output filter (~ +/- 6V).
+- 1x **analog output** (12-bit DAC), with an active output filter (~ +/- 5V).
 - 4x CV inputs, +/- 5V, 12 bit, 100k input impedance.
 - 2x trigger/gate inputs, threshold ~ 2.5v, > 100k input impedance.
 - two rotary encoders, with built-in push switches.
