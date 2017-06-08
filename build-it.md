@@ -34,7 +34,7 @@
 
   ![](https://c1.staticflickr.com/5/4197/34785149090_436e731558_k.jpg)
 
-- note: if you do this, the code doesn't know. you'll have to **re-compile the code** with `#define MOD_OFFSET` (in TU_options.h).
+- note: if you do this, the code, which defaults to bipolar, doesn't know. you'll have to **re-compile the code** with `#define MOD_OFFSET` (in TU_options.h).
 
 ### populate:
 
