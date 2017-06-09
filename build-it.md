@@ -31,7 +31,7 @@
 
 ### DAC output range:
 
-- using the default resistor values, the DAC output will be roughly bipolar, 9VPP swinging around 0V (-4.5V / 4.5V). that's a vestige, kind of, from when i planned to add LFOs etc (which i didn't). so, if you'd prefer a more positive output range (output #4 is used a clock output, after all, most of the time / in most modes), you'll have to change the offset. to do this, swap the `3k9` resistor — the one above the NPN transistors (nearby a/the 470n cap) — for `10k`; this will shift up the range to -2V / 7.25V. ie, this one:
+- using the default resistor values, the DAC output will be roughly bipolar, 9VPP, swinging around 0V (-4.5V / 4.5V). that's a vestige, kind of, from when i planned to add LFOs etc (which i didn't). so, if you'd prefer a more positive output range (output #4 is used a clock output, after all, most of the time / in most modes), you'll have to change the offset. to do this, swap the `3k9` resistor — the one above the NPN transistors (nearby a/the 470n cap) — for `10k`; this will shift up the range to -2V / 7.25V. ie, this one:
 
   ![](https://c1.staticflickr.com/5/4197/34785149090_436e731558_k.jpg)
 
