@@ -27,6 +27,7 @@
 - other than that, **no** particular precautions. **that said, make sure to look at the notes below re:**
   - OLED pins/aluminium panels (these shouldn't **touch** !).
   - jumper(s).
+  - DAC output range.
 
 ### DAC output range:
 
