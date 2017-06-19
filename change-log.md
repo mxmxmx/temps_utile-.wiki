@@ -1,26 +1,26 @@
-##NB:
+## NB:
  
 - prior to version rev 1 (typically, **blue** PCBs), the input stage consisted of a **TL074** (+BAT54s), _not_ a MCP6004. other than that, the differences between the versions are very minor; none of them affect functionality. if you still have an older, **yellow** board, see [here](https://github.com/mxmxmx/temps_utile-/wiki/yellow-boards).
 
 - the main thing to watch out for: early versions of the board use a different set of **pins**, hence the code needs a tiny **edit** before compiling (it defaults to PCB revisions rev1, rev1b - see the [firmware](https://github.com/mxmxmx/temps_utile-/wiki/firmware) page).
 
 
-#PCB versions:
+# PCB versions:
 
-###rev 1.c (10/2016)
+### rev 1.c (10/2016)
 
 - labelled `rev 1c`
 - enlarged encoder holes
 - ditch 79L05 pad (as it was unused, anyways)
 - supported by current firmware
 
-###rev 1.b (06/2016)
+### rev 1.b (06/2016)
 
 - colour: blue, labelled `rev 1b`
 - silkscreen correction (100k, jumpers)
 - supported by current firmware
 
-###rev 1.b (02/2016)
+### rev 1.b (02/2016)
 
 - colour: blue, labelled `rev 1b`
 - add 10k pull-up (pin 13)
@@ -28,7 +28,7 @@
 - ditch `LM4040-3V` (for AREF pin) 
 - supported by current firmware
 
-###rev 1 (06/2015)
+### rev 1 (06/2015)
 
 - colour: blue, labelled `temps utile`
 - ditch adafruit OLED header
@@ -41,7 +41,7 @@
 - silkscreen corrections
 - supported by current firmware
 
-###rev 0 (9/2014) 
+### rev 0 (9/2014) 
 
 - colour: yellow, labelled `temps utile`
 - supported by current firmware: **comment out** the switch in `TU_gpio.h`
