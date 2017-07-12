@@ -43,6 +43,7 @@
 | 10uF  | 1x | 81-GRM21BR6YA106KE3L | (16V or better; may be 1206)|
 
 ###SMD caps (0603):
+
 | value | # | part | note |
 | ---: | ---: | --- | --- |
 |10n   | 4x | 81-GRM1885C1H103JA1D | (NP0/C0G) (16V or better)|
