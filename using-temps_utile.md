@@ -1,4 +1,4 @@
-# basic usage (TU_rev, v.1.x):
+# basic usage (TU_rev, v.1.2.2):
 
 ![](https://c1.staticflickr.com/9/8403/29376414465_7e81d83bc2_o.png)
 
@@ -13,7 +13,13 @@
 
 ## save settings/state:
 
-- long-pressing the **right** encoder will take you to a page saying `6clocks`; long-press **again** to save the current state **permanently**; or just click to resume. when saving the state, a confirmation message `saving .....` will pop up and briefly interrupt the inputs/outputs.
+- long-pressing the **right** encoder will take you to a page saying `6clocks` / `global settings`; long-press **again** to save the current state **permanently**; or just click to resume. when saving the state, a confirmation message `saving .....` will pop up and briefly interrupt the inputs/outputs.
+
+## global settings:
+
+- long press the right encoder, then choose `global settings`. 
+  - `TR1 global div`: sets a **global** clock divider value (for TR1 only). available options are: `24PPQ`, `48PPQ`, and `96PPQ`.
+  - `TR1 master`: choose `yes` to sync all channels to a/the 'master' channel, this will help keeping the channels in sync (which are normally independent and may diverge, if/when clock divisions are manipulated). said 'master' channel is dynamic in that channels will try to sync to the channel with the **largest** divisor (which can be subject to change, notably when manipulating the mult/div settings with a control voltage). the global resync behaviour will thus depend on that value. again, this works only for channels slaved to TR1.
 
 ## assigning CV inputs and choosing clock sources (internal/external):
 
