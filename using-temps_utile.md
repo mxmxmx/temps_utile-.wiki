@@ -41,7 +41,8 @@
 ## `MULT` : multiplication / division
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `pulse-width` | `echo`, `1ms`, `2ms`, ..., `254ms`, `50%` | `echo`: pulse-width = pulse-width of external clock, `50%` = 50% duty cycle|
+| `pulse-width` | `echo`, `1ms`, `2ms`, ..., `254ms`, `50%` | `echo`: pulse-width = pulse-width of external clock, `50%` = 50% duty cycle |
+| `phase %` | `0` - `99` | phase offset (in % of period) |
 | `mult/div` | `/64`, `/48`, `/32`, `/24`, `/16`, `/12`, .... `x48`, `x64` | select channel division/multiplication factor |
 | `clock source`| `TR1`, `TR2`, `INT`, `-` | select channel clock source |
 | `reset/mute`| `RST1`, `RST2`, `-`, `=HI2`, `=LO2`| reset: reset source for divider, sequencer, or euclidian generator; mute: mute outputs when `TR2` goes high (or low)|
