@@ -34,6 +34,7 @@
   - alternatively, you can assign individual channels to either `TR1`, `TR2`, or `INT` (the internal timer) by adjusting the channel parameter `clock source`.
   - long pressing the `down` button while the `BPM` page is active will **reset** all channels to `TR1`.
   - `reset/mute`: when applicable, this assigns a **reset source** (basically: `MULT`, `EUCLID`, `SEQ`); it typically doesn't make sense, of course, to choose `RST1` when the `clock source` is `TR1`, and v.v. Alternatively, choose `=LO2` or `=HI2` to **mute** a/the channel whenever `TR2` goes low, respectively high.
+  - the `latency` setting (at the bottom of the CV menu), allows to increase the trigger-to-processing latency by a few microseconds up to 4 milliseconds. this can be useful for timing gate/CV manipulations, ie if/when control voltages lag behind the main trigger.
 
 # brief run down of the modes/settings:
 
