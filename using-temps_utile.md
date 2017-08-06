@@ -7,7 +7,7 @@
 
 - select the channel (`#1` - `#6`) you want to edit by turning the **left** encoder. 
 - mode parameters are selected and edited with the **right** encoder; click to edit. click again to exit edit-mode.
-- the first parameter is the main clock mode. it defaults to the basic `MULT`, though the `mult/div` and `pulsewidth` parameters are available across modes. most other parameters are mode-specific. channel `#4` has an additional mode: `DAC`
+- the first parameter is the main clock mode. it defaults to the basic `MULT`, though the `mult/div`, `pulsewidth`, and `phase %` parameters are available across modes. most other parameters are mode-specific. channel `#4` has an additional mode: `DAC`
 - pushing the **left** encoder once will **re-sync** the channels.
 - long-pressing the left encoder **AND** the up button simultaneously will **reset** all channels to `MULT` / default settings, and **clear** all CV mappings. (NB: this won't permanently reset the module, you'd also have to save the (cleared) settings to do so. see below)
 
