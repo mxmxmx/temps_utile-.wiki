@@ -2,6 +2,10 @@
 
   ![rev1b](https://c2.staticflickr.com/8/7298/27267559846_d7a3503ed5_b.jpg)
 
+### PCBs:
+
+- [pcbs/panels](https://pushermanproductions.com/?s=temps&post_type=product)
+
 ### BOM:
 
 - [BOM](https://github.com/mxmxmx/temps_utile-/wiki/BOM_rev1b) (for rev 1.c, rev1.b, rev1)
