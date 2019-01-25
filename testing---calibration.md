@@ -2,7 +2,7 @@
 
 - Calibration mode lets you fine-tune the **CV inputs** and **DAC output** (channel #4) as well as adjust some basic settings (display offset, encoder direction). 
 
-- **NB:** if you just wish to update the firmware, re-calibration is not required (unless noted otherwise); the calibration values are stored separately from any other settings.
+- **NB:** if you just wish to update the firmware, re-calibration is _not_ required (unless noted otherwise); the calibration values are stored separately from any other settings.
 
 ## Procedure:
 
