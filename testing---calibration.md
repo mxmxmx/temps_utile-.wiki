@@ -4,7 +4,7 @@
 
 - **NB:** if you just wish to update the firmware, re-calibration is not required (unless noted otherwise); the calibration values are stored separately from any other settings.
 
-## procedure:
+## Procedure:
 
 - The calibration menu is entered by keeping the **left encoder** pushed down during start up / power-on.
 
