@@ -20,7 +20,7 @@
 
 ## global settings:
 
-- long press the right encoder, then choose `global settings`. 
+- long press the right encoder, then choose `Conf`. 
   - `TR1 global div`: sets a **global** clock divider value (for TR1 only). available options are: `24PPQ`, `48PPQ`, and `96PPQ`.
   - `TR1 master`: choose `yes` to sync all channels to a/the 'master' channel, this will help keeping the channels in sync (which are normally independent and may diverge, if/when clock divisions are manipulated). said 'master' channel is dynamic in that channels will try to sync to the channel with the **largest** divisor (which can be subject to change, notably when manipulating the mult/div settings with a control voltage). the global resync behaviour will thus depend on that value. again, this works only for channels slaved to TR1.
 
