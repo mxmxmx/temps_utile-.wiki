@@ -17,6 +17,7 @@
   - to **save** the channel parameters, navigate to `Save` using the left encoder and select one of the **four** available 'preset' slots (the currently active slot, if any, is indicated by a little dot). once you've selected a slot,  long-press the **right** encoder again to save the current state; the cursor should flash a couple of times, then return you to the clock app. 
   - to **load** a previously saved preset, do much the same: navigate to `Load`, select the preset (#1-#4) and long-press the right encoder. the cursor will flash while the preset is being loaded, then return you to the clock app.
   - if you just want to leave the save/load menu, either navigate to `Apps` and click the right encoder or, alternatively, load the currently active setting.
+  - to reset the module/EEPROM (settings sans calibration data), hold down both the up and down buttons during start-up.
 
 ## global settings:
 
