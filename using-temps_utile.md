@@ -1,4 +1,4 @@
-# basic usage (TU_rev, v.1.2.2):
+# basic usage (TU_rev, v.1.3):
 
 ![](https://c1.staticflickr.com/9/8403/29376414465_7e81d83bc2_o.png)
 
@@ -13,7 +13,10 @@
 
 ## save settings/state:
 
-- long-pressing the **right** encoder will take you to a page saying `6clocks` / `global settings`; long-press **again** to save the current state **permanently**; or just click to resume. when saving the state, a confirmation message `saving .....` will pop up and briefly interrupt the inputs/outputs.
+- long-pressing the **right** encoder will take you to a menu page saying `Load`, `Save`, `Apps`, `Conf`.
+  - to **save** the channel parameters, navigate to `Save` using the left encoder and select one of the **four** available 'preset' slots (the currently active slot, if any, is indicated by a little dot). once you've selected a slot,  long-press the **right** encoder again to save the current state; the cursor should flash a couple of times, then return you to the clock app. 
+  - to **load** a previously saved preset, do much the same: navigate to `Load`, select the preset (#1-#4) and long-press the right encoder. the cursor will flash while the preset is being loaded, then return you to the clock app.
+  - if you just want to leave the save/load menu, either navigate to `Apps` and click the right encoder or, alternatively, load the currently active setting.
 
 ## global settings:
 
