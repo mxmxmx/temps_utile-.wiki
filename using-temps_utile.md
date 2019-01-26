@@ -82,7 +82,7 @@
 | `burst src` | `TR1`, `TR2` | burst trigger input (when using BPM clock) |
 
 - NB: the burst frequency or 'speed' is determined, in the first instance, by either the internal BPM clock (when choosing `clock src = INT`) _or_ by a/the external clock (when choosing `clock src = TR1` or `clock src = TR2`) plus whatever multiplier/divisor settings are applied. `f (initial)` is a percentage of this frequency.
-- you can use either TR1 or TR2 to actually trigger a burst: when `clock src = TR1`, TR2 triggers the burst and vice versa. when `clock src = INT`, you can choose (`burst src = TR1` or `burst src = TR2`).
+- you can use either TR1 or TR2 to actually trigger a burst: when `clock src = TR1`, `TR1` determines the frequency and `TR2` triggers the burst, and vice versa. when `clock src = INT`, you can choose which trigger input to use (ie `burst src = TR1` or `burst src = TR2`).
 
 ## `LOGIC` : logic operations
 |available parameters | range/values | note |
