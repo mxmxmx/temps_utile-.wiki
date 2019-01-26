@@ -1,4 +1,4 @@
-# basic usage (TU_rev, v.1.3):
+# basic usage (TU v.1.3):
 
 ![](https://c1.staticflickr.com/9/8403/29376414465_7e81d83bc2_o.png)
 
@@ -76,11 +76,13 @@
 ## `BURST` : burst generator
 |available parameters | range/values | note |
 | --- | --- | --- |
-| `interval (max)` | `0 - 255` | max clock interval (min is derived from the `mult/div` setting) |
-| `spread` | `0 - 31` | determines decay behaviour of the burst (sort of) |
-| `density` | `0 - 15` | # 'packets' per burst |
+| `density` | `1 - 31` | # of pulses per burst |
+| `f (initial)` | `2%` - `200%` | % of burst 'speed' (fine-tune) |
+| `damping` | `*0.25` - `*1.75` | determines the decay (> 1.0) resp. 'growth' (< 1.0) behaviour of the burst |
+| `burst src` | `TR1`, `TR2` | burst trigger input (when using BPM clock) |
 
-- NB: some additional control (basically re-triggering) is provided via TR2. if set to `RST2` (or `RST1`, if using TR2 as the main trigger source), that will re-trigger a/the burst.
+- NB: the burst frequency or 'speed' is determined, in the first instance, by either the internal BPM clock (when choosing `clock src = INT`) _or_ by a/the external clock (when choosing `clock src = TR1` or `clock src = TR2`) plus whatever multiplier/divisor settings are applied. `f (initial)` is a percentage of this frequency.
+- you can use either TR1 or TR2 to actually trigger a burst: when `clock src = TR1`, TR2 triggers the burst and vice versa. when `clock src = INT`, you can choose (`burst src = TR1` or `burst src = TR2`).
 
 ## `LOGIC` : logic operations
 |available parameters | range/values | note |
